@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-11-27T16:12:55.629Z",
-  "total": 6420,
+  "fetched_at": "2026-11-28T15:05:46.143Z",
+  "total": 6463,
   "by_date": {
     "2026-05-15": [
       {
@@ -69501,6 +69501,17 @@
         "url": "https://open.spotify.com/album/3yIwaRdX6o8m4qAKSGNcKC",
         "total_tracks": 1,
         "genres": []
+      },
+      {
+        "id": "1fmosoegdLsyiIQ895tR5s",
+        "title": "Moonlight Renegade",
+        "artist": "Feed The Fox",
+        "type": "album",
+        "release_date": "2026-11-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e0210e91bc5a88e2104e19611e0",
+        "url": "https://open.spotify.com/album/1fmosoegdLsyiIQ895tR5s",
+        "total_tracks": 15,
+        "genres": []
       }
     ],
     "2026-11-25": [
@@ -71001,6 +71012,470 @@
         "release_date": "2026-11-27",
         "image": "https://i.scdn.co/image/ab67616d00001e026f6392590fee3fe7bcefd726",
         "url": "https://open.spotify.com/album/2RO2wszrgJDBibXOHkMnSS",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "77VAFYfwC6pSIhuDfSmbxt",
+        "title": "Naanum Rowdy Dhaan - Vocals Only",
+        "artist": "Anirudh Ravichander, Vignesh Shivan, Ency Latra",
+        "type": "single",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02944f77fce3ab33cee140d3d5",
+        "url": "https://open.spotify.com/album/77VAFYfwC6pSIhuDfSmbxt",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0xbUJSj0z43fgIUCEr3cmJ",
+        "title": "Area 51",
+        "artist": "Cheema Y, Gur Sidhu",
+        "type": "album",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d5a957eac4e9a4aeb12f6c5c",
+        "url": "https://open.spotify.com/album/0xbUJSj0z43fgIUCEr3cmJ",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "1R0o8GTR7qBIP9qE9lJg3D",
+        "title": "Laal Pari Tech House",
+        "artist": "Yo Yo Honey Singh, Simar Kaur, Alfaaz, Ali Merchant",
+        "type": "single",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b9969cd9492bc618777cca85",
+        "url": "https://open.spotify.com/album/1R0o8GTR7qBIP9qE9lJg3D",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1XokkwDBuyzSHwcKNqvAeX",
+        "title": "Daddy Cool - KING Version (From \"KING\")",
+        "artist": "Sachin-Jigar, Boney M., Arijit Singh, Shilpa Rao",
+        "type": "single",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e027fd27bc5aeea76f6a0d5b3d6",
+        "url": "https://open.spotify.com/album/1XokkwDBuyzSHwcKNqvAeX",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "17NysRWpsZcFoU0Pjoy8L9",
+        "title": "Mộng Ước (Bò Sữa Bay Original Soundtrack)",
+        "artist": "Nguyễn Hùng, Mounter",
+        "type": "single",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02809dc843f768283eb7fb0616",
+        "url": "https://open.spotify.com/album/17NysRWpsZcFoU0Pjoy8L9",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3N2NCrqpgy06zfZzzbn9Zw",
+        "title": "Chaand, Coffee Aur Tum",
+        "artist": "Darshan Raval, Arijit Singh, Vishal Bhardwaj, Vishal Mishra",
+        "type": "compilation",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e028c4db7ca410b244a23046c14",
+        "url": "https://open.spotify.com/album/3N2NCrqpgy06zfZzzbn9Zw",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "44KYrnwFXG4ApVURon39Ey",
+        "title": "MAINSTREAM 2",
+        "artist": "Kid Milli, OKASHII",
+        "type": "album",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bad64b3204885f789e0ec507",
+        "url": "https://open.spotify.com/album/44KYrnwFXG4ApVURon39Ey",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "2VNKXl5paa9Yz67nbqUo0s",
+        "title": "2nd Miracle In Cell No. 7 (Original Movie Soundtrack)",
+        "artist": "Rob Deniel, Earl Agustin, Jona",
+        "type": "single",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e0242648a3d3318f32f1c0f9383",
+        "url": "https://open.spotify.com/album/2VNKXl5paa9Yz67nbqUo0s",
+        "total_tracks": 6,
+        "genres": []
+      },
+      {
+        "id": "39VozA1q4zfVFoyCTLTEPn",
+        "title": "Último Aviso",
+        "artist": "La Arrolladora Banda El Limón De Rene Camacho",
+        "type": "single",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02da3d7b9ca2b5e65ed84f4ee6",
+        "url": "https://open.spotify.com/album/39VozA1q4zfVFoyCTLTEPn",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1VGMYaQZ4NjnK5zfgMyTMA",
+        "title": "LUIS ORNELAS / Enganchado En Vivo en LA JUNTADA DE LOS ARTISTAS",
+        "artist": "La Juntada De Los Artistas, Luis Ornelas",
+        "type": "single",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ea1c9593a79f58f8ee73b447",
+        "url": "https://open.spotify.com/album/1VGMYaQZ4NjnK5zfgMyTMA",
+        "total_tracks": 6,
+        "genres": []
+      },
+      {
+        "id": "5qsbfF8N0XBMoo2MvEGLtW",
+        "title": "Issa Vibe (Chillout Mix)",
+        "artist": "Badshah, Payal Dev, VDJ Fly",
+        "type": "single",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e0242bac96ee64162bebb9d669e",
+        "url": "https://open.spotify.com/album/5qsbfF8N0XBMoo2MvEGLtW",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3V46ynrNWhiYmqYr5YK4r9",
+        "title": "Wedding Party Bash",
+        "artist": "Badshah, Diljit Dosanjh, Amit Trivedi",
+        "type": "compilation",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e026deb8240e42618f3d62a86d8",
+        "url": "https://open.spotify.com/album/3V46ynrNWhiYmqYr5YK4r9",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "6Ym3EBe87oDIiMB0dVmI2w",
+        "title": "Две Деца",
+        "artist": "Robi",
+        "type": "single",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e029a39091502c247aacc40ccba",
+        "url": "https://open.spotify.com/album/6Ym3EBe87oDIiMB0dVmI2w",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3l1PV0LGdesviNGcqtSR53",
+        "title": "Cum Te-Am Iubit",
+        "artist": "Florin Cercel",
+        "type": "single",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ed545922ea1906cc53dbfa65",
+        "url": "https://open.spotify.com/album/3l1PV0LGdesviNGcqtSR53",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "42v3hI2q8sJh3AQiBtPpSa",
+        "title": "Só Pra Tocar",
+        "artist": "CountryBeat, Mc Daniel",
+        "type": "single",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b9c7dbcdf63ba0849f281427",
+        "url": "https://open.spotify.com/album/42v3hI2q8sJh3AQiBtPpSa",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5k3iZQaJzk6PQpU7OvIPUl",
+        "title": "Love Wali Sunshine",
+        "artist": "Jubin Nautiyal, Arijit Singh, Darshan Raval, Yasser Desai",
+        "type": "compilation",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e0235752d19e223e2b819b0ac05",
+        "url": "https://open.spotify.com/album/5k3iZQaJzk6PQpU7OvIPUl",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "6XVRZMvLFImIwAkN2uN8c3",
+        "title": "Countryland (Vol. 3)",
+        "artist": "CountryBeat",
+        "type": "single",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e027f81f22f5a7bc88d698946e6",
+        "url": "https://open.spotify.com/album/6XVRZMvLFImIwAkN2uN8c3",
+        "total_tracks": 5,
+        "genres": []
+      },
+      {
+        "id": "6lQYToHvZEvnn4LhRMmn1j",
+        "title": "Vovô da Lancha",
+        "artist": "Boladin 211, MC Leozinho ZS, MC Ryan SP, MC Meno K",
+        "type": "single",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02aeef357802669203fcef496c",
+        "url": "https://open.spotify.com/album/6lQYToHvZEvnn4LhRMmn1j",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "45dSVkSmXeH8z22JiEKS47",
+        "title": "KISS N TELL (English Version)",
+        "artist": "aespa",
+        "type": "single",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c46f5f7b82246ae6095bb1f4",
+        "url": "https://open.spotify.com/album/45dSVkSmXeH8z22JiEKS47",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1BCy6vc25TPC7qyqdysVNa",
+        "title": "My Only One",
+        "artist": "Paul Kim",
+        "type": "single",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b1d88967ba7d3b4c3b5f70f8",
+        "url": "https://open.spotify.com/album/1BCy6vc25TPC7qyqdysVNa",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7ghOfqndW5q5OLVCfxAb4Z",
+        "title": "GOOD MOURNING",
+        "artist": "ASH ISLAND",
+        "type": "single",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e029b2c331e4bdc1ef7f31164a5",
+        "url": "https://open.spotify.com/album/7ghOfqndW5q5OLVCfxAb4Z",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6JYILqkgGJlQuuyxgB1YYU",
+        "title": "Joga Pros Cria de Goiânia",
+        "artist": "Mc Rodrigo do CN, DJ Theo Mantovan, DJ KEEVIN",
+        "type": "single",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e027f1e8a87479381017b1345f5",
+        "url": "https://open.spotify.com/album/6JYILqkgGJlQuuyxgB1YYU",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6ZOWIFZYFugsbSKJofC8R9",
+        "title": "TENERTE BIEN",
+        "artist": "DrefQuila, CLUB HATS",
+        "type": "single",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02976e86259c8c8f8747be53ac",
+        "url": "https://open.spotify.com/album/6ZOWIFZYFugsbSKJofC8R9",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3GhlmZe2NZdVEVEsaxSInl",
+        "title": "Primeiro Eu (Ao Vivo)",
+        "artist": "Léo Foguete",
+        "type": "single",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e026e1475d9e203e65dadbee884",
+        "url": "https://open.spotify.com/album/3GhlmZe2NZdVEVEsaxSInl",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3wR9eSnAAorHTzz4ngQOV4",
+        "title": "AMOR, EL MUNDO NO ES MÍO",
+        "artist": "DrefQuila",
+        "type": "single",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02df244b5b3e3cf534a136ea6e",
+        "url": "https://open.spotify.com/album/3wR9eSnAAorHTzz4ngQOV4",
+        "total_tracks": 6,
+        "genres": []
+      },
+      {
+        "id": "42lB0Sl3GTn5RV8zV4irhS",
+        "title": "Ma Ei Oska Kaine Peaga Peol Mitte Midagi Teha (Hoodtrap)",
+        "artist": "SFprod",
+        "type": "single",
+        "release_date": "2026-11-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e023676aebb3d6773a52d5c94da",
+        "url": "https://open.spotify.com/album/42lB0Sl3GTn5RV8zV4irhS",
+        "total_tracks": 1,
+        "genres": []
+      }
+    ],
+    "2026-11-28": [
+      {
+        "id": "3q9fIKa8xoEUvCI0ZzXCWo",
+        "title": "Jaan Ban Gaye - Wedding Trending Version",
+        "artist": "Mithoon, Vishal Mishra, Asees Kaur",
+        "type": "single",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e020583d46b61cb3a20b688710d",
+        "url": "https://open.spotify.com/album/3q9fIKa8xoEUvCI0ZzXCWo",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1Nv7D1fNUwUpSmXhReglJ9",
+        "title": "Verano 2027",
+        "artist": "Armonía 10 de Walther Lozada",
+        "type": "album",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e020d041ed1117c616159b0d1b1",
+        "url": "https://open.spotify.com/album/1Nv7D1fNUwUpSmXhReglJ9",
+        "total_tracks": 9,
+        "genres": []
+      },
+      {
+        "id": "787ijNZqpqGYfgvuFzsGrn",
+        "title": "LUQUY ANTHEM",
+        "artist": "Yung Ni99, Yello $osa",
+        "type": "single",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e021e1ee49b886c76d7803bccd3",
+        "url": "https://open.spotify.com/album/787ijNZqpqGYfgvuFzsGrn",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3oXTVz1yMhppv3PAYNQ2nK",
+        "title": "24K",
+        "artist": "Al James",
+        "type": "single",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e0242dc18d0d2a758e94ece389d",
+        "url": "https://open.spotify.com/album/3oXTVz1yMhppv3PAYNQ2nK",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1644YOoZb09kdvgJScWV9d",
+        "title": "Closer",
+        "artist": "SixTONES",
+        "type": "single",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02517b83c9e1dfcb01824563b4",
+        "url": "https://open.spotify.com/album/1644YOoZb09kdvgJScWV9d",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7L3ED1d5pJsRhedHKV49Om",
+        "title": "Jannah",
+        "artist": "Al Safir",
+        "type": "album",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e0274d891721295463dc61dffe8",
+        "url": "https://open.spotify.com/album/7L3ED1d5pJsRhedHKV49Om",
+        "total_tracks": 7,
+        "genres": []
+      },
+      {
+        "id": "4jcJLweA4JAoWsO83FQko3",
+        "title": "Sus Paharele Nebunii Mei",
+        "artist": "Nicolae Guta",
+        "type": "single",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e0289955a21cf0ec02bb4f09292",
+        "url": "https://open.spotify.com/album/4jcJLweA4JAoWsO83FQko3",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5FjeBka6efOLe5HJ02LpSE",
+        "title": "Seni ğana",
+        "artist": "Shiza, Мирас Жугунусов",
+        "type": "single",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02940b8522296f2f379d3b1ff1",
+        "url": "https://open.spotify.com/album/5FjeBka6efOLe5HJ02LpSE",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2nPTaQC7rhnaug773Fb0zb",
+        "title": "Khushi Unlimited",
+        "artist": "Jubin Nautiyal, Arijit Singh, Vishal Mishra, Akhil Sachdeva",
+        "type": "compilation",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a0a96991f7cc8d75ce1d4a8c",
+        "url": "https://open.spotify.com/album/2nPTaQC7rhnaug773Fb0zb",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "2xy7ilf51JBM5uQUXidr94",
+        "title": "Happy Anding, Pt. 5 (Original Soundtrack)",
+        "artist": "Kim Na Young",
+        "type": "single",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02acf5533b0063789442d58f13",
+        "url": "https://open.spotify.com/album/2xy7ilf51JBM5uQUXidr94",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "1I8kMRjBpZJGtQ1qg8ZOZZ",
+        "title": "Työkoneiden joulu",
+        "artist": "Puistopartio",
+        "type": "single",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e0221f27917f4bc3a15ddf639ec",
+        "url": "https://open.spotify.com/album/1I8kMRjBpZJGtQ1qg8ZOZZ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4OZ3VKjYpjwg62pGGrHTGB",
+        "title": "SENTA SENTA ESSA É A HORA",
+        "artist": "Mc Rodrigo do CN, DJ Vitinho BR, Silva Mc",
+        "type": "single",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e026c5a93180eef5e30c8140e1c",
+        "url": "https://open.spotify.com/album/4OZ3VKjYpjwg62pGGrHTGB",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5EebCHKJzyyfDmVU6wHS0i",
+        "title": "Kafana na Balkanu",
+        "artist": "Aca Lukas",
+        "type": "single",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e023f6f7074fc4c46ea06b155e2",
+        "url": "https://open.spotify.com/album/5EebCHKJzyyfDmVU6wHS0i",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "34KBPTONUv7zXaUA9GToNL",
+        "title": "Ne slusaj majko",
+        "artist": "Aca Lukas",
+        "type": "single",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f68359f3f0e36bce8a2b2efb",
+        "url": "https://open.spotify.com/album/34KBPTONUv7zXaUA9GToNL",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5gYdhPy6jRXAEPZ0Zk1iOR",
+        "title": "Back i by’n (Sheriff)",
+        "artist": "bibbebaby, Kushko, Joe Rock, Agenda",
+        "type": "single",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e0268bdd19de898733d3b5b33d3",
+        "url": "https://open.spotify.com/album/5gYdhPy6jRXAEPZ0Zk1iOR",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "37UmHBhpqGc6szRJpuWbaJ",
+        "title": "666 (devil’s run)",
+        "artist": "Sjakklubb, Stud",
+        "type": "single",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e026f8bbbf88da53a946aa9f427",
+        "url": "https://open.spotify.com/album/37UmHBhpqGc6szRJpuWbaJ",
         "total_tracks": 1,
         "genres": []
       }
