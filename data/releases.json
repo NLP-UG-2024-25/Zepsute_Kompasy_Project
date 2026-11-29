@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-11-28T15:05:46.143Z",
-  "total": 6463,
+  "fetched_at": "2026-11-29T15:07:41.174Z",
+  "total": 6494,
   "by_date": {
     "2026-05-15": [
       {
@@ -66284,6 +66284,17 @@
         "url": "https://open.spotify.com/album/389Il02hgaPJLbwYTNEjm3",
         "total_tracks": 2,
         "genres": []
+      },
+      {
+        "id": "1FvFf5xivch1Q13ouzmC8o",
+        "title": "I'm a Song",
+        "artist": "Stephen Wilson Jr., Chris Stapleton",
+        "type": "single",
+        "release_date": "2026-11-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e024e70151b91e42f55b7653d2e",
+        "url": "https://open.spotify.com/album/1FvFf5xivch1Q13ouzmC8o",
+        "total_tracks": 1,
+        "genres": []
       }
     ],
     "2026-11-17": [
@@ -66713,6 +66724,17 @@
         "release_date": "2026-11-17",
         "image": "https://i.scdn.co/image/ab67616d00001e02cade9a3040f2920ebfe9400f",
         "url": "https://open.spotify.com/album/0t1GNzuZCrKP5kdsudfOB9",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5hitACdfYcvfAKu1uZqiCK",
+        "title": "The Vacation Song",
+        "artist": "Kacey Musgraves",
+        "type": "single",
+        "release_date": "2026-11-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e1b5da47d13282d8a3e45099",
+        "url": "https://open.spotify.com/album/5hitACdfYcvfAKu1uZqiCK",
         "total_tracks": 1,
         "genres": []
       }
@@ -67167,6 +67189,17 @@
         "image": "https://i.scdn.co/image/ab67616d00001e02881c75db4e6e6fb0131da1ed",
         "url": "https://open.spotify.com/album/2mdJU6zhf64Brced5jdDPE",
         "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5moBYmChzPrvaS0C0TuQop",
+        "title": "Just A Woman",
+        "artist": "Lainey Wilson",
+        "type": "single",
+        "release_date": "2026-11-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02259a4a6e2dbd0c35acd827f9",
+        "url": "https://open.spotify.com/album/5moBYmChzPrvaS0C0TuQop",
+        "total_tracks": 3,
         "genres": []
       }
     ],
@@ -67762,6 +67795,28 @@
         "release_date": "2026-11-19",
         "image": "https://i.scdn.co/image/ab67616d00001e022fa89435dbcfc1d7d4c2e30a",
         "url": "https://open.spotify.com/album/0jgRjaxbK29djrWFc8qcTN",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3OURDHGXmsYZHtOV0z7V2n",
+        "title": "Cookin (from GTAVI: The Album)",
+        "artist": "21 Savage, Grand Theft Auto VI",
+        "type": "single",
+        "release_date": "2026-11-19",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ac669cbc7eedc110bb1d2ba9",
+        "url": "https://open.spotify.com/album/3OURDHGXmsYZHtOV0z7V2n",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6SO08tJ1GFnMqzXLzA9E3t",
+        "title": "Tremendo Desastre",
+        "artist": "Myke Towers, Rauw Alejandro",
+        "type": "single",
+        "release_date": "2026-11-19",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f4760609f0cc4e841c9ebb49",
+        "url": "https://open.spotify.com/album/6SO08tJ1GFnMqzXLzA9E3t",
         "total_tracks": 1,
         "genres": []
       }
@@ -68403,6 +68458,28 @@
         "image": "https://i.scdn.co/image/ab67616d00001e027f62c9c136c0ab9ef78f2d15",
         "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4",
         "total_tracks": 34,
+        "genres": []
+      },
+      {
+        "id": "49Cx6ll4BOruqwiHoPVcIj",
+        "title": "everything i said i am. / everything she said she is.",
+        "artist": "YFN Lucci",
+        "type": "album",
+        "release_date": "2026-11-20",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a5e8257968b743d278ee145b",
+        "url": "https://open.spotify.com/album/49Cx6ll4BOruqwiHoPVcIj",
+        "total_tracks": 27,
+        "genres": []
+      },
+      {
+        "id": "2g2hsxHn04pxaPDvHv834E",
+        "title": "NEW SEASON",
+        "artist": "Forrest Frank",
+        "type": "single",
+        "release_date": "2026-11-20",
+        "image": "https://i.scdn.co/image/ab67616d00001e029734bd816029108da30638fd",
+        "url": "https://open.spotify.com/album/2g2hsxHn04pxaPDvHv834E",
+        "total_tracks": 6,
         "genres": []
       }
     ],
@@ -71476,6 +71553,272 @@
         "release_date": "2026-11-28",
         "image": "https://i.scdn.co/image/ab67616d00001e026f8bbbf88da53a946aa9f427",
         "url": "https://open.spotify.com/album/37UmHBhpqGc6szRJpuWbaJ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4fg9CsAo5reZxI8rSdfczM",
+        "title": "THE MASKED SINGER VIETNAM 2026, TẬP 9",
+        "artist": "The Masked Singer",
+        "type": "album",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a25c127fdea14e40596f0d79",
+        "url": "https://open.spotify.com/album/4fg9CsAo5reZxI8rSdfczM",
+        "total_tracks": 7,
+        "genres": []
+      },
+      {
+        "id": "5XITUCcSCmb5sw0AjsjrG1",
+        "title": "Enganchado En Vivo",
+        "artist": "La Juntada De Los Artistas, CESINHA",
+        "type": "album",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e023fda5894bf8381278628d406",
+        "url": "https://open.spotify.com/album/5XITUCcSCmb5sw0AjsjrG1",
+        "total_tracks": 8,
+        "genres": []
+      },
+      {
+        "id": "16dJqlUtwFLCb6xO2i6koZ",
+        "title": "ZA ZA",
+        "artist": "Kotenceto",
+        "type": "single",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e025b6e46d24d8a7b4fb4da3c26",
+        "url": "https://open.spotify.com/album/16dJqlUtwFLCb6xO2i6koZ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "78SFl0jojkWNPEV7Mp1Hor",
+        "title": "Mafia - Sunt Tare (Live)",
+        "artist": "Nicolae Guta",
+        "type": "single",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e33dcfea9f175b3962f5adda",
+        "url": "https://open.spotify.com/album/78SFl0jojkWNPEV7Mp1Hor",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "31vrIiHPFNZRxDyhKxvzO5",
+        "title": "Pleaca Daca Vrei (Live)",
+        "artist": "Nicolae Guta",
+        "type": "single",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b6c043ff16a8f7f8d686ac50",
+        "url": "https://open.spotify.com/album/31vrIiHPFNZRxDyhKxvzO5",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1Bq1TpGZJ4cgJg0CNKdEX1",
+        "title": "MEGADOM MAGAM",
+        "artist": "Szilver",
+        "type": "single",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e0244e11a6b38e59164759971db",
+        "url": "https://open.spotify.com/album/1Bq1TpGZJ4cgJg0CNKdEX1",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3ITnQVuRbhT0tkg1DnQohs",
+        "title": "Kung Nasabi Ko Lang",
+        "artist": "Pete Groove",
+        "type": "single",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a6b824ef0112afc9e33ab134",
+        "url": "https://open.spotify.com/album/3ITnQVuRbhT0tkg1DnQohs",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0GBMqD888wJYoXTcPZoBqx",
+        "title": "Deejay",
+        "artist": "Ryytel",
+        "type": "single",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a36277a48ed9d3bcabe72951",
+        "url": "https://open.spotify.com/album/0GBMqD888wJYoXTcPZoBqx",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2uTupduNuEF9pvTtRgbCjW",
+        "title": "One Drink, Two Drinks",
+        "artist": "Ryytel",
+        "type": "single",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e020d8042cf1ec80427031fca5a",
+        "url": "https://open.spotify.com/album/2uTupduNuEF9pvTtRgbCjW",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6iUnDCQCemeW3iuXqqe7kP",
+        "title": "Hyper on the Floor",
+        "artist": "Ryytel",
+        "type": "single",
+        "release_date": "2026-11-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02825c9345ee0282d26f2edfb2",
+        "url": "https://open.spotify.com/album/6iUnDCQCemeW3iuXqqe7kP",
+        "total_tracks": 1,
+        "genres": []
+      }
+    ],
+    "2026-11-29": [
+      {
+        "id": "5wynRN5soHpyRWYzLhQGZA",
+        "title": "Triple Threat",
+        "artist": "HOYO-MiX, Sān-Z",
+        "type": "single",
+        "release_date": "2026-11-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c6b5cc6d677d91874fc4c1c0",
+        "url": "https://open.spotify.com/album/5wynRN5soHpyRWYzLhQGZA",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "22IJFTzBN69q29Q99j2OK8",
+        "title": "Kaaval Mizhiye (From \"Athimanoharam\")",
+        "artist": "Jakes Bejoy, K. S. Harisankar, Christakala, Vinayak Sasikumar",
+        "type": "single",
+        "release_date": "2026-11-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e023742805389917e422f19b629",
+        "url": "https://open.spotify.com/album/22IJFTzBN69q29Q99j2OK8",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4kzVn2RcPbHGQCB7pS3YFz",
+        "title": "red flag",
+        "artist": "MACAN",
+        "type": "single",
+        "release_date": "2026-11-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e028caabecb73727f3513d06a23",
+        "url": "https://open.spotify.com/album/4kzVn2RcPbHGQCB7pS3YFz",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7s2iF9NLAQ0jqaHRr1FHx3",
+        "title": "F450",
+        "artist": "Rincon, MC Star Rj, Gaby Hat, AgroTaigo",
+        "type": "single",
+        "release_date": "2026-11-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02580e4137665e8c3b7d6ddfa4",
+        "url": "https://open.spotify.com/album/7s2iF9NLAQ0jqaHRr1FHx3",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "25xmzF2C2bWKWsvypbOSfX",
+        "title": "Urbibi",
+        "artist": "Kalifarniya",
+        "type": "single",
+        "release_date": "2026-11-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f620cb9514901f5b9b2189c8",
+        "url": "https://open.spotify.com/album/25xmzF2C2bWKWsvypbOSfX",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5n7tSpNj8hghohSGUUDKKX",
+        "title": "Shoturi De Belvede",
+        "artist": "Costel Biju",
+        "type": "single",
+        "release_date": "2026-11-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e022eeb883e2856d2c801e81848",
+        "url": "https://open.spotify.com/album/5n7tSpNj8hghohSGUUDKKX",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4ASYJ9i6DOgpJvsKw1bkL9",
+        "title": "Ý TRỜI",
+        "artist": "SIVAN",
+        "type": "single",
+        "release_date": "2026-11-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bc5364b5d41dcb78e870b065",
+        "url": "https://open.spotify.com/album/4ASYJ9i6DOgpJvsKw1bkL9",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1mzpmWUjbnV3sFKvyAuBYB",
+        "title": "Macar doua randuri scrie",
+        "artist": "Florin Salam",
+        "type": "single",
+        "release_date": "2026-11-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d264d62d01909781db30c1f9",
+        "url": "https://open.spotify.com/album/1mzpmWUjbnV3sFKvyAuBYB",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6bTdWGhgfkQjTJad5QFY0U",
+        "title": "ELUTASÍTOTT",
+        "artist": "Szilver",
+        "type": "single",
+        "release_date": "2026-11-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e605176c49c9710ad134e5df",
+        "url": "https://open.spotify.com/album/6bTdWGhgfkQjTJad5QFY0U",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5CrIqBTyfqoMHjXIVk4aOg",
+        "title": "Khwaab Dekhoon - Arijit Singh Vocals Only",
+        "artist": "Arijit Singh, Ram Sampath, Irshad Kamil, Tarannum Malik Jain",
+        "type": "single",
+        "release_date": "2026-11-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d15919db4b31458dedd61ef5",
+        "url": "https://open.spotify.com/album/5CrIqBTyfqoMHjXIVk4aOg",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3iKx3a0r9xF2Lp89oot8iR",
+        "title": "Main Hoon Saath Tere - Wedding Trending Version",
+        "artist": "Arijit Singh",
+        "type": "single",
+        "release_date": "2026-11-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e0299c117af587d4ae083c0eabc",
+        "url": "https://open.spotify.com/album/3iKx3a0r9xF2Lp89oot8iR",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3HjGce9PKXAB072c2HwCfl",
+        "title": "Sukoon & Chai",
+        "artist": "Arijit Singh, Vishal Mishra, Yasser Desai",
+        "type": "compilation",
+        "release_date": "2026-11-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e0261fb59e21fec9184b5dc94ae",
+        "url": "https://open.spotify.com/album/3HjGce9PKXAB072c2HwCfl",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "7buC3oLghoPCXaG8zGUZoH",
+        "title": "Volver Sin Máquina",
+        "artist": "Amara, Dario, Paras Midha, Sachin Railhan",
+        "type": "single",
+        "release_date": "2026-11-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b4abfe2cfa5906fefd690e79",
+        "url": "https://open.spotify.com/album/7buC3oLghoPCXaG8zGUZoH",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "20n11ymlOABRse24tLN2NT",
+        "title": "Māsiņ, brālīt, ej tu nost!",
+        "artist": "GraBulis",
+        "type": "single",
+        "release_date": "2026-11-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b5f624da15b75184e9619695",
+        "url": "https://open.spotify.com/album/20n11ymlOABRse24tLN2NT",
         "total_tracks": 1,
         "genres": []
       }
