@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-11-29T15:07:41.174Z",
-  "total": 6494,
+  "fetched_at": "2026-11-30T18:27:14.938Z",
+  "total": 6532,
   "by_date": {
     "2026-05-15": [
       {
@@ -71820,6 +71820,426 @@
         "image": "https://i.scdn.co/image/ab67616d00001e02b5f624da15b75184e9619695",
         "url": "https://open.spotify.com/album/20n11ymlOABRse24tLN2NT",
         "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3v9COu0jTQcQHIiVQZrj3r",
+        "title": "ברבי",
+        "artist": "Liran Danino",
+        "type": "single",
+        "release_date": "2026-11-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e022874e6974d0bcb02aafaac1e",
+        "url": "https://open.spotify.com/album/3v9COu0jTQcQHIiVQZrj3r",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1MPMd836Xxk1kFAFottO4l",
+        "title": "غلبان (الصحة دي مدمره)",
+        "artist": "Essam Sasa",
+        "type": "single",
+        "release_date": "2026-11-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e024437258c30e05367ae130770",
+        "url": "https://open.spotify.com/album/1MPMd836Xxk1kFAFottO4l",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2ZSfEcbVLlGznOWisWaPdg",
+        "title": "DDM",
+        "artist": "RICO",
+        "type": "single",
+        "release_date": "2026-11-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fd0ee24ff1198ce239f0630e",
+        "url": "https://open.spotify.com/album/2ZSfEcbVLlGznOWisWaPdg",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5KwafYnFHdp16r2Cwi5ccs",
+        "title": "كرستيانو",
+        "artist": "حمو المرشدي",
+        "type": "single",
+        "release_date": "2026-11-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02edd0d7c44a250bfd52d073dc",
+        "url": "https://open.spotify.com/album/5KwafYnFHdp16r2Cwi5ccs",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "28o7cImEyC4teAiJSm3qeU",
+        "title": "اخوكو هو و زي ماهو",
+        "artist": "مصطفي الجن و هادي الصغير - تيم الابداع",
+        "type": "single",
+        "release_date": "2026-11-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c4ea040b2f75f78e75f7fe03",
+        "url": "https://open.spotify.com/album/28o7cImEyC4teAiJSm3qeU",
+        "total_tracks": 1,
+        "genres": []
+      }
+    ],
+    "2026-11-30": [
+      {
+        "id": "0ADq5zqTj3L2vEkl4BWuE9",
+        "title": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+        "artist": "Grand Theft Auto VI",
+        "type": "album",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d3d7cfccd81b573977cda8fe",
+        "url": "https://open.spotify.com/album/0ADq5zqTj3L2vEkl4BWuE9",
+        "total_tracks": 61,
+        "genres": []
+      },
+      {
+        "id": "74DzVwNZTd7U8g15V71tNQ",
+        "title": "Unspecial - The 4th Album",
+        "artist": "TAEYEON",
+        "type": "album",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ea746da090d254c3e524cc37",
+        "url": "https://open.spotify.com/album/74DzVwNZTd7U8g15V71tNQ",
+        "total_tracks": 12,
+        "genres": []
+      },
+      {
+        "id": "5sJujQapFGIpSS3i0MRx2D",
+        "title": "Edición Especial",
+        "artist": "Los Prisioneros",
+        "type": "album",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e0270476bfd04dd892a5ad2316f",
+        "url": "https://open.spotify.com/album/5sJujQapFGIpSS3i0MRx2D",
+        "total_tracks": 33,
+        "genres": []
+      },
+      {
+        "id": "0Ilu3nwuXLsxzbi4q6ykNc",
+        "title": "O my god, Её руки (Hardtekk)",
+        "artist": "Shluzov, NeShluzov",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02880e9a6ad3f89d57250242ac",
+        "url": "https://open.spotify.com/album/0Ilu3nwuXLsxzbi4q6ykNc",
+        "total_tracks": 6,
+        "genres": []
+      },
+      {
+        "id": "7prRF6aj6K99KotcNbhQbM",
+        "title": "El Hob Mokhif",
+        "artist": "George Wassouf",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ce975d89a2609539fff33540",
+        "url": "https://open.spotify.com/album/7prRF6aj6K99KotcNbhQbM",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2p1SVIiemc0BiOe5qWjdAd",
+        "title": "אמאלה",
+        "artist": "רואי אדם",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e8f35bdbe141af266d134783",
+        "url": "https://open.spotify.com/album/2p1SVIiemc0BiOe5qWjdAd",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3kuCdAVVbat7O8B3s9Lgdy",
+        "title": "Dance on Christmas",
+        "artist": "BE:FIRST",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02787e884de33503fe86bddc2b",
+        "url": "https://open.spotify.com/album/3kuCdAVVbat7O8B3s9Lgdy",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6kkXt3wMSylIoxuMKPZIpH",
+        "title": "Gentleman",
+        "artist": "Tml Vibez",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ad03211454085d054f06832c",
+        "url": "https://open.spotify.com/album/6kkXt3wMSylIoxuMKPZIpH",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "20vrth4Y4TpTQRAlNXKmxC",
+        "title": "花見",
+        "artist": "A-Lin",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02af47a55ba188d22c1e2b8e0d",
+        "url": "https://open.spotify.com/album/20vrth4Y4TpTQRAlNXKmxC",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4bRYtPljZpNMoLdU76X4ed",
+        "title": "โจทย์รัก",
+        "artist": "Mirrr",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c44141d8bdedb477721eb09e",
+        "url": "https://open.spotify.com/album/4bRYtPljZpNMoLdU76X4ed",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "13D14LDQRWw9kvhz4erdNf",
+        "title": "Моя половина",
+        "artist": "KhaliF, Jahaik",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e024d55ef9660c81a7829824f08",
+        "url": "https://open.spotify.com/album/13D14LDQRWw9kvhz4erdNf",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4qnayQ5O6xvaWnkrPOJmc4",
+        "title": "Bandido sem Sentimento",
+        "artist": "Mc Rodrigo do CN, Mc J9, DJ Sammer",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ee18f1c8ae258f8e15c83856",
+        "url": "https://open.spotify.com/album/4qnayQ5O6xvaWnkrPOJmc4",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6gLFpPC7PHL6qyz0bEe227",
+        "title": "時間感 【早】",
+        "artist": "陳健安",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d456e3bacdcb47b02177c4e5",
+        "url": "https://open.spotify.com/album/6gLFpPC7PHL6qyz0bEe227",
+        "total_tracks": 6,
+        "genres": []
+      },
+      {
+        "id": "34IJDh3riiBpF6pmGrZjvd",
+        "title": "Памʼятай мене (karmv rmx)",
+        "artist": "SKYLERR, kavabanga Depo kolibri, karmv",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b15580ebb9066a29f6394da6",
+        "url": "https://open.spotify.com/album/34IJDh3riiBpF6pmGrZjvd",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4PcW48CpACPGWBp5Z6TM38",
+        "title": "Kontra (Live at OAKA)",
+        "artist": "Anna Vissi",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e0265d53e12652d87c39bb8f81a",
+        "url": "https://open.spotify.com/album/4PcW48CpACPGWBp5Z6TM38",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6qiIQc99JUPVOqnUWjygTG",
+        "title": "ЗВЪНЯ",
+        "artist": "KSIOR, SISS",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e022bacaaf20c31a22f2cc1b77f",
+        "url": "https://open.spotify.com/album/6qiIQc99JUPVOqnUWjygTG",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6Fq5Q7rRDatKZDXxkKtk4h",
+        "title": "Sweet Dreams",
+        "artist": "TOMORROW X TOGETHER",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fc57da4d68188f908711185b",
+        "url": "https://open.spotify.com/album/6Fq5Q7rRDatKZDXxkKtk4h",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1Hm9uId9AmbnHOP711DV5x",
+        "title": "Entretenimento",
+        "artist": "DJ Glenner, Mc J9, Mc Fidelis",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02032fd9268fcde7002ce908d0",
+        "url": "https://open.spotify.com/album/1Hm9uId9AmbnHOP711DV5x",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "14r2h9a9T8Fl2Uvnp6tgIm",
+        "title": "Lowkey",
+        "artist": "PLAVE, RIIZE",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02970bc062d5da7ff3c633f1d2",
+        "url": "https://open.spotify.com/album/14r2h9a9T8Fl2Uvnp6tgIm",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "29mJqmo6chxjZwwVuriCKh",
+        "title": "Crăciun nefericit",
+        "artist": "Lele, RYSSA",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e0269d5542e75fdbeba57f20bad",
+        "url": "https://open.spotify.com/album/29mJqmo6chxjZwwVuriCKh",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "03afVXsYF25PC8xuYrF4If",
+        "title": "Op de hoge, Hoge daken",
+        "artist": "Alles Kids, Sinterklaasliedjes Alles Kids, Kinderliedjes Om Mee Te Zingen",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a14e1f59e79df842795aa57a",
+        "url": "https://open.spotify.com/album/03afVXsYF25PC8xuYrF4If",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "6lh4MiPGVuGGBO74ZIXSwM",
+        "title": "Araclema Pe Ulița",
+        "artist": "TONI DE LA BRASOV",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e028d58ae4097b5ae22754ee964",
+        "url": "https://open.spotify.com/album/6lh4MiPGVuGGBO74ZIXSwM",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4Mca6nF2YlZWLNMSgbHKfX",
+        "title": "05 (Live)",
+        "artist": "Itay Levi",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02992a623ab35ac204ebeda8ef",
+        "url": "https://open.spotify.com/album/4Mca6nF2YlZWLNMSgbHKfX",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5b4dCFVYCBw4ASYpjF3oo0",
+        "title": "08 (Live)",
+        "artist": "Itay Levi",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e023d25e62f73ff66576bceb3d8",
+        "url": "https://open.spotify.com/album/5b4dCFVYCBw4ASYpjF3oo0",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2TcNS9wAcZzpDYIv54DZe5",
+        "title": "TOMA QUE TOMA",
+        "artist": "Mc Kadu, Gabb MC, Mc J9, MC Neguin da 20",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e0268f7f4cecf46f7b3e9b68002",
+        "url": "https://open.spotify.com/album/2TcNS9wAcZzpDYIv54DZe5",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7a5Fzx5UZ2Y09otQmb0VlD",
+        "title": "בשבילה אתה מלך העולם",
+        "artist": "Hop! Channel, Orit Shalom",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e022c20c6f5c421979981d6897c",
+        "url": "https://open.spotify.com/album/7a5Fzx5UZ2Y09otQmb0VlD",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7mmAA84AOnO0DCj8UkDSvn",
+        "title": "תמיד יחכו לך",
+        "artist": "Hop! Channel, Orit Shalom",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02567ac4710d5cc0862dd27b32",
+        "url": "https://open.spotify.com/album/7mmAA84AOnO0DCj8UkDSvn",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4sOOva8iTftrvUbxGImpJZ",
+        "title": "Sora",
+        "artist": "Aleshen",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e022b382592e7122544046b8ce0",
+        "url": "https://open.spotify.com/album/4sOOva8iTftrvUbxGImpJZ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1rVqcrcRnO9UkdQhMESZmy",
+        "title": "Mi Regalo De Navidad",
+        "artist": "Jay Elite",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ac02e8e6a1a01847ec378f4a",
+        "url": "https://open.spotify.com/album/1rVqcrcRnO9UkdQhMESZmy",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1d7NjbC4Za2KZK9laEME9m",
+        "title": "Teri Meri Kahaani - Wedding Trending Version",
+        "artist": "Arijit Singh, Palak Muchhal, Manoj Yadav",
+        "type": "single",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e021ba5142515f758b2ccaae8f4",
+        "url": "https://open.spotify.com/album/1d7NjbC4Za2KZK9laEME9m",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0P7FcDHbVoQqKhtUlxJNxO",
+        "title": "Midnight Neon",
+        "artist": "Hatsune Miku, Hana",
+        "type": "album",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e022443e6e22ef68aaa7acf13fd",
+        "url": "https://open.spotify.com/album/0P7FcDHbVoQqKhtUlxJNxO",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "7wkPl6qszNg6iIZFAvNcpd",
+        "title": "Haul Away",
+        "artist": "Hatsune Miku, hasora",
+        "type": "album",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f834627ecba4fb523f7c72d4",
+        "url": "https://open.spotify.com/album/7wkPl6qszNg6iIZFAvNcpd",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "7og5j1tY2PKb3WqEBruRKn",
+        "title": "世界中がダンスホ！ (The Whole World Is Dancing!)",
+        "artist": "Hatsune Miku",
+        "type": "album",
+        "release_date": "2026-11-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bbdd89ca10159d551d597969",
+        "url": "https://open.spotify.com/album/7og5j1tY2PKb3WqEBruRKn",
+        "total_tracks": 9,
         "genres": []
       }
     ]
