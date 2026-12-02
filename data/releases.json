@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-11-30T18:27:14.938Z",
-  "total": 6532,
+  "fetched_at": "2026-12-02T01:19:07.229Z",
+  "total": 6564,
   "by_date": {
     "2026-05-15": [
       {
@@ -72240,6 +72240,362 @@
         "image": "https://i.scdn.co/image/ab67616d00001e02bbdd89ca10159d551d597969",
         "url": "https://open.spotify.com/album/7og5j1tY2PKb3WqEBruRKn",
         "total_tracks": 9,
+        "genres": []
+      }
+    ],
+    "2026-12-01": [
+      {
+        "id": "5YbfMA0xnWlvU0pw6Liim2",
+        "title": "Modita Antigua",
+        "artist": "Ryan Castro, SOG",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e0259f556da1c2ae973ab9511dd",
+        "url": "https://open.spotify.com/album/5YbfMA0xnWlvU0pw6Liim2",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3Z2FxWnZ9DDIzhBucn44T4",
+        "title": "Tu Hi Re (Sarangi Version)",
+        "artist": "A.R. Rahman, Hariharan, Kavita Krishnamurthy, Moin",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02cfaa304670944981fcf53c73",
+        "url": "https://open.spotify.com/album/3Z2FxWnZ9DDIzhBucn44T4",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5lnZRVgLhlCTWwpk4Sjb0k",
+        "title": "Louis",
+        "artist": "Eden Muñoz",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e023ee868bca3908f628dcad173",
+        "url": "https://open.spotify.com/album/5lnZRVgLhlCTWwpk4Sjb0k",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0tIeLjFQLgpqM7pF51mdV5",
+        "title": "My Wish",
+        "artist": "D.O.",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e0248ba27875958950c4abd4f2c",
+        "url": "https://open.spotify.com/album/0tIeLjFQLgpqM7pF51mdV5",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4Csxvwv6RWnBMz6VXzlFKA",
+        "title": "Alwatan Mohamed bin Zayed",
+        "artist": "Hussain Aljassmi",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b665a0149b3fce603a8b9bd4",
+        "url": "https://open.spotify.com/album/4Csxvwv6RWnBMz6VXzlFKA",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1O9trZEYPyyD6WPYgxHeLi",
+        "title": "Aasa Aththaan (From \"Pocket Novel\")",
+        "artist": "G. V. Prakash, Shivani Panneerselvam, Yugabharathi",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d5bc3417bcdae304c504f390",
+        "url": "https://open.spotify.com/album/1O9trZEYPyyD6WPYgxHeLi",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3gDByEehSHvWgCty03mraC",
+        "title": "The Guest",
+        "artist": "AKMU",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e026a092425295a9b0927704a2e",
+        "url": "https://open.spotify.com/album/3gDByEehSHvWgCty03mraC",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1WqFT0eVPpKso97NPAoZUQ",
+        "title": "Northern Lights",
+        "artist": "Gat Putch",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a866d789184aeaad3a1d301d",
+        "url": "https://open.spotify.com/album/1WqFT0eVPpKso97NPAoZUQ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "619h3B55m4hP5upVIQfVjs",
+        "title": "E=MCz",
+        "artist": "MC 張天賦",
+        "type": "album",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e020d1b879458f15176e3733b86",
+        "url": "https://open.spotify.com/album/619h3B55m4hP5upVIQfVjs",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "01qYD7dkV921lb5sNcqaeU",
+        "title": "MEGA CALLEJERO FINO RKT 5",
+        "artist": "Callejero Fino, Lea in the Mix, Martin Vegas",
+        "type": "album",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e8eb0d62e5006e77a94635d9",
+        "url": "https://open.spotify.com/album/01qYD7dkV921lb5sNcqaeU",
+        "total_tracks": 7,
+        "genres": []
+      },
+      {
+        "id": "4iRqH6nG1SzolsaqRnFtVa",
+        "title": "About Life",
+        "artist": "Andy Lau",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e023ea9366103743e5ff8f18f22",
+        "url": "https://open.spotify.com/album/4iRqH6nG1SzolsaqRnFtVa",
+        "total_tracks": 6,
+        "genres": []
+      },
+      {
+        "id": "5x2GkHJmEYFvYImZtKwCkU",
+        "title": "SNOWMAN",
+        "artist": "Terence Lam",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e021b7d161f9fd759d8fb19c788",
+        "url": "https://open.spotify.com/album/5x2GkHJmEYFvYImZtKwCkU",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7vOhub2EdKHWlCH85rgMMV",
+        "title": "סדום",
+        "artist": "Eden Ben Zaken",
+        "type": "album",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e0219f178290299d729331bed7b",
+        "url": "https://open.spotify.com/album/7vOhub2EdKHWlCH85rgMMV",
+        "total_tracks": 9,
+        "genres": []
+      },
+      {
+        "id": "2z83LiheIzquSgi87EGhCW",
+        "title": "เพลิงพระนาง (ซีรีส์จาก Netflix)",
+        "artist": "BOWKYLION",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e024d9a9ca09511ae82d20ab5bd",
+        "url": "https://open.spotify.com/album/2z83LiheIzquSgi87EGhCW",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4zH5IglOl2TlS8tPNWILKX",
+        "title": "Yeh Dil Kyu Dhadakta Hai - Jhankar Beats",
+        "artist": "Kumar Sanu, Sadhana Sargam, Hero And King Of Jhankar Studio",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02300c22b017ce8f3f006f512b",
+        "url": "https://open.spotify.com/album/4zH5IglOl2TlS8tPNWILKX",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1rkDvW1vgnl0DcRJFOcNMF",
+        "title": "Samudra Cahaya (From \"5 cm: Revolusi Hati\" Movie)",
+        "artist": "For Revenge, Bounty Ramdhan",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02da4f0bc87349bf7de7709a8c",
+        "url": "https://open.spotify.com/album/1rkDvW1vgnl0DcRJFOcNMF",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6bE9tPrOzoWDfLt6A9JLtK",
+        "title": "CUANDO SEA GRANDE",
+        "artist": "Alleh",
+        "type": "album",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e1c98326c2f17d336abc69da",
+        "url": "https://open.spotify.com/album/6bE9tPrOzoWDfLt6A9JLtK",
+        "total_tracks": 14,
+        "genres": []
+      },
+      {
+        "id": "6S9YtSCxhv2F0FbW6dpevJ",
+        "title": "Kok Masih Rindu? (Slow Bass)",
+        "artist": "Akbar Chalay, Mingse",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e0254a4e941255c4be9ee0c586d",
+        "url": "https://open.spotify.com/album/6S9YtSCxhv2F0FbW6dpevJ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "19JbQBluyJvqvrSEKdFMjl",
+        "title": "Omul cât trăiește învață",
+        "artist": "F.Charm",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02915e7f76a3ecc32bf582aeef",
+        "url": "https://open.spotify.com/album/19JbQBluyJvqvrSEKdFMjl",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6jpwPnUQlXO5DjleTOL1lS",
+        "title": "Oddam Meraity",
+        "artist": "Ahmed Moza",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02989d1af0c8a861585ade19ce",
+        "url": "https://open.spotify.com/album/6jpwPnUQlXO5DjleTOL1lS",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0Lgqj4yqG59VDmy64sTExl",
+        "title": "Bayede (Deluxe)",
+        "artist": "Danya Devs",
+        "type": "album",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e0290a05640beec640f944902d9",
+        "url": "https://open.spotify.com/album/0Lgqj4yqG59VDmy64sTExl",
+        "total_tracks": 17,
+        "genres": []
+      },
+      {
+        "id": "6Xgp5v4LtsrnhHtJSyslX6",
+        "title": "24 Horas",
+        "artist": "DesaKTa2",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bef19e7e83fd64b2c96d5185",
+        "url": "https://open.spotify.com/album/6Xgp5v4LtsrnhHtJSyslX6",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "22MtUWbSASJh0qiQPpNv0T",
+        "title": "Live (Ten Live 2016)",
+        "artist": "Pearl Jam",
+        "type": "album",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e0258ff10dc71842c40b96176a3",
+        "url": "https://open.spotify.com/album/22MtUWbSASJh0qiQPpNv0T",
+        "total_tracks": 13,
+        "genres": []
+      },
+      {
+        "id": "5yH74RuyBFs522fr8yguiF",
+        "title": "Evergreen",
+        "artist": "OFFICIAL HIGE DANDISM",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e0281429cf741c99b4c17c3e4dc",
+        "url": "https://open.spotify.com/album/5yH74RuyBFs522fr8yguiF",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0T7HfjRGHb2v9DdKmchi7O",
+        "title": "Бережи любов",
+        "artist": "Фабрика Зірок, Фонд Олени Пінчук",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f954dc6b3e2a82cd30857ed2",
+        "url": "https://open.spotify.com/album/0T7HfjRGHb2v9DdKmchi7O",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "36NaZjFPYlFjdX0LdeWbFz",
+        "title": "Gemini & Proud",
+        "artist": "SIMILIVINLIFE",
+        "type": "album",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e021175091f50776095ef40b817",
+        "url": "https://open.spotify.com/album/36NaZjFPYlFjdX0LdeWbFz",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "6KkqcrzN2bD4KFtiQkMdIt",
+        "title": "Side Road",
+        "artist": "Hatsune Miku, Hana",
+        "type": "album",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ea2920280a95636038e2f9cd",
+        "url": "https://open.spotify.com/album/6KkqcrzN2bD4KFtiQkMdIt",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "6DthfrTvK80DLVJwUQjiID",
+        "title": "Tailgate on",
+        "artist": "Hatsune Miku, koharu",
+        "type": "album",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ca03f3bec63d4cdbba0fcf5f",
+        "url": "https://open.spotify.com/album/6DthfrTvK80DLVJwUQjiID",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "50JOorEtphvuDpcD26xXzK",
+        "title": "QUE SIGA LLEGANDO LA NAVIDAD",
+        "artist": "Chino Pacas",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e0262fcf37c9793276c49847c40",
+        "url": "https://open.spotify.com/album/50JOorEtphvuDpcD26xXzK",
+        "total_tracks": 6,
+        "genres": []
+      },
+      {
+        "id": "2KygSF6K6Ede8681jBKpnO",
+        "title": "Milied Kuljum",
+        "artist": "The JoyGivers",
+        "type": "album",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e022907f551906d589b0aec6b3d",
+        "url": "https://open.spotify.com/album/2KygSF6K6Ede8681jBKpnO",
+        "total_tracks": 8,
+        "genres": []
+      }
+    ],
+    "2026-12-02": [
+      {
+        "id": "1JShuZU774YPScvqvDmqq8",
+        "title": "Pahadon Mein",
+        "artist": "Shankar Mahadevan, Sameer Anjaan",
+        "type": "single",
+        "release_date": "2026-12-02",
+        "image": "https://i.scdn.co/image/ab67616d00001e026aa7edae095828aecd36d383",
+        "url": "https://open.spotify.com/album/1JShuZU774YPScvqvDmqq8",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0ojE29Q5RAsuhzZ8AwACcg",
+        "title": "Бабушка Люда",
+        "artist": "Ваня Дмитриенко",
+        "type": "single",
+        "release_date": "2026-12-02",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c54ca14423c2ccf1f63cd7c5",
+        "url": "https://open.spotify.com/album/0ojE29Q5RAsuhzZ8AwACcg",
+        "total_tracks": 1,
         "genres": []
       }
     ]
