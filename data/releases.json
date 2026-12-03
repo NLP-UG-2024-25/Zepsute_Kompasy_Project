@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-02T01:19:07.229Z",
-  "total": 6564,
+  "fetched_at": "2026-12-03T06:19:21.363Z",
+  "total": 6602,
   "by_date": {
     "2026-05-15": [
       {
@@ -72573,6 +72573,83 @@
         "url": "https://open.spotify.com/album/2KygSF6K6Ede8681jBKpnO",
         "total_tracks": 8,
         "genres": []
+      },
+      {
+        "id": "50xxB2pic5SGoIuz7ytPMW",
+        "title": "Moster Inc.",
+        "artist": "Carlos Vives, Juanes",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e025e49a0801cd841f0728ff7da",
+        "url": "https://open.spotify.com/album/50xxB2pic5SGoIuz7ytPMW",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "563Qab52kRm3hi4EZHMSEQ",
+        "title": "Shakin' Stevens Christmas Songs",
+        "artist": "Shakin' Stevens",
+        "type": "compilation",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d6f7f6500099caffa9a3883e",
+        "url": "https://open.spotify.com/album/563Qab52kRm3hi4EZHMSEQ",
+        "total_tracks": 45,
+        "genres": []
+      },
+      {
+        "id": "6E8AfqoMXlDPQvnViqgv5F",
+        "title": "Itllu Arjuna (Dialogues) [TELUGU]",
+        "artist": "Thaman S",
+        "type": "album",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e022c528c4212b5816a327706ef",
+        "url": "https://open.spotify.com/album/6E8AfqoMXlDPQvnViqgv5F",
+        "total_tracks": 15,
+        "genres": []
+      },
+      {
+        "id": "7d6uINzDoO9u8yF8DEHVpn",
+        "title": "Taurė",
+        "artist": "Free Finga, Evita Cololo",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a98abb41da0f02f064f416c6",
+        "url": "https://open.spotify.com/album/7d6uINzDoO9u8yF8DEHVpn",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2Vu6cdiBUI4ZWZm655kwMr",
+        "title": "Profesoara & Armăsarul",
+        "artist": "TONI DE LA BRASOV, Maryo Fabrika",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e022ce133b24cfaa081be572bee",
+        "url": "https://open.spotify.com/album/2Vu6cdiBUI4ZWZm655kwMr",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7HZ8UiymUKU93YAvLtQQDZ",
+        "title": "Side Road",
+        "artist": "Hatsune Miku, Hana",
+        "type": "album",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e0211dd9445f358ca866940c405",
+        "url": "https://open.spotify.com/album/7HZ8UiymUKU93YAvLtQQDZ",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "6wVeeflwdCBVbm8Ekebv4r",
+        "title": "The Time Is Now",
+        "artist": "Ryytel",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02be0979bcb7c8f9304a4822dc",
+        "url": "https://open.spotify.com/album/6wVeeflwdCBVbm8Ekebv4r",
+        "total_tracks": 1,
+        "genres": []
       }
     ],
     "2026-12-02": [
@@ -72595,6 +72672,349 @@
         "release_date": "2026-12-02",
         "image": "https://i.scdn.co/image/ab67616d00001e02c54ca14423c2ccf1f63cd7c5",
         "url": "https://open.spotify.com/album/0ojE29Q5RAsuhzZ8AwACcg",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5JPvOthyUqz3k0NrBpst6v",
+        "title": "Malas Ideas (feat. De La Rose)",
+        "artist": "Ozuna",
+        "type": "single",
+        "release_date": "2026-12-02",
+        "image": "https://i.scdn.co/image/ab67616d00001e026dbcd18ee367f7a4603cb9ba",
+        "url": "https://open.spotify.com/album/5JPvOthyUqz3k0NrBpst6v",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6khHhx80AIV1gNt8T9rFHV",
+        "title": "TOP 1",
+        "artist": "Tiago PZK, LALIGA",
+        "type": "single",
+        "release_date": "2026-12-02",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ca1b844a66ce2d7ca1be4762",
+        "url": "https://open.spotify.com/album/6khHhx80AIV1gNt8T9rFHV",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5eqlocSR7I1xmSDxcxgzGH",
+        "title": "Dance Pe Chance",
+        "artist": "Badshah, Nikhita Gandhi, Neha Kakkar, Jonita Gandhi",
+        "type": "compilation",
+        "release_date": "2026-12-02",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ae1d1b291fe19559203d73aa",
+        "url": "https://open.spotify.com/album/5eqlocSR7I1xmSDxcxgzGH",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "5LDkU10TeuFgH7PZz9COvr",
+        "title": "Dil Ke Theatre Meinn (From \"Gunmaaster G9\")",
+        "artist": "Himesh Reshammiya, Sunidhi Chauhan, Keshav Anand, Manoj Muntashir",
+        "type": "single",
+        "release_date": "2026-12-02",
+        "image": "https://i.scdn.co/image/ab67616d00001e02718b9b848e078a3683439b9b",
+        "url": "https://open.spotify.com/album/5LDkU10TeuFgH7PZz9COvr",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7mQvtea2NoeVxcnjRQzlxy",
+        "title": "RICH and RUTHLESS",
+        "artist": "Baggh-e SMG, BIG KAY SMG, Farmaan SMG",
+        "type": "single",
+        "release_date": "2026-12-02",
+        "image": "https://i.scdn.co/image/ab67616d00001e02275bbabf84e7de0057e3356a",
+        "url": "https://open.spotify.com/album/7mQvtea2NoeVxcnjRQzlxy",
+        "total_tracks": 6,
+        "genres": []
+      },
+      {
+        "id": "1hVj0wnReWhNh7I8lYlNli",
+        "title": "Los Favoritos de las P",
+        "artist": "CARABIN3, TURY, SVNTI",
+        "type": "single",
+        "release_date": "2026-12-02",
+        "image": "https://i.scdn.co/image/ab67616d00001e029af899d15b43f12ecb401f35",
+        "url": "https://open.spotify.com/album/1hVj0wnReWhNh7I8lYlNli",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2EnFSSoA8SLzhv1cUlrSNy",
+        "title": "Sentiment Moko",
+        "artist": "KeBlack",
+        "type": "single",
+        "release_date": "2026-12-02",
+        "image": "https://i.scdn.co/image/ab67616d00001e029626856c3db783afda3b31e4",
+        "url": "https://open.spotify.com/album/2EnFSSoA8SLzhv1cUlrSNy",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0nSKNI5YsSuOBMxADJMSJb",
+        "title": "Chak De Boli",
+        "artist": "Sonu Nigam, Jazzy B, Gourov Dasgupta",
+        "type": "single",
+        "release_date": "2026-12-02",
+        "image": "https://i.scdn.co/image/ab67616d00001e02de55be1277c56d6b19c365ad",
+        "url": "https://open.spotify.com/album/0nSKNI5YsSuOBMxADJMSJb",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "46YZM9hGrxKuikLx5vT16U",
+        "title": "OSSOL",
+        "artist": "ZIAD ZAZA",
+        "type": "album",
+        "release_date": "2026-12-02",
+        "image": "https://i.scdn.co/image/ab67616d00001e02aad6c2bd3db2093e88626721",
+        "url": "https://open.spotify.com/album/46YZM9hGrxKuikLx5vT16U",
+        "total_tracks": 7,
+        "genres": []
+      },
+      {
+        "id": "7gHCUn3qj1mwphFfAuHsGX",
+        "title": "الصراحة حلوة",
+        "artist": "حمو المرشدي",
+        "type": "single",
+        "release_date": "2026-12-02",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e083858bd0cf6e9de22f0270",
+        "url": "https://open.spotify.com/album/7gHCUn3qj1mwphFfAuHsGX",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0Uos6orQ3Py8lPdRyB7TTD",
+        "title": "幸せの価値",
+        "artist": "HIRAIDAI",
+        "type": "single",
+        "release_date": "2026-12-02",
+        "image": "https://i.scdn.co/image/ab67616d00001e027328b863da04209c38d96276",
+        "url": "https://open.spotify.com/album/0Uos6orQ3Py8lPdRyB7TTD",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2TTF3rP7EFEeLTLLmONLQi",
+        "title": "Зимова",
+        "artist": "MamaRika",
+        "type": "single",
+        "release_date": "2026-12-02",
+        "image": "https://i.scdn.co/image/ab67616d00001e023f5930956f09d8e720087d56",
+        "url": "https://open.spotify.com/album/2TTF3rP7EFEeLTLLmONLQi",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "76fZNygfTHVBfrL1PfLPOR",
+        "title": "Si Te Vas",
+        "artist": "Ulises Bueno",
+        "type": "single",
+        "release_date": "2026-12-02",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e0b135754fcb669d44baead9",
+        "url": "https://open.spotify.com/album/76fZNygfTHVBfrL1PfLPOR",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4T1ym91qszVDAO802AkAmG",
+        "title": "MEGA GOLDEN",
+        "artist": "ONE N' ONLY",
+        "type": "album",
+        "release_date": "2026-12-02",
+        "image": "https://i.scdn.co/image/ab67616d00001e0264b08e24d29d76cb356aa5da",
+        "url": "https://open.spotify.com/album/4T1ym91qszVDAO802AkAmG",
+        "total_tracks": 12,
+        "genres": []
+      },
+      {
+        "id": "1wSi51n2ffsXXcfgk9qbHU",
+        "title": "Сен болшы",
+        "artist": "Duman",
+        "type": "single",
+        "release_date": "2026-12-02",
+        "image": "https://i.scdn.co/image/ab67616d00001e0216d9446779c1328b07e6ba46",
+        "url": "https://open.spotify.com/album/1wSi51n2ffsXXcfgk9qbHU",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1zTihrmfenDqtz5TDnWOiS",
+        "title": "RENOVATION (Original Motion Picture Soundtrack)",
+        "artist": "Edvards Broders",
+        "type": "album",
+        "release_date": "2026-12-02",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c30cc67bea0316684d297d0a",
+        "url": "https://open.spotify.com/album/1zTihrmfenDqtz5TDnWOiS",
+        "total_tracks": 10,
+        "genres": []
+      }
+    ],
+    "2026-12-03": [
+      {
+        "id": "09yrgJhGBvAVdkblU1GuzJ",
+        "title": "SOLITAIRE",
+        "artist": "Alan Walker, Khalid, ERA",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e02713a4e369d53ea45d6604e17",
+        "url": "https://open.spotify.com/album/09yrgJhGBvAVdkblU1GuzJ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1mLK1urHtYqoLtGTIbXV7y",
+        "title": "Ambulance Ride | Speedboat Sunset [From GTAVI: Original Score]",
+        "artist": "Justice, Grand Theft Auto VI",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e02afaf743dcfdad9e0dfd602a1",
+        "url": "https://open.spotify.com/album/1mLK1urHtYqoLtGTIbXV7y",
+        "total_tracks": 3,
+        "genres": []
+      },
+      {
+        "id": "7mZ41raIsQprRY9s0zQpYb",
+        "title": "הגיע הזמן לחיות",
+        "artist": "Akiva",
+        "type": "album",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e02cc16a744f0884ec50c79cf17",
+        "url": "https://open.spotify.com/album/7mZ41raIsQprRY9s0zQpYb",
+        "total_tracks": 13,
+        "genres": []
+      },
+      {
+        "id": "3Sb94ccs6gprwL19ViZt2d",
+        "title": "Turma do Pagode - Os Melhores Sucessos (Ao Vivo)",
+        "artist": "Turma do Pagode",
+        "type": "compilation",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e0268c3e59452d4072c1a8f96a9",
+        "url": "https://open.spotify.com/album/3Sb94ccs6gprwL19ViZt2d",
+        "total_tracks": 28,
+        "genres": []
+      },
+      {
+        "id": "74Xm8wB3HzSyLMIuu0J3fj",
+        "title": "Live Session on a Bus",
+        "artist": "Kiri T",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d5d6137d2832933fb41cec0c",
+        "url": "https://open.spotify.com/album/74Xm8wB3HzSyLMIuu0J3fj",
+        "total_tracks": 5,
+        "genres": []
+      },
+      {
+        "id": "5DzvSny4e1EYN1H4TMJx1h",
+        "title": "Осень",
+        "artist": "V $ X V PRiNCE",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e1c899e9a5bd9b8e3debbf6a",
+        "url": "https://open.spotify.com/album/5DzvSny4e1EYN1H4TMJx1h",
+        "total_tracks": 3,
+        "genres": []
+      },
+      {
+        "id": "1BZnNxnNw2zuKR12N5NtEp",
+        "title": "คืนคำ",
+        "artist": "guncharlie, Ink Waruntorn",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b470ac2bd5ed9b803268f018",
+        "url": "https://open.spotify.com/album/1BZnNxnNw2zuKR12N5NtEp",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5xcJlMWT2PFUIF0LYyZ4TJ",
+        "title": "2100 (Madwalk Version)",
+        "artist": "Katerina Lioliou",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e0202a022b2910c8c5d3c43d58d",
+        "url": "https://open.spotify.com/album/5xcJlMWT2PFUIF0LYyZ4TJ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0TElHh99ZkaRjshpiMMwvc",
+        "title": "Rorisang",
+        "artist": "Sam Deep",
+        "type": "album",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e02189bf3b1e1b03eec59174ad9",
+        "url": "https://open.spotify.com/album/0TElHh99ZkaRjshpiMMwvc",
+        "total_tracks": 18,
+        "genres": []
+      },
+      {
+        "id": "4pmapHBxarxJHPFf0nYYxb",
+        "title": "В бокалі Асті",
+        "artist": "Анна Трінчер",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e0257580eb415461dce343efd6b",
+        "url": "https://open.spotify.com/album/4pmapHBxarxJHPFf0nYYxb",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7weGbBtIKDPoYwMaPosD2g",
+        "title": "Despertar",
+        "artist": "Mc Paiva ZS",
+        "type": "album",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e027c4c174b1f75197acb7974eb",
+        "url": "https://open.spotify.com/album/7weGbBtIKDPoYwMaPosD2g",
+        "total_tracks": 16,
+        "genres": []
+      },
+      {
+        "id": "5LInFHaBGWp6a7BIqVVqrf",
+        "title": "ارجع يا ابنها",
+        "artist": "Eslam Kabonga, حوده بوده",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e029cf7d308110dfc59b385300d",
+        "url": "https://open.spotify.com/album/5LInFHaBGWp6a7BIqVVqrf",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4lo5nbbCtscVZJOdT1vZlu",
+        "title": "Резил",
+        "artist": "Selina, Gabriella",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e0238fc68e23311c1e94312588a",
+        "url": "https://open.spotify.com/album/4lo5nbbCtscVZJOdT1vZlu",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6FZMpYoMq3wNJutZiuS53z",
+        "title": "Popo Sem Capota",
+        "artist": "Murillo e LT no Beat, MC Leozinho ZS, MC Meno K, Mc Kadu",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fafebd7a051c3a790545230d",
+        "url": "https://open.spotify.com/album/6FZMpYoMq3wNJutZiuS53z",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6Rx3TiJMR1p1YeNiQMejjx",
+        "title": "Move It",
+        "artist": "Danior, Tunisino",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e020e30144c399e5ffd107ebde0",
+        "url": "https://open.spotify.com/album/6Rx3TiJMR1p1YeNiQMejjx",
         "total_tracks": 1,
         "genres": []
       }
