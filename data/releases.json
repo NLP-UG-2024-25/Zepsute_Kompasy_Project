@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-03T06:19:21.363Z",
-  "total": 6602,
+  "fetched_at": "2026-12-04T14:21:40.326Z",
+  "total": 6651,
   "by_date": {
     "2026-05-15": [
       {
@@ -72850,6 +72850,17 @@
         "url": "https://open.spotify.com/album/1zTihrmfenDqtz5TDnWOiS",
         "total_tracks": 10,
         "genres": []
+      },
+      {
+        "id": "5P1E0shbrnVqczSMQonoN6",
+        "title": "Mangalyam Thanthunaane (From \"Hello Kadhal\")",
+        "artist": "G. V. Prakash, Sublahshini, Vivek",
+        "type": "single",
+        "release_date": "2026-12-02",
+        "image": "https://i.scdn.co/image/ab67616d00001e02443398ee8108903853f78174",
+        "url": "https://open.spotify.com/album/5P1E0shbrnVqczSMQonoN6",
+        "total_tracks": 1,
+        "genres": []
       }
     ],
     "2026-12-03": [
@@ -73016,6 +73027,536 @@
         "image": "https://i.scdn.co/image/ab67616d00001e020e30144c399e5ffd107ebde0",
         "url": "https://open.spotify.com/album/6Rx3TiJMR1p1YeNiQMejjx",
         "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "46usMaMchiqRsPqLEVrriB",
+        "title": "Pisteando Con La Regida, Vol. 4",
+        "artist": "Fuerza Regida",
+        "type": "album",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e0299949350953295f0c171db27",
+        "url": "https://open.spotify.com/album/46usMaMchiqRsPqLEVrriB",
+        "total_tracks": 18,
+        "genres": []
+      },
+      {
+        "id": "3YoKuTYZjPL2dfiRkABjoN",
+        "title": "GRUPO FRONTERA - LIVE FROM RED ROCKS",
+        "artist": "Grupo Frontera",
+        "type": "album",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e62913a689c83ef8081a6421",
+        "url": "https://open.spotify.com/album/3YoKuTYZjPL2dfiRkABjoN",
+        "total_tracks": 17,
+        "genres": []
+      },
+      {
+        "id": "1ytcEORAVmz4KcN5zrgncu",
+        "title": "Mi Gran Amor",
+        "artist": "Luis Miguel",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f1a2e8a82c262954849578f9",
+        "url": "https://open.spotify.com/album/1ytcEORAVmz4KcN5zrgncu",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1Z3myZsKrsxeqOBxAYLbEP",
+        "title": "Sobredosis de Amor",
+        "artist": "Jasiel Nuñez",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e0218df2e3bbf53c5fcf04e69f0",
+        "url": "https://open.spotify.com/album/1Z3myZsKrsxeqOBxAYLbEP",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "29ymexxoPbIuJg4Y7j6JaU",
+        "title": "Christmas with John Williams",
+        "artist": "John Williams, Boston Pops Orchestra, Tanglewood Festival Chorus",
+        "type": "album",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e027d2cca9040ea7cb3f59bed66",
+        "url": "https://open.spotify.com/album/29ymexxoPbIuJg4Y7j6JaU",
+        "total_tracks": 31,
+        "genres": []
+      },
+      {
+        "id": "1nEcDPHutEtjsWpvjHuPhR",
+        "title": "LNMLDM",
+        "artist": "Hades66",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e0230c6441076b24df8cbb57445",
+        "url": "https://open.spotify.com/album/1nEcDPHutEtjsWpvjHuPhR",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "763xmfHsa9P0kjtr2MX6Tq",
+        "title": "Human Space Volt",
+        "artist": "Zoé, Portugal. The Man",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e0208d9df0c37a96bad117a50fa",
+        "url": "https://open.spotify.com/album/763xmfHsa9P0kjtr2MX6Tq",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "1Nr41IZ17SU86OlP26EGvz",
+        "title": "Price of the Throne (From \"Rajan Vagaiyaraa\")",
+        "artist": "Sai Abhyankkar, Nick Johnathan, Kaber Vasuki",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e0237b523957aaf48f396da60a3",
+        "url": "https://open.spotify.com/album/1Nr41IZ17SU86OlP26EGvz",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1FCStH5yvcqppCa8pxjIB3",
+        "title": "Pa Mi",
+        "artist": "Morad",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e020dcf4a938cf4c6aea70c2e8e",
+        "url": "https://open.spotify.com/album/1FCStH5yvcqppCa8pxjIB3",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1pj17lg9hh0BiVsQsLr57v",
+        "title": "SUPERCAR",
+        "artist": "Sơn Tùng M-TP",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fdecc480169adcc0fddeea54",
+        "url": "https://open.spotify.com/album/1pj17lg9hh0BiVsQsLr57v",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3P4RTLfP8Kn5cyVkb4pbSD",
+        "title": "TÚ SIN YO (Live)",
+        "artist": "Maria Becerra",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d337aa77db7057a5ee87d9f0",
+        "url": "https://open.spotify.com/album/3P4RTLfP8Kn5cyVkb4pbSD",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "1IrxyNc8Gl6YblSQ8l542c",
+        "title": "CHIMBIAR",
+        "artist": "Kidd Voodoo, Maluma, Los Money Makers",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b9d7f7ecd41fb35edd27e37c",
+        "url": "https://open.spotify.com/album/1IrxyNc8Gl6YblSQ8l542c",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "305wYMaaj8bmBDnTCaiWRf",
+        "title": "PZRIN",
+        "artist": "João Gomes",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e0214c409f50ddb3cd8ecfd222d",
+        "url": "https://open.spotify.com/album/305wYMaaj8bmBDnTCaiWRf",
+        "total_tracks": 6,
+        "genres": []
+      }
+    ],
+    "2026-12-04": [
+      {
+        "id": "2f7JhEmEf2GbjY4DFHYz04",
+        "title": "Calico Christmas",
+        "artist": "Lana Del Rey",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e02be7a7944cf37e5c6d6eec354",
+        "url": "https://open.spotify.com/album/2f7JhEmEf2GbjY4DFHYz04",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7yjR2B0JiR6Kh9mRJXe9Q7",
+        "title": "hate that i made you love me (live from the eternal sunshine tour)",
+        "artist": "Ariana Grande",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e023a1282fb0b6d478734b69231",
+        "url": "https://open.spotify.com/album/7yjR2B0JiR6Kh9mRJXe9Q7",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4ysgmf8CDiFnWhqIEMQdbs",
+        "title": "The End Of The World (From “Avengers: Doomsday”)",
+        "artist": "SIENNA SPIRO",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e027b4556c80ff59de9f48ddcdb",
+        "url": "https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1u6R98sEt2C9SynmVhaGIc",
+        "title": "The Divine Feminine Live",
+        "artist": "Mac Miller",
+        "type": "album",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e0235ecf308f316a389c861ae41",
+        "url": "https://open.spotify.com/album/1u6R98sEt2C9SynmVhaGIc",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "5hzS5QSUJe2kGT7vkC4TF9",
+        "title": "Mariah Carey: Christmas Favorites",
+        "artist": "Mariah Carey",
+        "type": "album",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a3d575573fbeb82d52c29321",
+        "url": "https://open.spotify.com/album/5hzS5QSUJe2kGT7vkC4TF9",
+        "total_tracks": 7,
+        "genres": []
+      },
+      {
+        "id": "2k1MsoTyM2T2rPVIOH0gst",
+        "title": "WHAM! 10 Days in China - The Live EP",
+        "artist": "Wham!",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e445888815334dc4b9572a64",
+        "url": "https://open.spotify.com/album/2k1MsoTyM2T2rPVIOH0gst",
+        "total_tracks": 4,
+        "genres": []
+      },
+      {
+        "id": "0rNsOpPFYgrrnsoUwNkmaP",
+        "title": "FRESH (Deluxe)",
+        "artist": "Lil Baby",
+        "type": "album",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e0231075e1a9eaa70b527aae399",
+        "url": "https://open.spotify.com/album/0rNsOpPFYgrrnsoUwNkmaP",
+        "total_tracks": 21,
+        "genres": []
+      },
+      {
+        "id": "2VT387QL2wUp6pu4xBcI6Z",
+        "title": "Throw It Back Abow (Promiscuous) (Bass Boosted)",
+        "artist": "Nelly Furtado, Timbaland, ShantiiP",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e028068788b5311b0e2434352e4",
+        "url": "https://open.spotify.com/album/2VT387QL2wUp6pu4xBcI6Z",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7IiehbeFMdgi1QPxBuS6Yv",
+        "title": "Made My Night (Holiday Remix)",
+        "artist": "LE SSERAFIM",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e0250d51a791561db55a2b0648a",
+        "url": "https://open.spotify.com/album/7IiehbeFMdgi1QPxBuS6Yv",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "2zne7ZyXbrUS1Va9Y57l2v",
+        "title": "Mr. Know It All (From Preservation Hall)",
+        "artist": "Teddy Swims, Preservation Hall Jazz Band",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e02888167afefbbe8e0f4e394dc",
+        "url": "https://open.spotify.com/album/2zne7ZyXbrUS1Va9Y57l2v",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "5lLpvbs6D3ibQ3dsVGA7XR",
+        "title": "Pal Norte (From the Motion Picture \"Campeón Gabacho\")",
+        "artist": "Arcángel, Campeón Gabacho",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a038a59c30f98c8720d35d97",
+        "url": "https://open.spotify.com/album/5lLpvbs6D3ibQ3dsVGA7XR",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0UBpFGONbBfRUgLdpb8HfN",
+        "title": "My Only Wish (This Year) (Way 2 Nice Remix)",
+        "artist": "Britney Spears, Way 2 Nice",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e02385318beceb19ec2c796ce15",
+        "url": "https://open.spotify.com/album/0UBpFGONbBfRUgLdpb8HfN",
+        "total_tracks": 4,
+        "genres": []
+      },
+      {
+        "id": "1vm2Ehx9dFRHwkx3SYTBoJ",
+        "title": "Tiny Harris Presents: A Harris Family Christmas",
+        "artist": "T.I., Tameka Tiny Harris, Xscape, Young Dro",
+        "type": "album",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f8f3f6c2a053df7a51f89419",
+        "url": "https://open.spotify.com/album/1vm2Ehx9dFRHwkx3SYTBoJ",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "4Jwhfk6wfFj48ceVxSlj0M",
+        "title": "Doomsday (From \"MARVEL Rivals: Galactic Tunes Vol. 3\")",
+        "artist": "ATEEZ, NetEase Sound Team",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e0268bfce5723663aa03b19dc1a",
+        "url": "https://open.spotify.com/album/4Jwhfk6wfFj48ceVxSlj0M",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "4hDWpsdTt2O6axbwSlDbD8",
+        "title": "Birky",
+        "artist": "Tyga",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e024ec295ef2fe31f16e9c5a696",
+        "url": "https://open.spotify.com/album/4hDWpsdTt2O6axbwSlDbD8",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6411Cf5ebrIlU1qrcbBNgm",
+        "title": "The Last Show: One More for the Road - The Finale (Live From Nashville)",
+        "artist": "Alan Jackson",
+        "type": "album",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ed8c789bf7d8df44d2dbdb20",
+        "url": "https://open.spotify.com/album/6411Cf5ebrIlU1qrcbBNgm",
+        "total_tracks": 25,
+        "genres": []
+      },
+      {
+        "id": "5LkWlnabGtHMArFuot30wo",
+        "title": "What Now ?",
+        "artist": "fakemink",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e0220317b5b8928c25ba9b3e498",
+        "url": "https://open.spotify.com/album/5LkWlnabGtHMArFuot30wo",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0u767lahqzQC2K2ptgKqiW",
+        "title": "Missing",
+        "artist": "Gabry Ponte, Frankyeffe",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e023304ed0e70780d55f7f9e54d",
+        "url": "https://open.spotify.com/album/0u767lahqzQC2K2ptgKqiW",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4ML9jRoZKX8Q366TrXOj7b",
+        "title": "Prender",
+        "artist": "J Alvarez, Franco \"El Gorilla\", Indica Nay",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ea652317f531d05f835d3f66",
+        "url": "https://open.spotify.com/album/4ML9jRoZKX8Q366TrXOj7b",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4kQV2Tiy6DmJuB7ygrXyQv",
+        "title": "ENCORE (Extended Version)",
+        "artist": "Tokio Hotel",
+        "type": "album",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a8298b0de524188266ef8575",
+        "url": "https://open.spotify.com/album/4kQV2Tiy6DmJuB7ygrXyQv",
+        "total_tracks": 14,
+        "genres": []
+      },
+      {
+        "id": "2GPHZ6FJennECcAt9DaA3b",
+        "title": "It's Like That",
+        "artist": "Alok, Volkoder, Run–D.M.C.",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e023762cd3fa4039d0b6ee03848",
+        "url": "https://open.spotify.com/album/2GPHZ6FJennECcAt9DaA3b",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1k05g2mdEz0kqr7n0gSKD4",
+        "title": "left/right",
+        "artist": "Ely Oaks, LAVINIA",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d3f30a16c2f42aa12562ccf9",
+        "url": "https://open.spotify.com/album/1k05g2mdEz0kqr7n0gSKD4",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2X7BHr9rKRwLeRo5Vph4ds",
+        "title": "Ensemble",
+        "artist": "GIMS",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e0246b4402c7e7f5627704ff976",
+        "url": "https://open.spotify.com/album/2X7BHr9rKRwLeRo5Vph4ds",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0OsnjgTr0MiIECsFdbSl7s",
+        "title": "Handa Akong Subukan",
+        "artist": "Cup of Joe, Wilbert Ross",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c168575d9a9fb2f0053fb173",
+        "url": "https://open.spotify.com/album/0OsnjgTr0MiIECsFdbSl7s",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6H7JQsqrGDcoJmYOlnwoYm",
+        "title": "Krótka EPka na koniec roku, bo jeszcze kończę album, który wydam po ZORZY.",
+        "artist": "Dawid Podsiadło",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e029088b3f611a0d98cb68e39fe",
+        "url": "https://open.spotify.com/album/6H7JQsqrGDcoJmYOlnwoYm",
+        "total_tracks": 5,
+        "genres": []
+      },
+      {
+        "id": "7a4FmHOSca6iT5pLIcrx3R",
+        "title": "амели",
+        "artist": "DJ ZUP RAlii",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ed69649494f8d6882daf1182",
+        "url": "https://open.spotify.com/album/7a4FmHOSca6iT5pLIcrx3R",
+        "total_tracks": 4,
+        "genres": []
+      },
+      {
+        "id": "4KOTj5gZVdvgCowcdO5YJo",
+        "title": "Inmensa Minoría",
+        "artist": "Alcolirykoz",
+        "type": "album",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e022f69f49c07bc937244d90b5d",
+        "url": "https://open.spotify.com/album/4KOTj5gZVdvgCowcdO5YJo",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "6f3INtBrSPvgcrEJ9Y3Zge",
+        "title": "告白",
+        "artist": "Ayumu Imazu",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fdda3465bc28aca473de058a",
+        "url": "https://open.spotify.com/album/6f3INtBrSPvgcrEJ9Y3Zge",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4nS1hH6HPcM8eiAzWvy4FF",
+        "title": "电影《偷偷藏不住》影视原声带·藏不住的告白",
+        "artist": "颜人中, 房東的貓, Shi Shi, 張洢豪",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e024e1b6a6dcb26c24eeeb14254",
+        "url": "https://open.spotify.com/album/4nS1hH6HPcM8eiAzWvy4FF",
+        "total_tracks": 4,
+        "genres": []
+      },
+      {
+        "id": "1YfGjUUgjs3DwyPYbpLk5Z",
+        "title": "Thiên Lý Ơi (Version 2)",
+        "artist": "Jack - J97",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ca6ce63bacb16e327633bcf1",
+        "url": "https://open.spotify.com/album/1YfGjUUgjs3DwyPYbpLk5Z",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3TCF6mvPvBqDccMDzNgduv",
+        "title": "Fruitcake (30th Anniversary Remix and Remaster)",
+        "artist": "Eraserheads",
+        "type": "album",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e0240300f5910e8de5224960c65",
+        "url": "https://open.spotify.com/album/3TCF6mvPvBqDccMDzNgduv",
+        "total_tracks": 22,
+        "genres": []
+      },
+      {
+        "id": "5M9bKgU3IoRTHa1fvhpl9P",
+        "title": "Needhane (Slowed & Reverbed)",
+        "artist": "Yuvan Shankar Raja, Pa. Vijay, The Independeners",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e023d83f257789a039231d8fb09",
+        "url": "https://open.spotify.com/album/5M9bKgU3IoRTHa1fvhpl9P",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2oiR6BLJlfnqVCwpCi7bx7",
+        "title": "Pakotão Exageradu",
+        "artist": "MC Jvila, DJ Madruga, DJ GUT-ORIGINAL",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e02be484ab48123cdecfad2f35b",
+        "url": "https://open.spotify.com/album/2oiR6BLJlfnqVCwpCi7bx7",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0fhcyhwx4DVsJtRtPtb3Ep",
+        "title": "ALIVE DEAD RAVER",
+        "artist": "Darren Ross",
+        "type": "album",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e0280b54dbf6033640d3b1bcc9a",
+        "url": "https://open.spotify.com/album/0fhcyhwx4DVsJtRtPtb3Ep",
+        "total_tracks": 30,
+        "genres": []
+      },
+      {
+        "id": "0hvgthkuvH4K5IcUZmaAH0",
+        "title": "ech weess net",
+        "artist": "dekhar",
+        "type": "single",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e02025d18ba669102059457caf2",
+        "url": "https://open.spotify.com/album/0hvgthkuvH4K5IcUZmaAH0",
+        "total_tracks": 7,
         "genres": []
       }
     ]
