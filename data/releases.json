@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-05T15:14:44.788Z",
-  "total": 6693,
+  "fetched_at": "2026-12-06T15:17:15.660Z",
+  "total": 6726,
   "by_date": {
     "2026-05-15": [
       {
@@ -72650,6 +72650,17 @@
         "url": "https://open.spotify.com/album/6wVeeflwdCBVbm8Ekebv4r",
         "total_tracks": 1,
         "genres": []
+      },
+      {
+        "id": "4JMqKaK9LMXwsXWDVQgp8A",
+        "title": "Para Que Regreses",
+        "artist": "Fuerza Regida, Calle 24",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f19d5bef3c157085af8f1e20",
+        "url": "https://open.spotify.com/album/4JMqKaK9LMXwsXWDVQgp8A",
+        "total_tracks": 1,
+        "genres": []
       }
     ],
     "2026-12-02": [
@@ -73170,6 +73181,116 @@
         "image": "https://i.scdn.co/image/ab67616d00001e0214c409f50ddb3cd8ecfd222d",
         "url": "https://open.spotify.com/album/305wYMaaj8bmBDnTCaiWRf",
         "total_tracks": 6,
+        "genres": []
+      },
+      {
+        "id": "23WhpwazK6X0MNfunIGzat",
+        "title": "Company Pt. 4 (feat. USHER)",
+        "artist": "Don Toliver, USHER",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e02eebf40da09e0e19cea489942",
+        "url": "https://open.spotify.com/album/23WhpwazK6X0MNfunIGzat",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6S8YuuASEAxf41coi4TD1x",
+        "title": "NITROUS",
+        "artist": "Don Toliver",
+        "type": "album",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ad0dbb36cb180aab1a3e17ae",
+        "url": "https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x",
+        "total_tracks": 15,
+        "genres": []
+      },
+      {
+        "id": "0XWUddZay17BoAzb8PiUYd",
+        "title": "Es de Tejas",
+        "artist": "Fuerza Regida",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e028bc262b59c9ba413965cc917",
+        "url": "https://open.spotify.com/album/0XWUddZay17BoAzb8PiUYd",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5EnUAG904GsJEGenRGq68B",
+        "title": "2 MUCH $ (feat. THE-DREAM)",
+        "artist": "Don Toliver, THE-DREAM",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e0279657c753059b2c3c9d223fb",
+        "url": "https://open.spotify.com/album/5EnUAG904GsJEGenRGq68B",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6c0bH07ArL4RZQmB4F3yEf",
+        "title": "SURREAL (feat. SAILORR)",
+        "artist": "Don Toliver, SAILORR",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e021741d32eb370c56b0e7aa4e5",
+        "url": "https://open.spotify.com/album/6c0bH07ArL4RZQmB4F3yEf",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5bhSh98wMsobvZ1dFngEPg",
+        "title": "Leave This Moment (feat. Malcolm Todd)",
+        "artist": "Don Toliver, Malcolm Todd",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e02945a12d5e508f8a8573f168d",
+        "url": "https://open.spotify.com/album/5bhSh98wMsobvZ1dFngEPg",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6YnpmV2GlpzQFRqNrdfbXj",
+        "title": "MSG (feat. SZA)",
+        "artist": "Don Toliver, SZA",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e020c823a63b889d9068a43db76",
+        "url": "https://open.spotify.com/album/6YnpmV2GlpzQFRqNrdfbXj",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2VxqjaxpW4yQyaQkHb1qOA",
+        "title": "FRESH",
+        "artist": "Lil Baby",
+        "type": "album",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e0311f156938e7ed2d90a2f6",
+        "url": "https://open.spotify.com/album/2VxqjaxpW4yQyaQkHb1qOA",
+        "total_tracks": 21,
+        "genres": []
+      },
+      {
+        "id": "4q7ui1gwBHc7SlK41aJyZb",
+        "title": "La Noche Perfecta",
+        "artist": "Fuerza Regida, Neton Vega",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e021fecc806a78d1be77416a998",
+        "url": "https://open.spotify.com/album/4q7ui1gwBHc7SlK41aJyZb",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "24vAnnyP9sR1ZO4DW1PzhX",
+        "title": "altafarra_remix",
+        "artist": "KAROL G, La Obsesion",
+        "type": "single",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c7764881dbb6b0e56a1e4dbb",
+        "url": "https://open.spotify.com/album/24vAnnyP9sR1ZO4DW1PzhX",
+        "total_tracks": 1,
         "genres": []
       }
     ],
@@ -74020,6 +74141,250 @@
         "release_date": "2026-12-05",
         "image": "https://i.scdn.co/image/ab67616d00001e024e6c561ed3e0235034ea6c91",
         "url": "https://open.spotify.com/album/6lbz20RhRppdzpHdn4246h",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "05M7DzqEaVgUOy7d9II9Kv",
+        "title": "THE MASKED SINGER VIETNAM 2026, TẬP 10",
+        "artist": "The Masked Singer",
+        "type": "album",
+        "release_date": "2026-12-05",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ca1e38be1fc1872d0b802b2d",
+        "url": "https://open.spotify.com/album/05M7DzqEaVgUOy7d9II9Kv",
+        "total_tracks": 7,
+        "genres": []
+      },
+      {
+        "id": "7JdroCNITU7mOJXGvTAIuU",
+        "title": "La Paella",
+        "artist": "Jombriel, Jøtta",
+        "type": "single",
+        "release_date": "2026-12-05",
+        "image": "https://i.scdn.co/image/ab67616d00001e02812476e918e8091887091970",
+        "url": "https://open.spotify.com/album/7JdroCNITU7mOJXGvTAIuU",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1zatwFASRVWFNXnMSddyZL",
+        "title": "6 AM (En Vivo) [Live]",
+        "artist": "Luister La Voz",
+        "type": "single",
+        "release_date": "2026-12-05",
+        "image": "https://i.scdn.co/image/ab67616d00001e02dfa7156719ee017d5bfe47ae",
+        "url": "https://open.spotify.com/album/1zatwFASRVWFNXnMSddyZL",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "10JNEZeTd8dhQ0g53d9lvl",
+        "title": "Te Cuidaré (En Vivo) [Live]",
+        "artist": "Luister La Voz",
+        "type": "single",
+        "release_date": "2026-12-05",
+        "image": "https://i.scdn.co/image/ab67616d00001e022650e5a4ceaaea5dff91a20c",
+        "url": "https://open.spotify.com/album/10JNEZeTd8dhQ0g53d9lvl",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1TtkdOTcp5HF44Q3zRn6oB",
+        "title": "All in",
+        "artist": "Vito Bambino",
+        "type": "single",
+        "release_date": "2026-12-05",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d02e40913dcd799599d61f3f",
+        "url": "https://open.spotify.com/album/1TtkdOTcp5HF44Q3zRn6oB",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6bZz0IEkj2GNr0WvmcElZv",
+        "title": "BIG STEPPA (Hjemmesnekk)",
+        "artist": "BORGHINI, STEPPAZ",
+        "type": "single",
+        "release_date": "2026-12-05",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fdc462c83f8202318cedc465",
+        "url": "https://open.spotify.com/album/6bZz0IEkj2GNr0WvmcElZv",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "79uTYm1MRhp1BRWaq9Dfo0",
+        "title": "Por El Resto De Mi Vida (En Vivo) [Live]",
+        "artist": "Luister La Voz",
+        "type": "single",
+        "release_date": "2026-12-05",
+        "image": "https://i.scdn.co/image/ab67616d00001e024ee5fbafcaae66c7d5e227db",
+        "url": "https://open.spotify.com/album/79uTYm1MRhp1BRWaq9Dfo0",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5MvCZQZU24WNM9QEYIglOV",
+        "title": "Niżvoga",
+        "artist": "Liston",
+        "type": "single",
+        "release_date": "2026-12-05",
+        "image": "https://i.scdn.co/image/ab67616d00001e027f8f19fec77a1346e49f3613",
+        "url": "https://open.spotify.com/album/5MvCZQZU24WNM9QEYIglOV",
+        "total_tracks": 1,
+        "genres": []
+      }
+    ],
+    "2026-12-06": [
+      {
+        "id": "5OkzlDjpj6ZwNCHK15VA5V",
+        "title": "Chandranigintha Sundari (From \"Seetharamaraju \")",
+        "artist": "Sid Sriram, Raghavendra V., Dhananjay Ranjan, Keerthi krishnappaa",
+        "type": "single",
+        "release_date": "2026-12-06",
+        "image": "https://i.scdn.co/image/ab67616d00001e020528984a172450310d55a672",
+        "url": "https://open.spotify.com/album/5OkzlDjpj6ZwNCHK15VA5V",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1IhgEp3fR5b468q848ERla",
+        "title": "Tag",
+        "artist": "Shiva Choudhary, Jkt Fouji, Vaishali Choudhary",
+        "type": "single",
+        "release_date": "2026-12-06",
+        "image": "https://i.scdn.co/image/ab67616d00001e029782945daa567eec9dbae414",
+        "url": "https://open.spotify.com/album/1IhgEp3fR5b468q848ERla",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2RV3kU72AXIBsPkt1W5p29",
+        "title": "Yaadon Ka Safar",
+        "artist": "Mithoon, Shashwat Sachdev, Stebin Ben, B Praak",
+        "type": "compilation",
+        "release_date": "2026-12-06",
+        "image": "https://i.scdn.co/image/ab67616d00001e02806bd25905226aeafe2e7e4b",
+        "url": "https://open.spotify.com/album/2RV3kU72AXIBsPkt1W5p29",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "4LEcYeIMfTxYa2U83zxh0T",
+        "title": "Ochii aia rai",
+        "artist": "Florin Salam",
+        "type": "single",
+        "release_date": "2026-12-06",
+        "image": "https://i.scdn.co/image/ab67616d00001e0240f0d3f345ec43bcb764ef71",
+        "url": "https://open.spotify.com/album/4LEcYeIMfTxYa2U83zxh0T",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5pvEBD25DfpFMBDfXd7k0R",
+        "title": "ORDA",
+        "artist": "Shiza",
+        "type": "single",
+        "release_date": "2026-12-06",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e424ddc1dd5a796c1038e483",
+        "url": "https://open.spotify.com/album/5pvEBD25DfpFMBDfXd7k0R",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1ZwEQsPTgyD2EllD8ePye4",
+        "title": "WAKANDA",
+        "artist": "SURIYA MQT",
+        "type": "single",
+        "release_date": "2026-12-06",
+        "image": "https://i.scdn.co/image/ab67616d00001e020c7cb96006242c38f88cd3ba",
+        "url": "https://open.spotify.com/album/1ZwEQsPTgyD2EllD8ePye4",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6NtpjkJyqNP8eiyC08yb1d",
+        "title": "FRUITOPIA",
+        "artist": "Hatsune Miku, Otomania",
+        "type": "album",
+        "release_date": "2026-12-06",
+        "image": "https://i.scdn.co/image/ab67616d00001e0267d50c30885ac81984e07e59",
+        "url": "https://open.spotify.com/album/6NtpjkJyqNP8eiyC08yb1d",
+        "total_tracks": 18,
+        "genres": []
+      },
+      {
+        "id": "3hehflDUd6ihTZ4H89cLCg",
+        "title": "HVIEZDNA NOC",
+        "artist": "Momo",
+        "type": "single",
+        "release_date": "2026-12-06",
+        "image": "https://i.scdn.co/image/ab67616d00001e0249e8f1902aa37b0c2fe6f1c8",
+        "url": "https://open.spotify.com/album/3hehflDUd6ihTZ4H89cLCg",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4S09lffY7XaX0CfPbDdOUr",
+        "title": "Árið á enda",
+        "artist": "Memfismafían, Sigurður Guðmundsson",
+        "type": "single",
+        "release_date": "2026-12-06",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a016cec6463d83d2c38726a8",
+        "url": "https://open.spotify.com/album/4S09lffY7XaX0CfPbDdOUr",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3CILCSMmjfnXFtvbVuxqWy",
+        "title": "Matia Klista",
+        "artist": "Lived",
+        "type": "single",
+        "release_date": "2026-12-06",
+        "image": "https://i.scdn.co/image/ab67616d00001e023891190c78914197d0e66bd8",
+        "url": "https://open.spotify.com/album/3CILCSMmjfnXFtvbVuxqWy",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6aN42QXkHdrpE5iIhxBnG6",
+        "title": "KABARÉ",
+        "artist": "Szilver, Bruno X Spacc",
+        "type": "single",
+        "release_date": "2026-12-06",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a9330b236e0f699908d17bc8",
+        "url": "https://open.spotify.com/album/6aN42QXkHdrpE5iIhxBnG6",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3YA2HpCBTQMIl34VHPPFgV",
+        "title": "FÉLHOLTAN",
+        "artist": "Szilver",
+        "type": "single",
+        "release_date": "2026-12-06",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ebb5bee74d79f6c64c2e502b",
+        "url": "https://open.spotify.com/album/3YA2HpCBTQMIl34VHPPFgV",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4tT4vhViTXMCFpcvinRB8n",
+        "title": "Bamse: Rövarjul i Småköping (Del 6)",
+        "artist": "Bamse",
+        "type": "album",
+        "release_date": "2026-12-06",
+        "image": "https://i.scdn.co/image/ab67616d00001e02de0bdda6544a7ebd5af97522",
+        "url": "https://open.spotify.com/album/4tT4vhViTXMCFpcvinRB8n",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "0GgQAyOHBEqi7Ww7rgIUZP",
+        "title": "jarto de la politica",
+        "artist": "100tifico",
+        "type": "single",
+        "release_date": "2026-12-06",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bc89b718bf03a1aed9d3c7c4",
+        "url": "https://open.spotify.com/album/0GgQAyOHBEqi7Ww7rgIUZP",
         "total_tracks": 1,
         "genres": []
       }
