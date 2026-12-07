@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-06T15:17:15.660Z",
-  "total": 6726,
+  "fetched_at": "2026-12-07T18:32:53.416Z",
+  "total": 6757,
   "by_date": {
     "2026-05-15": [
       {
@@ -74385,6 +74385,351 @@
         "release_date": "2026-12-06",
         "image": "https://i.scdn.co/image/ab67616d00001e02bc89b718bf03a1aed9d3c7c4",
         "url": "https://open.spotify.com/album/0GgQAyOHBEqi7Ww7rgIUZP",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "67hpg225orp1DFigrMX7me",
+        "title": "خلتنى اخاف (Acoustic Remix)",
+        "artist": "Sherine",
+        "type": "single",
+        "release_date": "2026-12-06",
+        "image": "https://i.scdn.co/image/ab67616d00001e0251478e8873895687aef6a955",
+        "url": "https://open.spotify.com/album/67hpg225orp1DFigrMX7me",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1tmUKlf0Qj8y0x4WkYZk7j",
+        "title": "LIVE FROM YT MUSIC NIGHTS",
+        "artist": "Lege-Cy",
+        "type": "album",
+        "release_date": "2026-12-06",
+        "image": "https://i.scdn.co/image/ab67616d00001e02295709c6ce6103f2699a3ad3",
+        "url": "https://open.spotify.com/album/1tmUKlf0Qj8y0x4WkYZk7j",
+        "total_tracks": 11,
+        "genres": []
+      },
+      {
+        "id": "14ckufggX7rweyVuucCk4o",
+        "title": "خمسة هدوء ( نو اند نو )",
+        "artist": "مصطفي الجن و هادي الصغير - تيم الابداع",
+        "type": "single",
+        "release_date": "2026-12-06",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d3f77f0109af2a3e20350ea7",
+        "url": "https://open.spotify.com/album/14ckufggX7rweyVuucCk4o",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6cYyKDYbLXuZqbhk3qLZ18",
+        "title": "زيرو مستواك",
+        "artist": "حمو المرشدي",
+        "type": "single",
+        "release_date": "2026-12-06",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e991a1f516af031fe49965a9",
+        "url": "https://open.spotify.com/album/6cYyKDYbLXuZqbhk3qLZ18",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0xSiJxrIc4M2ohefhUMxu8",
+        "title": "بتشتم طب عادى ما تشتم",
+        "artist": "حمو المرشدي",
+        "type": "single",
+        "release_date": "2026-12-06",
+        "image": "https://i.scdn.co/image/ab67616d00001e02cadec0ce077a4e36a548f7c0",
+        "url": "https://open.spotify.com/album/0xSiJxrIc4M2ohefhUMxu8",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7boChxhmxCvGJrlAOIm2sk",
+        "title": "اديك السر",
+        "artist": "حمو المرشدي",
+        "type": "single",
+        "release_date": "2026-12-06",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b7945d0bdcfb61d322e723c2",
+        "url": "https://open.spotify.com/album/7boChxhmxCvGJrlAOIm2sk",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6GNdSkL59APCguHXf8rMho",
+        "title": "سامح اللك ياما عنى",
+        "artist": "حمو المرشدي",
+        "type": "single",
+        "release_date": "2026-12-06",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f76e665a12015eb6f0362ba4",
+        "url": "https://open.spotify.com/album/6GNdSkL59APCguHXf8rMho",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5Bjvjq2Ef6YRu7Dd9Yexxz",
+        "title": "بينا نلعب",
+        "artist": "حمو المرشدي",
+        "type": "single",
+        "release_date": "2026-12-06",
+        "image": "https://i.scdn.co/image/ab67616d00001e02158f1c4812c91bafaa5ce9ce",
+        "url": "https://open.spotify.com/album/5Bjvjq2Ef6YRu7Dd9Yexxz",
+        "total_tracks": 1,
+        "genres": []
+      }
+    ],
+    "2026-12-07": [
+      {
+        "id": "01GF12876WzZee9F8IMTRE",
+        "title": "A Great Big Holiday Jam '26",
+        "artist": "Bryan Adams",
+        "type": "album",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b6ee51e103637884b920bd6f",
+        "url": "https://open.spotify.com/album/01GF12876WzZee9F8IMTRE",
+        "total_tracks": 14,
+        "genres": []
+      },
+      {
+        "id": "03q3B24ElmPmjtGuGWaAXk",
+        "title": "No Se La Vivan",
+        "artist": "Ezzy R, Megadivo Produce",
+        "type": "single",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e02affefae8a4a4e85b32d855ba",
+        "url": "https://open.spotify.com/album/03q3B24ElmPmjtGuGWaAXk",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1kOduTMUdWfG40n28mvxLK",
+        "title": "我不難過",
+        "artist": "Ronghao Li",
+        "type": "single",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e0236e9fb7a9ffe5569e3814cd0",
+        "url": "https://open.spotify.com/album/1kOduTMUdWfG40n28mvxLK",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "07JAMCLc98B9CKe3VJM9j3",
+        "title": "JESUS",
+        "artist": "Julliany Souza",
+        "type": "album",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a8d01403245eee436b730e7c",
+        "url": "https://open.spotify.com/album/07JAMCLc98B9CKe3VJM9j3",
+        "total_tracks": 7,
+        "genres": []
+      },
+      {
+        "id": "068qvz00LLeQ5MBDwGQOkF",
+        "title": "Mehfil-E-Sangeet",
+        "artist": "Amit Trivedi, Madhubanti Bagchi, QARAN, Ash King",
+        "type": "compilation",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e028ac3ba8964d709c8e55a8bd1",
+        "url": "https://open.spotify.com/album/068qvz00LLeQ5MBDwGQOkF",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "4RdDYZOwtEwPj2CaCaA4Nw",
+        "title": "Homesick",
+        "artist": "BILLKIN",
+        "type": "single",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f2847633b7685fd6114f1d56",
+        "url": "https://open.spotify.com/album/4RdDYZOwtEwPj2CaCaA4Nw",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "78ITIOuQMPNSe0isTBrAEV",
+        "title": "Push Your Limits Hindi",
+        "artist": "Thaman S, SAMBATA, Vishal Mishra, Daler Mehndi",
+        "type": "compilation",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e289875f9b79fad948e63be8",
+        "url": "https://open.spotify.com/album/78ITIOuQMPNSe0isTBrAEV",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "6MAPbPoTlVvYqygI25vWhF",
+        "title": "Halchal (From \"SURYA\") - Single",
+        "artist": "Udit Narayan, Alka Yagnik, Sameer Anjaan, Aadesh Shrivastava",
+        "type": "single",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e0271a1f67d0ec9904df06a7c29",
+        "url": "https://open.spotify.com/album/6MAPbPoTlVvYqygI25vWhF",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5IXiLqaIlfDp5FBa2tWbSo",
+        "title": "FLOREXER",
+        "artist": "Feid, Silvestre Dangond",
+        "type": "single",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e02554246443c57a98c8700c514",
+        "url": "https://open.spotify.com/album/5IXiLqaIlfDp5FBa2tWbSo",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5sJgmmtlcOTTH1gBIes3bK",
+        "title": "¡Ay Corazón!",
+        "artist": "Yuridia",
+        "type": "single",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e02048544f0fdaba5cf38259c65",
+        "url": "https://open.spotify.com/album/5sJgmmtlcOTTH1gBIes3bK",
+        "total_tracks": 5,
+        "genres": []
+      },
+      {
+        "id": "5HemDpur0yfmvV3WLZ2c9X",
+        "title": "Quintal dos Perigoso",
+        "artist": "Mc Don Juan, Mc Jhey, DJ João Marconex",
+        "type": "single",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e023a71a45e5b1c3aaf8ba56712",
+        "url": "https://open.spotify.com/album/5HemDpur0yfmvV3WLZ2c9X",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2U6rhrT5MeEbu5NehFS55r",
+        "title": "БЯГАШ",
+        "artist": "Dim4ou",
+        "type": "single",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e026eac5eeee4f3b44cabea49cd",
+        "url": "https://open.spotify.com/album/2U6rhrT5MeEbu5NehFS55r",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5OVY4hUR2rYKi2nuAB0FOd",
+        "title": "derschönstetaginmeinemleben (Live mit Fäaschti Kids-Chor)",
+        "artist": "FäaschtBänkler",
+        "type": "single",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e028336f6601ae3fd0d064908cc",
+        "url": "https://open.spotify.com/album/5OVY4hUR2rYKi2nuAB0FOd",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5AwFJxYDwYjpQuf9sCU3Da",
+        "title": "Winter Special Album",
+        "artist": "NMIXX",
+        "type": "single",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d7d8900288da430a157e5a76",
+        "url": "https://open.spotify.com/album/5AwFJxYDwYjpQuf9sCU3Da",
+        "total_tracks": 6,
+        "genres": []
+      },
+      {
+        "id": "32jGGwITSyedFGhvzRwvIr",
+        "title": "Demi Sebuah Nama (Sea Games Malaysia 2027)",
+        "artist": "Dato' Sri Siti Nurhaliza",
+        "type": "single",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e02dae43fa8507b914b46abb13c",
+        "url": "https://open.spotify.com/album/32jGGwITSyedFGhvzRwvIr",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7w5XHumVWOjDtz6k08uvzb",
+        "title": "Remember Our Name (Sea Games Malaysia 2027)",
+        "artist": "Dato' Sri Siti Nurhaliza",
+        "type": "single",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e021741753ba2ed8722c6327a92",
+        "url": "https://open.spotify.com/album/7w5XHumVWOjDtz6k08uvzb",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1ccHVY7DWrMKEJG5KxQBdt",
+        "title": "Clima Tá Dahora Assim",
+        "artist": "Mc Kadu, Mc PHS, Mc Neguinho PRT, MC Neguin da 20",
+        "type": "single",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e029b60caadd94c7661ffdae982",
+        "url": "https://open.spotify.com/album/1ccHVY7DWrMKEJG5KxQBdt",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5rxl3cYBPZfP3RZ6WCmLOe",
+        "title": "Bamse: Rövarjul i Småköping (Del 7)",
+        "artist": "Bamse",
+        "type": "album",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e026227c8fcddb2701467cd96ce",
+        "url": "https://open.spotify.com/album/5rxl3cYBPZfP3RZ6WCmLOe",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "2e4kETFCZjXzCwyF82Yvlh",
+        "title": "Is Karam Ka Karoon Shukr Kaise (Remix)",
+        "artist": "Nusrat Fateh Ali Khan, Sachin Gupta",
+        "type": "single",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e0227184e69da832459c8b5eaea",
+        "url": "https://open.spotify.com/album/2e4kETFCZjXzCwyF82Yvlh",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7gdi157WbBnTbRxMsEK7ER",
+        "title": "Bina Mahi Kiven Dil Parchavan (Remix)",
+        "artist": "Nusrat Fateh Ali Khan, Sachin Gupta",
+        "type": "single",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e024e2535af69b3081b25af8581",
+        "url": "https://open.spotify.com/album/7gdi157WbBnTbRxMsEK7ER",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "27mXbXa6hKWZKkhU5z0qS3",
+        "title": "Diva",
+        "artist": "PĖRLE",
+        "type": "single",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e023540e519d5d07cc6b3f6fe11",
+        "url": "https://open.spotify.com/album/27mXbXa6hKWZKkhU5z0qS3",
+        "total_tracks": 1,
+        "genres": []
+      }
+    ],
+    "2026-12-08": [
+      {
+        "id": "6z70GCFnN0fWhss1c6tCXc",
+        "title": "痛苦的詮釋",
+        "artist": "Miriam Yeung",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e021bde0163bbd9628610252915",
+        "url": "https://open.spotify.com/album/6z70GCFnN0fWhss1c6tCXc",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2V9R4jOhpDYAcRVHs8VYm5",
+        "title": "Tore Naina",
+        "artist": "Shankar Mahadevan, Pratibha Singh Baghel, Javed Akhtar",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e023b01cf771e14dd960c4a79e8",
+        "url": "https://open.spotify.com/album/2V9R4jOhpDYAcRVHs8VYm5",
         "total_tracks": 1,
         "genres": []
       }
