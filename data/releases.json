@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-07T18:32:53.416Z",
-  "total": 6757,
+  "fetched_at": "2026-12-08T17:43:02.075Z",
+  "total": 6791,
   "by_date": {
     "2026-05-15": [
       {
@@ -73292,6 +73292,17 @@
         "url": "https://open.spotify.com/album/24vAnnyP9sR1ZO4DW1PzhX",
         "total_tracks": 1,
         "genres": []
+      },
+      {
+        "id": "0kufyRn6sR5QQdCpAUh9fF",
+        "title": "NITROUS",
+        "artist": "Don Toliver",
+        "type": "album",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bc103922646a81df582b88a3",
+        "url": "https://open.spotify.com/album/0kufyRn6sR5QQdCpAUh9fF",
+        "total_tracks": 16,
+        "genres": []
       }
     ],
     "2026-12-04": [
@@ -74708,6 +74719,105 @@
         "url": "https://open.spotify.com/album/27mXbXa6hKWZKkhU5z0qS3",
         "total_tracks": 1,
         "genres": []
+      },
+      {
+        "id": "7iDT6lS1OaZfFuJRTd2FL1",
+        "title": "El Titi",
+        "artist": "Ryan Castro, SOG",
+        "type": "single",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e020b3b9c56c509fc2455239f97",
+        "url": "https://open.spotify.com/album/7iDT6lS1OaZfFuJRTd2FL1",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2BbeoYz6pOgSRiLgQkEIeQ",
+        "title": "Taht Rayet Mohmmed",
+        "artist": "Hussain Aljassmi",
+        "type": "single",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d36e1b9c34db1a51242d1e9f",
+        "url": "https://open.spotify.com/album/2BbeoYz6pOgSRiLgQkEIeQ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4TJKg8KnrsW5bQ4wNN70Yq",
+        "title": "Ghost Face Killah",
+        "artist": "Sidhu Moose Wala, Dev Ocean",
+        "type": "single",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e024fc4c5711bedbb4ab7f68ac1",
+        "url": "https://open.spotify.com/album/4TJKg8KnrsW5bQ4wNN70Yq",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7xrlTzov5hHcNG5czqyU3j",
+        "title": "Palmen aus Plastik 10",
+        "artist": "Bonez MC, RAF Camora",
+        "type": "album",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e025599bcb63ebed78ec3dece11",
+        "url": "https://open.spotify.com/album/7xrlTzov5hHcNG5czqyU3j",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "32tISTcmNxTT3iMHlnZls2",
+        "title": "Loco x Volver (Versión Salsa)",
+        "artist": "Maluma, Grupo Niche",
+        "type": "single",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e0230e0d0e4889ab76cf4f8832f",
+        "url": "https://open.spotify.com/album/32tISTcmNxTT3iMHlnZls2",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3Go6jpdZpp3ih24fTENJqf",
+        "title": "Менікі",
+        "artist": "Ernar Aidar",
+        "type": "single",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e026eabc40198131f5076d70b9f",
+        "url": "https://open.spotify.com/album/3Go6jpdZpp3ih24fTENJqf",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0QlH1CMIdIaF3nw4Pr7hYD",
+        "title": "ضرب ضرب صاروخ اللي هدانا",
+        "artist": "Eslam Kabonga",
+        "type": "single",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e026c127086e641876377503320",
+        "url": "https://open.spotify.com/album/0QlH1CMIdIaF3nw4Pr7hYD",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6TWVrEPW9WnecZFnvWVRnp",
+        "title": "مش عايز كلام كتير بليز",
+        "artist": "Eslam Kabonga",
+        "type": "single",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e02575e34548b9ec20fbe3bf9dd",
+        "url": "https://open.spotify.com/album/6TWVrEPW9WnecZFnvWVRnp",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3ehU9A3LEfUYBG2zrDYsJM",
+        "title": "Never Forgive You",
+        "artist": "Ryytel",
+        "type": "single",
+        "release_date": "2026-12-07",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c62d9ecd55827fbaff3896f7",
+        "url": "https://open.spotify.com/album/3ehU9A3LEfUYBG2zrDYsJM",
+        "total_tracks": 2,
+        "genres": []
       }
     ],
     "2026-12-08": [
@@ -74731,6 +74841,272 @@
         "image": "https://i.scdn.co/image/ab67616d00001e023b01cf771e14dd960c4a79e8",
         "url": "https://open.spotify.com/album/2V9R4jOhpDYAcRVHs8VYm5",
         "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2ZxcjsacUnNIs4mpiQDlCs",
+        "title": "cho phép yeu",
+        "artist": "tlinh",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e0234eb98d1455352bece4034b3",
+        "url": "https://open.spotify.com/album/2ZxcjsacUnNIs4mpiQDlCs",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1nTBX0dSqhVgzvozpT0oUY",
+        "title": "PISCIS",
+        "artist": "Jere Klein",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e5174f2d117842810bc434c9",
+        "url": "https://open.spotify.com/album/1nTBX0dSqhVgzvozpT0oUY",
+        "total_tracks": 4,
+        "genres": []
+      },
+      {
+        "id": "5RYu0lPy6Kp6BUaNAsBhnv",
+        "title": "Into The Morning",
+        "artist": "Amble",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e02285f377793fb6ea03b2435bf",
+        "url": "https://open.spotify.com/album/5RYu0lPy6Kp6BUaNAsBhnv",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4reqWZst3AeSzPsirFIBKD",
+        "title": "wonderland33",
+        "artist": "ONDA ANDAR",
+        "type": "album",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e021adba0a04762c5fb2f56e528",
+        "url": "https://open.spotify.com/album/4reqWZst3AeSzPsirFIBKD",
+        "total_tracks": 7,
+        "genres": []
+      },
+      {
+        "id": "6Bw4F2ury11t1achdnUfG8",
+        "title": "Zaalima - Synthwave Mix",
+        "artist": "Arijit Singh, Harshdeep Kaur, VDJ Fly, Amlan Barua",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e02990e098851ac8a3c77d25718",
+        "url": "https://open.spotify.com/album/6Bw4F2ury11t1achdnUfG8",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "12zLDl8NqifqtY9QaFBBnE",
+        "title": "Buggy",
+        "artist": "Felipe Amorim, Tília",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e028ae7e114ece81d9049acf4d0",
+        "url": "https://open.spotify.com/album/12zLDl8NqifqtY9QaFBBnE",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4UujXOYIxnzDU6QpcgapME",
+        "title": "Ilha Bela",
+        "artist": "Aaron Modesto, MC GP, MD Chefe, Marquinho no Beat",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e02245747a575a0706c138c1124",
+        "url": "https://open.spotify.com/album/4UujXOYIxnzDU6QpcgapME",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4cMqFNXIfpQ6o5cH3LI8rH",
+        "title": "Iliggos (Arcade, Antonis Dimitriadis Remix)",
+        "artist": "Antonis Remos, Antonis Dimitriadis, ARCADE",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f8c89737487beb3d0ddf263a",
+        "url": "https://open.spotify.com/album/4cMqFNXIfpQ6o5cH3LI8rH",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1oiDmlUCjQ4ynCOlPHgw0w",
+        "title": "Signal Part 2 (Original Television Soundtrack), Pt. 1",
+        "artist": "Choi Yu Ree",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ec0269b49bc1f2fa1016b6b6",
+        "url": "https://open.spotify.com/album/1oiDmlUCjQ4ynCOlPHgw0w",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "4wJoLRSI2kW9Mbgefzt1sL",
+        "title": "Polonia",
+        "artist": "Vito Bambino",
+        "type": "album",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e021dd26a6b2d4862316af82cf0",
+        "url": "https://open.spotify.com/album/4wJoLRSI2kW9Mbgefzt1sL",
+        "total_tracks": 16,
+        "genres": []
+      },
+      {
+        "id": "6y53HthDI8qxRSuT0uVq6F",
+        "title": "Waktu Yang Dinanti: Final Chapter (Studio Session)",
+        "artist": "Ungu",
+        "type": "album",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fb417e27fe925293e000c817",
+        "url": "https://open.spotify.com/album/6y53HthDI8qxRSuT0uVq6F",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "0iz0eQ8r1tcfaUddU2uVl9",
+        "title": "Pastel",
+        "artist": "LEE MU JIN",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c1141c99fbde7a3590cebf21",
+        "url": "https://open.spotify.com/album/0iz0eQ8r1tcfaUddU2uVl9",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3sIbVV0HcUJ8CYMrp9qmtB",
+        "title": "Kumari (Slowed & Reverbed)",
+        "artist": "Harris Jayaraj, Vairamuthu, Shankar Mahadevan, Harini",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e021b08e266c2cf3f8724586125",
+        "url": "https://open.spotify.com/album/3sIbVV0HcUJ8CYMrp9qmtB",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0GI4gMoXvyt95oInixZK3d",
+        "title": "EASY THOUGHTS",
+        "artist": "Loco",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e022b75073f7a321b9da653f299",
+        "url": "https://open.spotify.com/album/0GI4gMoXvyt95oInixZK3d",
+        "total_tracks": 8,
+        "genres": []
+      },
+      {
+        "id": "3qvw3lEX9GAOfua50x5973",
+        "title": "Tuyo",
+        "artist": "Jay Elite",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e025defc3e539b4f1328d10795f",
+        "url": "https://open.spotify.com/album/3qvw3lEX9GAOfua50x5973",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6Z4X1qonSgGMIA9p4Rz7MZ",
+        "title": "Beat Box",
+        "artist": "Mc Livinho, Yuri Redicopa, DJ WENDREW",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e0227690fa519360980e7d3c3f3",
+        "url": "https://open.spotify.com/album/6Z4X1qonSgGMIA9p4Rz7MZ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3bJxYkl9n6ync7KlWF1Qoe",
+        "title": "VÀO LÀ BẮN",
+        "artist": "BigDaddy",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e0234c01ea5f0d8d0da460d0f56",
+        "url": "https://open.spotify.com/album/3bJxYkl9n6ync7KlWF1Qoe",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "7s0R5yuUCidy7Ak63lZviD",
+        "title": "CHROME BABY",
+        "artist": "Young Multi",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e022978862e4b611b8fd52b13e3",
+        "url": "https://open.spotify.com/album/7s0R5yuUCidy7Ak63lZviD",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0X5hyHbUfjMUSr84pqN2SC",
+        "title": "الجدعنه ودتني جوه حديد حطتني ( اسد يلا مالك في ايه )",
+        "artist": "مصطفي الجن و هادي الصغير - تيم الابداع",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d9915f5098ccc17128a249b4",
+        "url": "https://open.spotify.com/album/0X5hyHbUfjMUSr84pqN2SC",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3DjyJhb8PTxcDu5WcVuq3t",
+        "title": "Medley Coral das Quebradas",
+        "artist": "Mc DR, Mc Chaverin, MC Kauan PV, Vital",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e021a0493d6390f973d81d613e8",
+        "url": "https://open.spotify.com/album/3DjyJhb8PTxcDu5WcVuq3t",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6oGv2QpSgXrzct5mc8BogI",
+        "title": "Picota do Chefe",
+        "artist": "Mc Kadu, Mc Dena, Mc Kanhoto, MC Menor da VG",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d80db27685cf0c324bfc5143",
+        "url": "https://open.spotify.com/album/6oGv2QpSgXrzct5mc8BogI",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2ZB957PiSQ1nQl7OL7V4pg",
+        "title": "80 Pieces for Classical Piano",
+        "artist": "Wolfgang Amadeus Mozart, Frédéric Chopin, Claude Debussy, Johann Sebastian Bach, Erik Satie, Ludwig van Beethoven, Felix Mendelssohn, Pyotr Ilyich Tchaikovsky, Franz Liszt, Franz Schubert",
+        "type": "album",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e020a4eea10ed58f6f04fe84af4",
+        "url": "https://open.spotify.com/album/2ZB957PiSQ1nQl7OL7V4pg",
+        "total_tracks": 80,
+        "genres": []
+      },
+      {
+        "id": "2K3LTxgopbAU0roslxnndP",
+        "title": "Everyday",
+        "artist": "Muribern",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e028a3a8afa291b432bec4c2031",
+        "url": "https://open.spotify.com/album/2K3LTxgopbAU0roslxnndP",
+        "total_tracks": 1,
+        "genres": []
+      }
+    ],
+    "2026-12-09": [
+      {
+        "id": "50I1cpBcZhpWm7RsEqlgTS",
+        "title": "N=MIXX (Japanese ver.)",
+        "artist": "NMIXX",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e0278af49f5d62c78bebbe23d6e",
+        "url": "https://open.spotify.com/album/50I1cpBcZhpWm7RsEqlgTS",
+        "total_tracks": 6,
         "genres": []
       }
     ]
