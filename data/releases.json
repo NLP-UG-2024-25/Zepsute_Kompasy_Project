@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-08T17:43:02.075Z",
-  "total": 6791,
+  "fetched_at": "2026-12-09T20:00:07.154Z",
+  "total": 6830,
   "by_date": {
     "2026-05-15": [
       {
@@ -75095,6 +75095,149 @@
         "url": "https://open.spotify.com/album/2K3LTxgopbAU0roslxnndP",
         "total_tracks": 1,
         "genres": []
+      },
+      {
+        "id": "7ChOlhxmZb6UAw8BZjnUzR",
+        "title": "24 Horas",
+        "artist": "Luis Brown",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e028a69b584ed53d1e66de6ec51",
+        "url": "https://open.spotify.com/album/7ChOlhxmZb6UAw8BZjnUzR",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7pYxoafKzLTRtTxlsAGTrc",
+        "title": "Bollywood Dance Drive",
+        "artist": "Vishal Mishra, Meet Bros., Yo Yo Honey Singh, Vishal-Shekhar",
+        "type": "compilation",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e02629ed637fb4f6d8f6e5dd2ce",
+        "url": "https://open.spotify.com/album/7pYxoafKzLTRtTxlsAGTrc",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "5iQNDYIqRcplNQDRiRGyDW",
+        "title": "Holding On",
+        "artist": "L.A.B.",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e0207dcf04250bce5f2f7d49349",
+        "url": "https://open.spotify.com/album/5iQNDYIqRcplNQDRiRGyDW",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4wVXnHxG8SKpdUFtcjYCnF",
+        "title": "Tinga (From \"Moonwalk\")",
+        "artist": "A.R. Rahman, Nitesh Aher, Rakendu Mouli",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e023c7686c884c8cfab5b806e1e",
+        "url": "https://open.spotify.com/album/4wVXnHxG8SKpdUFtcjYCnF",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "24ASfTQJP33MPdmWvJJQSC",
+        "title": "Achchi Achchi [From \"Inji Vellam (Hindi)\"]",
+        "artist": "A.R. Rahman, Heer, Deepali Sahay, Mehboob",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fbda173bb1d61137a91e1228",
+        "url": "https://open.spotify.com/album/24ASfTQJP33MPdmWvJJQSC",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3aqXSbFuwG83KtVnFgGG1n",
+        "title": "Aachi Aachi (From \"Adugu Adugulo\")",
+        "artist": "A.R. Rahman, Vaishali Samant, Sharanya Srinivas, Anantha Sriram",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e02feb0086605322a14c5240e38",
+        "url": "https://open.spotify.com/album/3aqXSbFuwG83KtVnFgGG1n",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2AiD3SRDQCSwRq0jAWd8E4",
+        "title": "O3 - سنجل - تجاوزته",
+        "artist": "Oumaima Taleb",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e0254b406c11f14d8618bfe1da0",
+        "url": "https://open.spotify.com/album/2AiD3SRDQCSwRq0jAWd8E4",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2HTNnGEep4NVr7BlYbM2oE",
+        "title": "Happy Wali Feelings",
+        "artist": "Arijit Singh, Akhil Sachdeva, Shreya Ghoshal, Darshan Raval",
+        "type": "compilation",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e023b44046d8fc200ff804874ad",
+        "url": "https://open.spotify.com/album/2HTNnGEep4NVr7BlYbM2oE",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "5O8lQXGWfA4jHpX1rPdsAP",
+        "title": "INNER G",
+        "artist": "Zion not Zeeyon",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e023103bb6734f0a948aacd468b",
+        "url": "https://open.spotify.com/album/5O8lQXGWfA4jHpX1rPdsAP",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6DY8SP3QvAaRarU4WsyA07",
+        "title": "Alipin ng Trabaho",
+        "artist": "Pete Groove",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e025b4fac8f10b4a00995693294",
+        "url": "https://open.spotify.com/album/6DY8SP3QvAaRarU4WsyA07",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0uOTB1vvn3D1SOVpCKHsAK",
+        "title": "Door of My Mind",
+        "artist": "Ryytel",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e02118f1e269af70e1cde8d696d",
+        "url": "https://open.spotify.com/album/0uOTB1vvn3D1SOVpCKHsAK",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2WEL6jegfsUwQc4npbttIa",
+        "title": "You Ghosted Me",
+        "artist": "Ryytel",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e027ac9280bd88adffabfb7db47",
+        "url": "https://open.spotify.com/album/2WEL6jegfsUwQc4npbttIa",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "0mkCjX56xn3PMoXbDTH5Y9",
+        "title": "Nagu Siis (Like Back Then)",
+        "artist": "Ryytel",
+        "type": "single",
+        "release_date": "2026-12-08",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ce2158681f892e766387f272",
+        "url": "https://open.spotify.com/album/0mkCjX56xn3PMoXbDTH5Y9",
+        "total_tracks": 1,
+        "genres": []
       }
     ],
     "2026-12-09": [
@@ -75107,6 +75250,292 @@
         "image": "https://i.scdn.co/image/ab67616d00001e0278af49f5d62c78bebbe23d6e",
         "url": "https://open.spotify.com/album/50I1cpBcZhpWm7RsEqlgTS",
         "total_tracks": 6,
+        "genres": []
+      },
+      {
+        "id": "0DcMGDTv6WHRxWy4uueXoK",
+        "title": "333 Vol.3 (Vol. 3)",
+        "artist": "Tombochio",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ad54e58ab7c8e413b9ae8920",
+        "url": "https://open.spotify.com/album/0DcMGDTv6WHRxWy4uueXoK",
+        "total_tracks": 3,
+        "genres": []
+      },
+      {
+        "id": "3r3hRQz38eMI4hGIkrZRKy",
+        "title": "Aquellos Vatos",
+        "artist": "Carín León",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e02063c88960e808f75e9ba0d22",
+        "url": "https://open.spotify.com/album/3r3hRQz38eMI4hGIkrZRKy",
+        "total_tracks": 5,
+        "genres": []
+      },
+      {
+        "id": "7ozJy8A6a2P1DqNYTn72uh",
+        "title": "Tropical Dream",
+        "artist": "IV OF SPADES",
+        "type": "album",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e02851dd8f87bcd3f7cf7855cd9",
+        "url": "https://open.spotify.com/album/7ozJy8A6a2P1DqNYTn72uh",
+        "total_tracks": 14,
+        "genres": []
+      },
+      {
+        "id": "06YgLRpz96Bkj4hwrykZG4",
+        "title": "Floor Pe Fire",
+        "artist": "Badshah, Tanishk Bagchi, Neha Kakkar, Nikhita Gandhi",
+        "type": "compilation",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e0251b26f4c9a3a644c5017c20a",
+        "url": "https://open.spotify.com/album/06YgLRpz96Bkj4hwrykZG4",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "0mXeR8oi2pBkK2XSTBv7Tw",
+        "title": "Vigad Gayi",
+        "artist": "Yo Yo Honey Singh, Rony Ajnali, Gill Machhrai, Elnaaz Norouzi",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e0283f624e7203ea4fa8dd15a10",
+        "url": "https://open.spotify.com/album/0mXeR8oi2pBkK2XSTBv7Tw",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1CmY07deQtz15YytKtU3P1",
+        "title": "אחרית הימים",
+        "artist": "בן צור",
+        "type": "album",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e02eb165e4a89dc2d7ebe9c9b4f",
+        "url": "https://open.spotify.com/album/1CmY07deQtz15YytKtU3P1",
+        "total_tracks": 14,
+        "genres": []
+      },
+      {
+        "id": "3sRgSbn9XVl3eCwtSYIhKf",
+        "title": "מטריקס (Live)",
+        "artist": "Mor",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d977ace2d29edb7e85b2bc8c",
+        "url": "https://open.spotify.com/album/3sRgSbn9XVl3eCwtSYIhKf",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2217vdFN5I6F1cpiVXfqEz",
+        "title": "Tori Mori",
+        "artist": "Sameer Anjaan, Rashi Rishi Ruia, Neil-Niraj",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e0230267fc9043fb0aab1977b65",
+        "url": "https://open.spotify.com/album/2217vdFN5I6F1cpiVXfqEz",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "57cbuogQtC9mNdEjee2F6I",
+        "title": "מטושטש",
+        "artist": "Eden Hason",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e02109c02d96eff364b7b4e7a23",
+        "url": "https://open.spotify.com/album/57cbuogQtC9mNdEjee2F6I",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "32hmI54FDT7iTdX1VRAAZe",
+        "title": "HPNY (Live session)",
+        "artist": "PUN, NONT TANONT",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d2e7227d480d77834421ca4c",
+        "url": "https://open.spotify.com/album/32hmI54FDT7iTdX1VRAAZe",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0sOjNLuEacOUoILPKJ7ieG",
+        "title": "Mansory",
+        "artist": "MC Ryan SP, DU'L, Brenninho VJ, Oldilla",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e0237c5c3f119ec3c2b6456260d",
+        "url": "https://open.spotify.com/album/0sOjNLuEacOUoILPKJ7ieG",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "29cEVwq8cIr5cgWiikxWFL",
+        "title": "時が止まった日",
+        "artist": "SEKAI NO OWARI, Lilas",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e024bb4c5b55301e11c95737fe1",
+        "url": "https://open.spotify.com/album/29cEVwq8cIr5cgWiikxWFL",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "65Tue4MhjKT94Oq7WBxAEu",
+        "title": "Midden op het plein staat een kerstboom",
+        "artist": "Alles Kids, Kinderliedjes Om Mee Te Zingen, Liedjes voor kinderen",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e02edcc823748a11c1e960455b9",
+        "url": "https://open.spotify.com/album/65Tue4MhjKT94Oq7WBxAEu",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "0Ti5fbhvwFjmPV3TSyuPWo",
+        "title": "SZACUNEK i WDZIĘCZNOŚĆ (Freestyle)",
+        "artist": "Białas, Ajron",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e024494162096879bf090ec80ab",
+        "url": "https://open.spotify.com/album/0Ti5fbhvwFjmPV3TSyuPWo",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5vdT9QgGoBjzlOURXdyUAz",
+        "title": "Hala Rani Fiha",
+        "artist": "Abdou Gambetta",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e02df63fd146b5417af0985bef2",
+        "url": "https://open.spotify.com/album/5vdT9QgGoBjzlOURXdyUAz",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "42zy92vDu6bLuV0DDuPL1X",
+        "title": "Telugu Melody Hits",
+        "artist": "Anirudh Ravichander, Jakes Bejoy, Sid Sriram",
+        "type": "compilation",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d006b207634aee49e8189da4",
+        "url": "https://open.spotify.com/album/42zy92vDu6bLuV0DDuPL1X",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "7jMAuF7LAl9RP5d3Fv5UAa",
+        "title": "Condimente (Remix)",
+        "artist": "Iuly Neamtu, Electric Quartz",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e02867d4bada46707e7093fbb29",
+        "url": "https://open.spotify.com/album/7jMAuF7LAl9RP5d3Fv5UAa",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3j4USFPJAdMuk8RAfDw0za",
+        "title": "Thuppakki (Original Background Score)",
+        "artist": "Harris Jayaraj",
+        "type": "album",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c2eb8e59e09abe698421fe33",
+        "url": "https://open.spotify.com/album/3j4USFPJAdMuk8RAfDw0za",
+        "total_tracks": 13,
+        "genres": []
+      },
+      {
+        "id": "3UGXzeK1tc1JA93timwXfU",
+        "title": "Midden op het plein staat een kerstboom",
+        "artist": "Juf Roos",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fb72521d26e8f771d69dddbc",
+        "url": "https://open.spotify.com/album/3UGXzeK1tc1JA93timwXfU",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "5FbrGisKRKXnpRboMo6WKh",
+        "title": "Vraiment sexy",
+        "artist": "Guy2Bezbar",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e028554ef7a7bc84a024dc9d094",
+        "url": "https://open.spotify.com/album/5FbrGisKRKXnpRboMo6WKh",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1yGu3KQ18i1Byf7lkJmhmi",
+        "title": "TOMA DE PRESENTE BYD, SEM AMOR SEM SENTIMENTO",
+        "artist": "Mc Rodrigo do CN, DJ Maloka Original",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e3792d337ff41e9a198796f4",
+        "url": "https://open.spotify.com/album/1yGu3KQ18i1Byf7lkJmhmi",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5dTIOXZvymJkFbukuv8dUK",
+        "title": "Ai Tá Machucando",
+        "artist": "dj andreoli, DJ Dr 063, MC Lysa",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e0275c0365160303edf5e28a99c",
+        "url": "https://open.spotify.com/album/5dTIOXZvymJkFbukuv8dUK",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3IUUheScWrJmj7wmDFzTRX",
+        "title": "Persisto em Frente",
+        "artist": "Mc Kadu, Ducorti",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e02df674d8866a6ec6bd4dd7cd2",
+        "url": "https://open.spotify.com/album/3IUUheScWrJmj7wmDFzTRX",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2cJomScG3724dT3u3neL1t",
+        "title": "Anota Mais um Ano",
+        "artist": "Mc Kadu, Mc DR, Ducorti, Mc Karrera",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e029da88e067541093572af5086",
+        "url": "https://open.spotify.com/album/2cJomScG3724dT3u3neL1t",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4CcyoJ8zGTeQnWwZs15FQi",
+        "title": "Ishq Beats",
+        "artist": "Arijit Singh, Jasleen Royal, Shreya Ghoshal, Neeti Mohan",
+        "type": "compilation",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e0203da426fb441684241ac02f1",
+        "url": "https://open.spotify.com/album/4CcyoJ8zGTeQnWwZs15FQi",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "0YNsQqSz3F3sgNFXVjkxOd",
+        "title": "Memento MORI",
+        "artist": "Josman",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e0263eb0a9394dabd63f6097b3a",
+        "url": "https://open.spotify.com/album/0YNsQqSz3F3sgNFXVjkxOd",
+        "total_tracks": 1,
         "genres": []
       }
     ]
