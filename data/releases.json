@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-09T20:00:07.154Z",
-  "total": 6830,
+  "fetched_at": "2026-12-10T21:59:18.285Z",
+  "total": 6871,
   "by_date": {
     "2026-05-15": [
       {
@@ -75535,6 +75535,461 @@
         "release_date": "2026-12-09",
         "image": "https://i.scdn.co/image/ab67616d00001e0263eb0a9394dabd63f6097b3a",
         "url": "https://open.spotify.com/album/0YNsQqSz3F3sgNFXVjkxOd",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1L366KP3Po01oONHIVs2HT",
+        "title": "Mr. & Mrs. Grey (Original Motion Picture Soundtrack)",
+        "artist": "Tanishk Bagchi, Sukhwinder Singh, Vishal Shelke, Haroon-Gavin",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b52925e59041f4e13241b48c",
+        "url": "https://open.spotify.com/album/1L366KP3Po01oONHIVs2HT",
+        "total_tracks": 4,
+        "genres": []
+      },
+      {
+        "id": "6MJQwPeJhInVb40NkV188V",
+        "title": "CAFETINAGEM COMPLETA",
+        "artist": "Mc IG, DJ Glenner, Dj Daltin no Beat, DJ Menor PR",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e02cdd847b764e6d16230408902",
+        "url": "https://open.spotify.com/album/6MJQwPeJhInVb40NkV188V",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3QCVxMxgHbG0VktEAjIMPZ",
+        "title": "Carteira Quadrada",
+        "artist": "MC PH, MC Vine7, MC Joãozinho VT, MC Tuto",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e028533aa56d99ba8e4b5c2234b",
+        "url": "https://open.spotify.com/album/3QCVxMxgHbG0VktEAjIMPZ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3pfHmM6WODPpm5RC4ExzPR",
+        "title": "nie ma nieba",
+        "artist": "Cheatz",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f1e09c6922125f034c8525c5",
+        "url": "https://open.spotify.com/album/3pfHmM6WODPpm5RC4ExzPR",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1DFwRDdfj37y65nKfYCXxy",
+        "title": "A Danada Me Ligando 2",
+        "artist": "MC Cebezinho, DJ Oreia, MC Tuto, Kako",
+        "type": "single",
+        "release_date": "2026-12-09",
+        "image": "https://i.scdn.co/image/ab67616d00001e0283dd392d4da4efe4c8d95e96",
+        "url": "https://open.spotify.com/album/1DFwRDdfj37y65nKfYCXxy",
+        "total_tracks": 1,
+        "genres": []
+      }
+    ],
+    "2026-12-10": [
+      {
+        "id": "5c5Fl4NW9AgRB5wh3KVjlc",
+        "title": "Live from NPR's Tiny Desk",
+        "artist": "Cardi B",
+        "type": "album",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e0290b7b83e4021a7e2c126e97b",
+        "url": "https://open.spotify.com/album/5c5Fl4NW9AgRB5wh3KVjlc",
+        "total_tracks": 8,
+        "genres": []
+      },
+      {
+        "id": "6R69cNeRpONZrmJhzvs14f",
+        "title": "会社、辞めます。 (Japanese ver.)",
+        "artist": "SOYEON",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e027d02cc44b6e67c2766feaaa6",
+        "url": "https://open.spotify.com/album/6R69cNeRpONZrmJhzvs14f",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4IWP0fSi3a1J3SmkDaaqFz",
+        "title": "PROTOTYPE",
+        "artist": "Bring Me The Horizon, Sega Bodega, Sonic 4 Soundtrack",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e025289af4232b089b8e0a33d0e",
+        "url": "https://open.spotify.com/album/4IWP0fSi3a1J3SmkDaaqFz",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1UAyN4RqXK2Rr7EpjnKw1W",
+        "title": "Weekend Wali Vibes",
+        "artist": "Pritam, Joi Barua, Rochak Kohli, Jonita Gandhi",
+        "type": "compilation",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e02cc4aaa059ad3ecd986b9eaac",
+        "url": "https://open.spotify.com/album/1UAyN4RqXK2Rr7EpjnKw1W",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "6qoAxrS2Qsi7jv1trUhqqh",
+        "title": "Aunque a veces duela",
+        "artist": "Rvfv",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e021eb53fa187d1c8075d3770f5",
+        "url": "https://open.spotify.com/album/6qoAxrS2Qsi7jv1trUhqqh",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6joSz2OTpTdK8hUxiLwaVP",
+        "title": "Resenha 062",
+        "artist": "DG e Batidão Stronda, Mc Livinho, Humberto & Ronaldo, MC Mari",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ea73282ed71a49ef734091e5",
+        "url": "https://open.spotify.com/album/6joSz2OTpTdK8hUxiLwaVP",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3EVeMrD8rrCiugNfIEKFV9",
+        "title": "ANTIHERO",
+        "artist": "Sik-K, Lil Moshpit",
+        "type": "album",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e02346579aa6be82e4214fc1d17",
+        "url": "https://open.spotify.com/album/3EVeMrD8rrCiugNfIEKFV9",
+        "total_tracks": 15,
+        "genres": []
+      },
+      {
+        "id": "6PbGIbMqQtdvmc3hU6cuJJ",
+        "title": "Ganesh : Dust To Stardust (Original Motion Picture Soundtrack)",
+        "artist": "Sonu Nigam, Sunidhi Chauhan, Sameer Anjaan, Junaid Kumar",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e020a3b2da7c908ba2fa4326888",
+        "url": "https://open.spotify.com/album/6PbGIbMqQtdvmc3hU6cuJJ",
+        "total_tracks": 6,
+        "genres": []
+      },
+      {
+        "id": "2ALTrvlyZIa7BTRWjf7UGu",
+        "title": "mOralne Salto",
+        "artist": "Cypis, Diho, Majki",
+        "type": "album",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e0213a4e0804eb389a285bf1a7b",
+        "url": "https://open.spotify.com/album/2ALTrvlyZIa7BTRWjf7UGu",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "1qlbOZuykxofQk6mmaLNCq",
+        "title": "Thelima Theou",
+        "artist": "Giorgos Mazonakis, Foivos",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a47030bbe5df4b0fe9f2fab5",
+        "url": "https://open.spotify.com/album/1qlbOZuykxofQk6mmaLNCq",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0OGGctCN2dNSnnQIXwgbSy",
+        "title": "Yaaro Manathile Remix Multiverse",
+        "artist": "Harris Jayaraj, Pa. Vijay, Krish, Bombay Jayashri",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c7298fee1e5dd67159559f78",
+        "url": "https://open.spotify.com/album/0OGGctCN2dNSnnQIXwgbSy",
+        "total_tracks": 4,
+        "genres": []
+      },
+      {
+        "id": "5MqNBcla4C2PAXs43MUkPV",
+        "title": "Deux étoiles sur le maillot",
+        "artist": "TRIANGLE DES BERMUDES",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e027e81522ded9e8ba7370dd50c",
+        "url": "https://open.spotify.com/album/5MqNBcla4C2PAXs43MUkPV",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2IPQj4HBWaoCTNWrXb3OtC",
+        "title": "Golden Sparrow (Bass Boosted)",
+        "artist": "G. V. Prakash, Arivu, Sublahshini, Dhanush",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e025f1b48e3b32b3dde5d0912bd",
+        "url": "https://open.spotify.com/album/2IPQj4HBWaoCTNWrXb3OtC",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3A6ptLoVjEoHuN32T0MSao",
+        "title": "Dreaming Night (2026 ver.)",
+        "artist": "JO1",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e55e75b46037a059b5d1e7b6",
+        "url": "https://open.spotify.com/album/3A6ptLoVjEoHuN32T0MSao",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "60kNANWai6utI0O5O5kR3k",
+        "title": "Temita De Verano",
+        "artist": "The La Planta, Luciano Creiner",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b6ebb62545982a38f3c84ff9",
+        "url": "https://open.spotify.com/album/60kNANWai6utI0O5O5kR3k",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3Mdl7mfheThx6gSU1gTCK1",
+        "title": "Ódio nas Garrafas (Resenha 011)",
+        "artist": "Mc Livinho, DG e Batidão Stronda, DJ Matt D",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e0253c8a6970fe4ada2ec9298f8",
+        "url": "https://open.spotify.com/album/3Mdl7mfheThx6gSU1gTCK1",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7uYyO8eclhTk0MCrg5gy71",
+        "title": "Bolso Cheio",
+        "artist": "MC GP, Fepache, Mc Kanhoto, Mc Fidelis",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e0239806bd06cf72d89707837b8",
+        "url": "https://open.spotify.com/album/7uYyO8eclhTk0MCrg5gy71",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5CwXK5etiFkzHGjxymoYQj",
+        "title": "数年",
+        "artist": "隊長, ODD陈思键",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e02edf3455349a9245c2bc6bb10",
+        "url": "https://open.spotify.com/album/5CwXK5etiFkzHGjxymoYQj",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "36BmoHIKbqaisF36z4ZbzS",
+        "title": "Wingu La Mapenzi (Deluxe)",
+        "artist": "Ywaya Tajiri",
+        "type": "album",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e02182de59f180046751a509ee5",
+        "url": "https://open.spotify.com/album/36BmoHIKbqaisF36z4ZbzS",
+        "total_tracks": 8,
+        "genres": []
+      },
+      {
+        "id": "56eP6c78fcXlYvoLzccC3E",
+        "title": "バディーズ",
+        "artist": "SixTONES",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a30a989d1298c0609969a2a2",
+        "url": "https://open.spotify.com/album/56eP6c78fcXlYvoLzccC3E",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2mIUlVt2H4sxj6wckDbAlL",
+        "title": "LẠI NÓI VỚI EM",
+        "artist": "BigDaddy, Dangrangto, TeuYungBoy",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e026faee443afd936010b138be9",
+        "url": "https://open.spotify.com/album/2mIUlVt2H4sxj6wckDbAlL",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "38n7kPXqXKoiqY3fR5b1Im",
+        "title": "Romanée-Conti",
+        "artist": "SCH",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f8122693fb13ca2960e7c13a",
+        "url": "https://open.spotify.com/album/38n7kPXqXKoiqY3fR5b1Im",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0QmisbXVHwEDZ5th0WeoIY",
+        "title": "close friend.",
+        "artist": "Maiyarap",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e02eb8741cf8b4d9e226be96b3d",
+        "url": "https://open.spotify.com/album/0QmisbXVHwEDZ5th0WeoIY",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4WMhC5Pn9RvzIMVZst9WO0",
+        "title": "Ritmo Puto Prostituto",
+        "artist": "Mc Rodrigo do CN, DJ LKC ORIGINAL, DJ Teh, DJ Phx Original",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e028d8f1febcb5477a9b1a52f18",
+        "url": "https://open.spotify.com/album/4WMhC5Pn9RvzIMVZst9WO0",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3kDPgotOX8c8KENx4HqODy",
+        "title": "Depois de Dormir de Concha",
+        "artist": "DU'L, Oldilla, Dj Aladin GDB, VIINCI",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e024c35ab593262de076cafdc67",
+        "url": "https://open.spotify.com/album/3kDPgotOX8c8KENx4HqODy",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7LhfbbilLOvkiU9ORHYlAP",
+        "title": "ماتبكيش قولي هذا مكتوبي",
+        "artist": "Cheb Hasni",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e02463bceb2b76239f86bd83034",
+        "url": "https://open.spotify.com/album/7LhfbbilLOvkiU9ORHYlAP",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "02Uf9nWMIHN3ZTtRrHRf3H",
+        "title": "ПАРАЛЕЛЬНІ",
+        "artist": "DOROFEEVA, Volodymyr Dantes",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e0217a889a358b2a383a8a75bcc",
+        "url": "https://open.spotify.com/album/02Uf9nWMIHN3ZTtRrHRf3H",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "33khzJoAup2dE5M6eko1JD",
+        "title": "504",
+        "artist": "RICTA, Yanek",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e0245e1449bb59556affe9bc36f",
+        "url": "https://open.spotify.com/album/33khzJoAup2dE5M6eko1JD",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3hf8GxmlwGutNdG1gjnXYw",
+        "title": "Śnieg",
+        "artist": "Major SPZ, Ślimak, Wojno",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e027df8979da549b2c64b32992f",
+        "url": "https://open.spotify.com/album/3hf8GxmlwGutNdG1gjnXYw",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "21SbExMxxbmvEql63S36vO",
+        "title": "Dentra Ston Kipo",
+        "artist": "Miltos Pashalidis, Themis Karamouratidis, Odysseas Ioannou",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e028d5009029be86aca236bde5c",
+        "url": "https://open.spotify.com/album/21SbExMxxbmvEql63S36vO",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1bQIBx3ax88MeXf7WajhkC",
+        "title": "שיר בכיף",
+        "artist": "Hop! Channel, Orit Shalom, Roee Epelbaum, Liad Grushka",
+        "type": "single",
+        "release_date": "2026-12-10",
+        "image": "https://i.scdn.co/image/ab67616d00001e026558ed9ec14e77df197bff09",
+        "url": "https://open.spotify.com/album/1bQIBx3ax88MeXf7WajhkC",
+        "total_tracks": 1,
+        "genres": []
+      }
+    ],
+    "2026-12-11": [
+      {
+        "id": "75T0FqBPGWwvIdaRkWN8pa",
+        "title": "A State of Trance Year Mix 2026 (Mixed by Armin van Buuren)",
+        "artist": "Armin van Buuren",
+        "type": "album",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e029de09f28ba5a90613de6eacf",
+        "url": "https://open.spotify.com/album/75T0FqBPGWwvIdaRkWN8pa",
+        "total_tracks": 120,
+        "genres": []
+      },
+      {
+        "id": "3hXpf9HETPlVMBgilaCwy8",
+        "title": "SUSPENSE",
+        "artist": "MiyaGi",
+        "type": "album",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e02dc382188323a56589265065c",
+        "url": "https://open.spotify.com/album/3hXpf9HETPlVMBgilaCwy8",
+        "total_tracks": 16,
+        "genres": []
+      },
+      {
+        "id": "0Va5YtmP6ve1TZoNNPWQ5b",
+        "title": "Все решено",
+        "artist": "TAKETAKE, Elvira T",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e0264160bc7f5e3b17389b4ddc3",
+        "url": "https://open.spotify.com/album/0Va5YtmP6ve1TZoNNPWQ5b",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5h7ukRbxXOesqE98y6xG3M",
+        "title": "PROJECT PRIZRAK",
+        "artist": "NEWLIGHTCHILD",
+        "type": "album",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e028e0719646d94654339028c02",
+        "url": "https://open.spotify.com/album/5h7ukRbxXOesqE98y6xG3M",
+        "total_tracks": 15,
+        "genres": []
+      },
+      {
+        "id": "11zrWyNqvFhQjCiwzk5TMW",
+        "title": "SCANDAL!",
+        "artist": "Xolidayboy",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e02dcf212e4d1cd17e15d6b3bc4",
+        "url": "https://open.spotify.com/album/11zrWyNqvFhQjCiwzk5TMW",
         "total_tracks": 1,
         "genres": []
       }
