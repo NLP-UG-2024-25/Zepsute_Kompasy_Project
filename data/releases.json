@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-11T22:55:10.069Z",
-  "total": 6914,
+  "fetched_at": "2026-12-12T21:37:32.122Z",
+  "total": 6957,
   "by_date": {
     "2026-05-15": [
       {
@@ -74009,6 +74009,17 @@
         "url": "https://open.spotify.com/album/6z1GVPaTla2r4p4GilfdII",
         "total_tracks": 1,
         "genres": []
+      },
+      {
+        "id": "7u2puM5UcBisapXsAMG5jA",
+        "title": "WOR$T GIRL IN AMERICA / wor$t man in america",
+        "artist": "Slayyyter",
+        "type": "album",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ae88eba898aaa0458dc2806b",
+        "url": "https://open.spotify.com/album/7u2puM5UcBisapXsAMG5jA",
+        "total_tracks": 23,
+        "genres": []
       }
     ],
     "2026-12-05": [
@@ -76464,6 +76475,470 @@
         "image": "https://i.scdn.co/image/ab67616d00001e0281c173aade01d5bfbdb894c7",
         "url": "https://open.spotify.com/album/6a9Nww9ngEvqSQ8PF6fgZn",
         "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4m1WTE7Q8zlLNAJ63tX5zR",
+        "title": "K Like A Russian",
+        "artist": "Juice WRLD",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e021ed26b8f13adf76bbceec63d",
+        "url": "https://open.spotify.com/album/4m1WTE7Q8zlLNAJ63tX5zR",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7pzD7dD8dFZuLGFfXBbmpo",
+        "title": "Vailiyaan de Sardaar",
+        "artist": "Shashwat Sachdev",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e024c2284d94adfc2d18cffa5d6",
+        "url": "https://open.spotify.com/album/7pzD7dD8dFZuLGFfXBbmpo",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1hGfFiyBIhChepqRfDQLuS",
+        "title": "Bollywood Wedding Songs",
+        "artist": "Pritam, Himesh Reshammiya, Tanishk Bagchi, Sachin-Jigar",
+        "type": "album",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e02591801f1554897223635bc9a",
+        "url": "https://open.spotify.com/album/1hGfFiyBIhChepqRfDQLuS",
+        "total_tracks": 20,
+        "genres": []
+      },
+      {
+        "id": "6BnyIDUYfoEMourLYNNqXq",
+        "title": "157 DE XXT",
+        "artist": "dj andreoli, Vinicius Cavalcante, DJ LC CABRAL, Mc Denny",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e028f55ebb0c632f8f3ebded38e",
+        "url": "https://open.spotify.com/album/6BnyIDUYfoEMourLYNNqXq",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "75RssKh5YwmTkNsgpnqZb2",
+        "title": "Lost Media",
+        "artist": "Young Multi",
+        "type": "album",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d56a96bb2941e6ea9064a640",
+        "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2",
+        "total_tracks": 20,
+        "genres": []
+      },
+      {
+        "id": "2ehcVKqRh7mOx0HapQZWYR",
+        "title": "Boki Fans Vol. 2",
+        "artist": "Luigi 21 Plus",
+        "type": "album",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e027cbe1fb5bfa7e6a7be0453a4",
+        "url": "https://open.spotify.com/album/2ehcVKqRh7mOx0HapQZWYR",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "7o9kh02FoXGiC9VgzBXRzL",
+        "title": "Janiye 2.0 (From \"Chor Nikal Ke Bhaga 2\")",
+        "artist": "Vishal Mishra",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e02435992d3de6b411409e51368",
+        "url": "https://open.spotify.com/album/7o9kh02FoXGiC9VgzBXRzL",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1U4Y3vB0gnnIWRBK09pinV",
+        "title": "Herrera City",
+        "artist": "Ronny GTA",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e02083b7f46c3dd105908dff2a8",
+        "url": "https://open.spotify.com/album/1U4Y3vB0gnnIWRBK09pinV",
+        "total_tracks": 4,
+        "genres": []
+      },
+      {
+        "id": "3k4nqQg4A2bPhColCAISfG",
+        "title": "Fenda do Biquíni",
+        "artist": "MC Jvila, MC Ryan SP, Murillo e LT no Beat",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e021e5d2f1bb36623f2b9b3a4ee",
+        "url": "https://open.spotify.com/album/3k4nqQg4A2bPhColCAISfG",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5NyZaeXM46mYGanm4Xi9Qi",
+        "title": "Maatrubhumi: May War Rest in Peace (Original Motion Picture Soundtrack)",
+        "artist": "Himesh Reshammiya",
+        "type": "album",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e0241a8ba7e1b29e7db35800b21",
+        "url": "https://open.spotify.com/album/5NyZaeXM46mYGanm4Xi9Qi",
+        "total_tracks": 13,
+        "genres": []
+      },
+      {
+        "id": "6DeGnkczBmrjV7qHfw90I4",
+        "title": "SILK ROAD",
+        "artist": "Night Skinny",
+        "type": "album",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e026d20982c99d46ccfd055bac5",
+        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4",
+        "total_tracks": 19,
+        "genres": []
+      },
+      {
+        "id": "6MrXKzErqCH4ef3XEoSUdx",
+        "title": "2027",
+        "artist": "MC Tuto, DJ Oreia",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e0210ee907ce4c72c72739452eb",
+        "url": "https://open.spotify.com/album/6MrXKzErqCH4ef3XEoSUdx",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6bnBd24litNCz4y4nhpXOl",
+        "title": "Gaab no Entardecer (After)",
+        "artist": "Gaab",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e0220071e578f0ea19a5182ee70",
+        "url": "https://open.spotify.com/album/6bnBd24litNCz4y4nhpXOl",
+        "total_tracks": 5,
+        "genres": []
+      },
+      {
+        "id": "2zfesEnzMf9Z7tmd5IDRIN",
+        "title": "كان جمبي ناس",
+        "artist": "Essam Sasa",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e02541cb0fd6217feaa0cff0cce",
+        "url": "https://open.spotify.com/album/2zfesEnzMf9Z7tmd5IDRIN",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4Fk5wxx26rxmocZCZqfXBO",
+        "title": "Brotou no QG",
+        "artist": "MC Menor da VG, Perera DJ",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e024d57b484bda117bce995f192",
+        "url": "https://open.spotify.com/album/4Fk5wxx26rxmocZCZqfXBO",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "30fBCMv3RqdEsqKqVfhY3z",
+        "title": "Бойжеткен қыз",
+        "artist": "Yerbolat Qudaibergenov",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c01917f5136643c3549a75e9",
+        "url": "https://open.spotify.com/album/30fBCMv3RqdEsqKqVfhY3z",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4Z8sOahVCMggjTlQNSHLHg",
+        "title": "Da-ti viata singur",
+        "artist": "Florin Salam",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ad08dc276011834beaf5102c",
+        "url": "https://open.spotify.com/album/4Z8sOahVCMggjTlQNSHLHg",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0zlnNZIPZONFzIBU59Z8sT",
+        "title": "MEU CARRO NÃO TEM PORTA LUVA",
+        "artist": "Mc Rodrigo do CN, DJ BL, Dj Kelvinho",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e023a7380410ef98e581eade93c",
+        "url": "https://open.spotify.com/album/0zlnNZIPZONFzIBU59Z8sT",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5i86KT8uad9XD43pRUOHTE",
+        "title": "Chakkanoda (From \"Pocket Novel\")",
+        "artist": "G. V. Prakash, Shivani Panneerselvam, Rakendu Mouli",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e02315f1b949d2fd213594ce570",
+        "url": "https://open.spotify.com/album/5i86KT8uad9XD43pRUOHTE",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7ufWydTuZBdFVsy3Lk96QB",
+        "title": "If I Ain't Got You",
+        "artist": "Alicia Keys",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e02cbbfa5636d68a77901242390",
+        "url": "https://open.spotify.com/album/7ufWydTuZBdFVsy3Lk96QB",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1NLnMXTsnzBmu9qb6aG6HV",
+        "title": "Esquiva",
+        "artist": "La Arrolladora Banda El Limón De Rene Camacho",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e0220bf0be6d67771af50596d0c",
+        "url": "https://open.spotify.com/album/1NLnMXTsnzBmu9qb6aG6HV",
+        "total_tracks": 3,
+        "genres": []
+      },
+      {
+        "id": "0uLfzfDFoNs1zh86f9j3fv",
+        "title": "Tu nu stii ce inseamna sa iubesti",
+        "artist": "TONI DE LA BRASOV",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e0241af6838b3a22210d5ff97ad",
+        "url": "https://open.spotify.com/album/0uLfzfDFoNs1zh86f9j3fv",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1NT8xuouZ43om2wGcdUhdA",
+        "title": "Aase Andha (From \"Pocket Novel\")",
+        "artist": "G. V. Prakash, Shivani Panneerselvam, Varadaraj Chikkaballapura",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e029d466750e681b8653eb9f79a",
+        "url": "https://open.spotify.com/album/1NT8xuouZ43om2wGcdUhdA",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "34ekULw6AQFa1cszytgWCu",
+        "title": "Tierra De Chacareras",
+        "artist": "Luciano Pereyra",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e026c88d70daf7dc142c8adb2d3",
+        "url": "https://open.spotify.com/album/34ekULw6AQFa1cszytgWCu",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "14EDor10rq5VrqOw4qvk5q",
+        "title": "مش مخصمين بلاد ( انا جيت عشان في ناس ساقوها )",
+        "artist": "مصطفي الجن و هادي الصغير - تيم الابداع",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e02280baf4fc6beb0d88c75436b",
+        "url": "https://open.spotify.com/album/14EDor10rq5VrqOw4qvk5q",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6NqsOlpX6FJuW7xDwaouCC",
+        "title": "Saquarema",
+        "artist": "MC Marks, MC Jvila, DU4RT",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e0222915f09bc08efd89518d6b2",
+        "url": "https://open.spotify.com/album/6NqsOlpX6FJuW7xDwaouCC",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6AH4vFfiU0qGcgwgFxZQ0w",
+        "title": "E Craciun in toata lumea",
+        "artist": "Tzanca Uraganu",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e025bf3e513b530c7c064fe4f9b",
+        "url": "https://open.spotify.com/album/6AH4vFfiU0qGcgwgFxZQ0w",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0PN0oncCZXR722VuNXqkS6",
+        "title": "El Patron",
+        "artist": "Tzanca Uraganu",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e0238bee7412660f69422f1ab74",
+        "url": "https://open.spotify.com/album/0PN0oncCZXR722VuNXqkS6",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1jMkKd4m8obNIg3BU88vE6",
+        "title": "Minun kodu olet sinä (Radio Edit)",
+        "artist": "RAi Soulmusic",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e028f8e2dd8c019100d049a1eae",
+        "url": "https://open.spotify.com/album/1jMkKd4m8obNIg3BU88vE6",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6cDGvFArLnwWcxRkfI0oAg",
+        "title": "Kelle Häälega Sa Mõtled",
+        "artist": "RAi Soulmusic",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e0262b76cbe3af257bc81a0d7ae",
+        "url": "https://open.spotify.com/album/6cDGvFArLnwWcxRkfI0oAg",
+        "total_tracks": 1,
+        "genres": []
+      }
+    ],
+    "2026-12-12": [
+      {
+        "id": "7FmvlcJsawU62PjUC9Rf27",
+        "title": "THE MASKED SINGER VIETNAM 2026, TẬP 11",
+        "artist": "The Masked Singer",
+        "type": "single",
+        "release_date": "2026-12-12",
+        "image": "https://i.scdn.co/image/ab67616d00001e0237d4863228827a9327da0fee",
+        "url": "https://open.spotify.com/album/7FmvlcJsawU62PjUC9Rf27",
+        "total_tracks": 6,
+        "genres": []
+      },
+      {
+        "id": "49ltWzBB2ebTOD4nEoAcPU",
+        "title": "Viral Songs 2026",
+        "artist": "Arijit Singh, Mithoon, Tanishk Bagchi",
+        "type": "compilation",
+        "release_date": "2026-12-12",
+        "image": "https://i.scdn.co/image/ab67616d00001e026106f5d66d6fac8c19e4b59d",
+        "url": "https://open.spotify.com/album/49ltWzBB2ebTOD4nEoAcPU",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "5uNQjeiYN3k6y5M6lRaeML",
+        "title": "Retro Masala - Chilli Flakes",
+        "artist": "Ilaiyaraaja, Shankar - Ganesh, K. J. Yesudas",
+        "type": "album",
+        "release_date": "2026-12-12",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a92b0497ddcceb63835d3082",
+        "url": "https://open.spotify.com/album/5uNQjeiYN3k6y5M6lRaeML",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "0YEl28iXgBwq56ltMyaZCf",
+        "title": "Nethala fi Rassi",
+        "artist": "Djalil Palermo",
+        "type": "single",
+        "release_date": "2026-12-12",
+        "image": "https://i.scdn.co/image/ab67616d00001e022e3c8f2644ca49d6d2ccbb3e",
+        "url": "https://open.spotify.com/album/0YEl28iXgBwq56ltMyaZCf",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3NlZGo3Ax47ll6qWzj9CsC",
+        "title": "MEMENTO MORI",
+        "artist": "Josman",
+        "type": "album",
+        "release_date": "2026-12-12",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a4cd08d0aa15fd3d30d10c7c",
+        "url": "https://open.spotify.com/album/3NlZGo3Ax47ll6qWzj9CsC",
+        "total_tracks": 11,
+        "genres": []
+      },
+      {
+        "id": "7rev9A5zf1NARRNtIG7Eh7",
+        "title": "the eternal sunshine tour live",
+        "artist": "Ariana Grande",
+        "type": "album",
+        "release_date": "2026-12-12",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d9dcf8e716f8c807316f31a0",
+        "url": "https://open.spotify.com/album/7rev9A5zf1NARRNtIG7Eh7",
+        "total_tracks": 23,
+        "genres": []
+      },
+      {
+        "id": "5WwbrMUKWYbXQlhk64cguN",
+        "title": "the eternal sunshine tour live",
+        "artist": "Ariana Grande",
+        "type": "album",
+        "release_date": "2026-12-12",
+        "image": "https://i.scdn.co/image/ab67616d00001e02dd17c1683460ab7a5cdca13a",
+        "url": "https://open.spotify.com/album/5WwbrMUKWYbXQlhk64cguN",
+        "total_tracks": 23,
+        "genres": []
+      },
+      {
+        "id": "6BeM1yzLC5kc4hm6OtsYRd",
+        "title": "ASHA3A اشاعه",
+        "artist": "DDG'S, SASY",
+        "type": "single",
+        "release_date": "2026-12-12",
+        "image": "https://i.scdn.co/image/ab67616d00001e0267e3ffe8ae9d819bc8652d28",
+        "url": "https://open.spotify.com/album/6BeM1yzLC5kc4hm6OtsYRd",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "50XwuCUWPAUXyfsulHYk1t",
+        "title": "MISLITE TI",
+        "artist": "Trap19 Connection",
+        "type": "single",
+        "release_date": "2026-12-12",
+        "image": "https://i.scdn.co/image/ab67616d00001e028f5a7a98e4df2457d04bb99c",
+        "url": "https://open.spotify.com/album/50XwuCUWPAUXyfsulHYk1t",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5UWNZaGfRTzYgWYlLnI9tJ",
+        "title": "Juara",
+        "artist": "Judika, Daniel Mananta",
+        "type": "single",
+        "release_date": "2026-12-12",
+        "image": "https://i.scdn.co/image/ab67616d00001e029cdc1ce638b55f1eeaef2045",
+        "url": "https://open.spotify.com/album/5UWNZaGfRTzYgWYlLnI9tJ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3WYrI10CN8Vbkd1mLIrk6a",
+        "title": "Outplayed",
+        "artist": "Benjiz, Gudim",
+        "type": "single",
+        "release_date": "2026-12-12",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f461de283a77cbd604486dad",
+        "url": "https://open.spotify.com/album/3WYrI10CN8Vbkd1mLIrk6a",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0rDa4KEd4P7EiVXwmsmOIU",
+        "title": "A Baroque Banquet",
+        "artist": "Johann Sebastian Bach, Alessandro Marcello, Alessandro Scarlatti, André Campra, Anonymous, Antoine Forqueray, Anton Kraft, Antonia Bembo, Antonio Caldara, Antonio Lotti",
+        "type": "album",
+        "release_date": "2026-12-12",
+        "image": "https://i.scdn.co/image/ab67616d00001e021e1836720ce11a73108d4013",
+        "url": "https://open.spotify.com/album/0rDa4KEd4P7EiVXwmsmOIU",
+        "total_tracks": 120,
         "genres": []
       }
     ]
