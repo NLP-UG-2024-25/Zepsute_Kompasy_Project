@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-12T21:37:32.122Z",
-  "total": 6957,
+  "fetched_at": "2026-12-13T20:56:57.099Z",
+  "total": 6990,
   "by_date": {
     "2026-05-15": [
       {
@@ -72661,6 +72661,17 @@
         "url": "https://open.spotify.com/album/4JMqKaK9LMXwsXWDVQgp8A",
         "total_tracks": 1,
         "genres": []
+      },
+      {
+        "id": "4q7ui1gwBHc7SlK41aJyZb",
+        "title": "La Noche Perfecta",
+        "artist": "Fuerza Regida, Neton Vega",
+        "type": "single",
+        "release_date": "2026-12-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e021fecc806a78d1be77416a998",
+        "url": "https://open.spotify.com/album/4q7ui1gwBHc7SlK41aJyZb",
+        "total_tracks": 1,
+        "genres": []
       }
     ],
     "2026-12-02": [
@@ -72870,6 +72881,17 @@
         "release_date": "2026-12-02",
         "image": "https://i.scdn.co/image/ab67616d00001e02443398ee8108903853f78174",
         "url": "https://open.spotify.com/album/5P1E0shbrnVqczSMQonoN6",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0XWUddZay17BoAzb8PiUYd",
+        "title": "Es de Tejas",
+        "artist": "Fuerza Regida",
+        "type": "single",
+        "release_date": "2026-12-02",
+        "image": "https://i.scdn.co/image/ab67616d00001e028bc262b59c9ba413965cc917",
+        "url": "https://open.spotify.com/album/0XWUddZay17BoAzb8PiUYd",
         "total_tracks": 1,
         "genres": []
       }
@@ -73302,6 +73324,17 @@
         "image": "https://i.scdn.co/image/ab67616d00001e02bc103922646a81df582b88a3",
         "url": "https://open.spotify.com/album/0kufyRn6sR5QQdCpAUh9fF",
         "total_tracks": 16,
+        "genres": []
+      },
+      {
+        "id": "2I2DbkSLXDCCo097uevmah",
+        "title": "Prankstar",
+        "artist": "CODE KUNST",
+        "type": "album",
+        "release_date": "2026-12-03",
+        "image": "https://i.scdn.co/image/ab67616d00001e029a617f4bfa273f14588697d5",
+        "url": "https://open.spotify.com/album/2I2DbkSLXDCCo097uevmah",
+        "total_tracks": 14,
         "genres": []
       }
     ],
@@ -74019,6 +74052,28 @@
         "image": "https://i.scdn.co/image/ab67616d00001e02ae88eba898aaa0458dc2806b",
         "url": "https://open.spotify.com/album/7u2puM5UcBisapXsAMG5jA",
         "total_tracks": 23,
+        "genres": []
+      },
+      {
+        "id": "25vb9UIen4h9lsOwHMXeJ8",
+        "title": "THE JESUS GENERATION",
+        "artist": "Forrest Frank",
+        "type": "album",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e02181aa3c67246d75ebb24c567",
+        "url": "https://open.spotify.com/album/25vb9UIen4h9lsOwHMXeJ8",
+        "total_tracks": 20,
+        "genres": []
+      },
+      {
+        "id": "2NoOSCLUMXeodNjFM2Ilnu",
+        "title": "r e v e l a t 1 0 n s",
+        "artist": "STARSET",
+        "type": "album",
+        "release_date": "2026-12-04",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a644cee2666ee3b7dab38bb9",
+        "url": "https://open.spotify.com/album/2NoOSCLUMXeodNjFM2Ilnu",
+        "total_tracks": 28,
         "genres": []
       }
     ],
@@ -76806,6 +76861,28 @@
         "url": "https://open.spotify.com/album/6cDGvFArLnwWcxRkfI0oAg",
         "total_tracks": 1,
         "genres": []
+      },
+      {
+        "id": "4eHk96hxicH4Av7NKLh72e",
+        "title": "Live From The Great Divide",
+        "artist": "Noah Kahan",
+        "type": "album",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e021133aa4a931744497d490102",
+        "url": "https://open.spotify.com/album/4eHk96hxicH4Av7NKLh72e",
+        "total_tracks": 16,
+        "genres": []
+      },
+      {
+        "id": "7pXfr1y9pIcPljTKMtaFxH",
+        "title": "Live From The Great Divide",
+        "artist": "Noah Kahan",
+        "type": "album",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e02aab9f9c2b17258204f314c89",
+        "url": "https://open.spotify.com/album/7pXfr1y9pIcPljTKMtaFxH",
+        "total_tracks": 16,
+        "genres": []
       }
     ],
     "2026-12-12": [
@@ -76939,6 +77016,296 @@
         "image": "https://i.scdn.co/image/ab67616d00001e021e1836720ce11a73108d4013",
         "url": "https://open.spotify.com/album/0rDa4KEd4P7EiVXwmsmOIU",
         "total_tracks": 120,
+        "genres": []
+      },
+      {
+        "id": "7g527AGov9gDVrp1snj5hJ",
+        "title": "حقي بجيبو لو فين ( فا متكدبوش علشان هاع )",
+        "artist": "Karim Cristiano, Mostafa El Gen, Hady Elsoghier",
+        "type": "single",
+        "release_date": "2026-12-12",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bbc062c2fca1978b40c2458a",
+        "url": "https://open.spotify.com/album/7g527AGov9gDVrp1snj5hJ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5hypQFrTvhfRH7kJRwsj0R",
+        "title": "Celica",
+        "artist": "Manuel",
+        "type": "single",
+        "release_date": "2026-12-12",
+        "image": "https://i.scdn.co/image/ab67616d00001e029b2c25a3e9e0adfb06593fdb",
+        "url": "https://open.spotify.com/album/5hypQFrTvhfRH7kJRwsj0R",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2bQcKtgFaD8kZgHQ8cauz8",
+        "title": "Твоя",
+        "artist": "Desi Slava",
+        "type": "album",
+        "release_date": "2026-12-12",
+        "image": "https://i.scdn.co/image/ab67616d00001e029b7fa4f73ab52196c61cc823",
+        "url": "https://open.spotify.com/album/2bQcKtgFaD8kZgHQ8cauz8",
+        "total_tracks": 12,
+        "genres": []
+      },
+      {
+        "id": "5F1a1vaRn9Rf0mYZGtqKIu",
+        "title": "Brīnums",
+        "artist": "Athodi Brīnumzemē",
+        "type": "single",
+        "release_date": "2026-12-12",
+        "image": "https://i.scdn.co/image/ab67616d00001e02771d280185c278763cffeb95",
+        "url": "https://open.spotify.com/album/5F1a1vaRn9Rf0mYZGtqKIu",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2L8WGlCBHJFEcrloJkEtMb",
+        "title": "Säure im Beton",
+        "artist": "Ryytel",
+        "type": "single",
+        "release_date": "2026-12-12",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ed81f165045efcc6b18f20bd",
+        "url": "https://open.spotify.com/album/2L8WGlCBHJFEcrloJkEtMb",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "7flOP7KHRrPAfbS4y2FYib",
+        "title": "Shake It All",
+        "artist": "Pete Groove",
+        "type": "single",
+        "release_date": "2026-12-12",
+        "image": "https://i.scdn.co/image/ab67616d00001e0246c874f33a08c49601b0c639",
+        "url": "https://open.spotify.com/album/7flOP7KHRrPAfbS4y2FYib",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1HQCkFvqeHkA9G3TQyM6xA",
+        "title": "2026",
+        "artist": "AARGIDANSHHH",
+        "type": "single",
+        "release_date": "2026-12-12",
+        "image": "https://i.scdn.co/image/ab67616d00001e020a8812122411d1a8c75819b1",
+        "url": "https://open.spotify.com/album/1HQCkFvqeHkA9G3TQyM6xA",
+        "total_tracks": 1,
+        "genres": []
+      }
+    ],
+    "2026-12-13": [
+      {
+        "id": "52DBv9DL0T4VXff2dwpo00",
+        "title": "סטלות",
+        "artist": "ששון איפרם שאולוב",
+        "type": "single",
+        "release_date": "2026-12-13",
+        "image": "https://i.scdn.co/image/ab67616d00001e0231bc40a062d8709e46721d24",
+        "url": "https://open.spotify.com/album/52DBv9DL0T4VXff2dwpo00",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4bfrOH0WqCJ0Y2aFaNxcXu",
+        "title": "Hob Ya Hob",
+        "artist": "Haifa Wehbe",
+        "type": "single",
+        "release_date": "2026-12-13",
+        "image": "https://i.scdn.co/image/ab67616d00001e020de95dad75ba5b5e03526a86",
+        "url": "https://open.spotify.com/album/4bfrOH0WqCJ0Y2aFaNxcXu",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1iPUxIUwNOsxMRaz1coXEW",
+        "title": "HEARTBREAK IN DECEMBER",
+        "artist": "Nateman",
+        "type": "single",
+        "release_date": "2026-12-13",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f2e3bd71d6ded1ba638b3336",
+        "url": "https://open.spotify.com/album/1iPUxIUwNOsxMRaz1coXEW",
+        "total_tracks": 3,
+        "genres": []
+      },
+      {
+        "id": "5f4ABhqB94JP6DX1vQmiRW",
+        "title": "להיות איתה",
+        "artist": "דודו אהרון",
+        "type": "single",
+        "release_date": "2026-12-13",
+        "image": "https://i.scdn.co/image/ab67616d00001e021b2b90366984e449d6648a4a",
+        "url": "https://open.spotify.com/album/5f4ABhqB94JP6DX1vQmiRW",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7grVbvgeSPISDOX85UGTuP",
+        "title": "מחרוזת קעקוע על הלב (Live)",
+        "artist": "Itay Levi",
+        "type": "single",
+        "release_date": "2026-12-13",
+        "image": "https://i.scdn.co/image/ab67616d00001e022f59ca1cbbb070c21c820b92",
+        "url": "https://open.spotify.com/album/7grVbvgeSPISDOX85UGTuP",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2FoqSsxrhMP3qi4iuGQuGr",
+        "title": "Hits On Repeat",
+        "artist": "Sachin-Jigar, Jyotica Tangri, Ajay Gogavale",
+        "type": "compilation",
+        "release_date": "2026-12-13",
+        "image": "https://i.scdn.co/image/ab67616d00001e028a389bd648e493950548ee63",
+        "url": "https://open.spotify.com/album/2FoqSsxrhMP3qi4iuGQuGr",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "3lsUrXoiCWzGkg2TBAfSJj",
+        "title": "Localizing",
+        "artist": "HOMIES",
+        "type": "single",
+        "release_date": "2026-12-13",
+        "image": "https://i.scdn.co/image/ab67616d00001e022e7fd83cfda5c7a86d42905a",
+        "url": "https://open.spotify.com/album/3lsUrXoiCWzGkg2TBAfSJj",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2BN7aLRu7xnBTxmcg00Qif",
+        "title": "RITMO BOQUETA",
+        "artist": "DJ Glenner, WL DINIZZ, DJ FV",
+        "type": "single",
+        "release_date": "2026-12-13",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a93b8c8c9106e6116491e558",
+        "url": "https://open.spotify.com/album/2BN7aLRu7xnBTxmcg00Qif",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6URmGNMpPY6NiHF4uNPRu7",
+        "title": "Chỉ Em Có Thể",
+        "artist": "CODYNAMVO",
+        "type": "single",
+        "release_date": "2026-12-13",
+        "image": "https://i.scdn.co/image/ab67616d00001e024e8f0fe2e1f1e22a3c599692",
+        "url": "https://open.spotify.com/album/6URmGNMpPY6NiHF4uNPRu7",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6gvOwjSgULVcmVEhjKokrs",
+        "title": "1465",
+        "artist": "Kalifarniya",
+        "type": "single",
+        "release_date": "2026-12-13",
+        "image": "https://i.scdn.co/image/ab67616d00001e025ae968046af4e015bd6a966f",
+        "url": "https://open.spotify.com/album/6gvOwjSgULVcmVEhjKokrs",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7D72eIXsIJ8DaXk9UiOF9z",
+        "title": "Unele Iubiri",
+        "artist": "Florin Cercel",
+        "type": "single",
+        "release_date": "2026-12-13",
+        "image": "https://i.scdn.co/image/ab67616d00001e0227f67370a65ee55f980eba3d",
+        "url": "https://open.spotify.com/album/7D72eIXsIJ8DaXk9UiOF9z",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0yX82fTZOmbMRPCDrDOLPh",
+        "title": "FELNŐTTEM",
+        "artist": "Szilver",
+        "type": "single",
+        "release_date": "2026-12-13",
+        "image": "https://i.scdn.co/image/ab67616d00001e02619dbe7352619cdb4fcf9fad",
+        "url": "https://open.spotify.com/album/0yX82fTZOmbMRPCDrDOLPh",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "07dnUOyy6yebXPvgOReShO",
+        "title": "فخم الدايرة انا ( اخويا و بعشقو )",
+        "artist": "مصطفي الجن و هادي الصغير - تيم الابداع",
+        "type": "single",
+        "release_date": "2026-12-13",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bbec350bb5ce5f48b1848f6d",
+        "url": "https://open.spotify.com/album/07dnUOyy6yebXPvgOReShO",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4vbHyfsmPUPPCue3N6w80M",
+        "title": "Lass mich frei (Damn Yury Remix)",
+        "artist": "FEDX",
+        "type": "single",
+        "release_date": "2026-12-13",
+        "image": "https://i.scdn.co/image/ab67616d00001e029a83c565db0a2a726fe8f1d0",
+        "url": "https://open.spotify.com/album/4vbHyfsmPUPPCue3N6w80M",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0msfAN3P2IfUqTH5TFATWQ",
+        "title": "BOŽÍ SYN",
+        "artist": "Momo",
+        "type": "album",
+        "release_date": "2026-12-13",
+        "image": "https://i.scdn.co/image/ab67616d00001e02143d296b346d09abcc165586",
+        "url": "https://open.spotify.com/album/0msfAN3P2IfUqTH5TFATWQ",
+        "total_tracks": 8,
+        "genres": []
+      },
+      {
+        "id": "6pXaPeommmtFdjzCAFKLND",
+        "title": "Wolfgang Amadeus Mozart - First Compositions",
+        "artist": "Wolfgang Amadeus Mozart, Capella Istropolitana, Jenő Jandó, Barry Wordsworth, Northern Chamber Orchestra, Nicholas Ward, Salzburg Chamber Orchestra",
+        "type": "album",
+        "release_date": "2026-12-13",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c95b3da286c5a2b5f23c32b3",
+        "url": "https://open.spotify.com/album/6pXaPeommmtFdjzCAFKLND",
+        "total_tracks": 36,
+        "genres": []
+      },
+      {
+        "id": "6IExpGRTPdYVtbGVXEr00U",
+        "title": "Bamse: Rövarjul i Småköping (Del 13)",
+        "artist": "Bamse",
+        "type": "album",
+        "release_date": "2026-12-13",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a6d7dcd4b80e1e39792aac42",
+        "url": "https://open.spotify.com/album/6IExpGRTPdYVtbGVXEr00U",
+        "total_tracks": 2,
+        "genres": []
+      }
+    ],
+    "2026-12-14": [
+      {
+        "id": "4NMAbLcaGYuQGRUFWzc9dB",
+        "title": "Chalo Reel Banate Hai",
+        "artist": "Sameer Anjaan, Neil-Niraj, JXLJ",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e02972c7e84b2a94b1e7883b30a",
+        "url": "https://open.spotify.com/album/4NMAbLcaGYuQGRUFWzc9dB",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3koc1qLGZeUMyrQETIdL5C",
+        "title": "Sneha Nilav - Christmas Special Songs",
+        "artist": "M. G. Sreekumar",
+        "type": "album",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f24978f0c922681534b177a5",
+        "url": "https://open.spotify.com/album/3koc1qLGZeUMyrQETIdL5C",
+        "total_tracks": 7,
         "genres": []
       }
     ]
