@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-13T20:56:57.099Z",
-  "total": 6990,
+  "fetched_at": "2026-12-15T00:38:55.047Z",
+  "total": 7014,
   "by_date": {
     "2026-05-15": [
       {
@@ -76883,6 +76883,17 @@
         "url": "https://open.spotify.com/album/7pXfr1y9pIcPljTKMtaFxH",
         "total_tracks": 16,
         "genres": []
+      },
+      {
+        "id": "4kxsZ7Z39C7bj9MddiQsjt",
+        "title": "Stoney (10 Year Anniversary)",
+        "artist": "Post Malone",
+        "type": "album",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e023dbf93d22024cd96795ac8d3",
+        "url": "https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt",
+        "total_tracks": 26,
+        "genres": []
       }
     ],
     "2026-12-12": [
@@ -77283,6 +77294,39 @@
         "url": "https://open.spotify.com/album/6IExpGRTPdYVtbGVXEr00U",
         "total_tracks": 2,
         "genres": []
+      },
+      {
+        "id": "0PDcCFqHUUmU4XE9FUq1J4",
+        "title": "Saudade Eterna",
+        "artist": "Ana Liz, Ana Castela",
+        "type": "single",
+        "release_date": "2026-12-13",
+        "image": "https://i.scdn.co/image/ab67616d00001e0272fb3ca73de4ccf88167270d",
+        "url": "https://open.spotify.com/album/0PDcCFqHUUmU4XE9FUq1J4",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3vYq8EYkI80orebokouTPf",
+        "title": "Tomar y Gastar",
+        "artist": "Dorian Ampie",
+        "type": "single",
+        "release_date": "2026-12-13",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a98a471070ffc4c737350026",
+        "url": "https://open.spotify.com/album/3vYq8EYkI80orebokouTPf",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7oH0LTx2yxaBtOE6oP39AV",
+        "title": "Yaad Aayi",
+        "artist": "Nusrat Fateh Ali Khan",
+        "type": "single",
+        "release_date": "2026-12-13",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d422c6ab1e8a0819369b4b12",
+        "url": "https://open.spotify.com/album/7oH0LTx2yxaBtOE6oP39AV",
+        "total_tracks": 3,
+        "genres": []
       }
     ],
     "2026-12-14": [
@@ -77306,6 +77350,226 @@
         "image": "https://i.scdn.co/image/ab67616d00001e02f24978f0c922681534b177a5",
         "url": "https://open.spotify.com/album/3koc1qLGZeUMyrQETIdL5C",
         "total_tracks": 7,
+        "genres": []
+      },
+      {
+        "id": "1ahmSRfZivdi34X9yjkMaI",
+        "title": "El Noor",
+        "artist": "Wegz",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d4cbdc59df16708ae641d2bc",
+        "url": "https://open.spotify.com/album/1ahmSRfZivdi34X9yjkMaI",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0f9zReHE5NU49H9BYFDMWf",
+        "title": "Aankhein (From \"Call Me Bae - Season 2\")",
+        "artist": "Vishal Mishra",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e021ea16933157d407adfa76bf5",
+        "url": "https://open.spotify.com/album/0f9zReHE5NU49H9BYFDMWf",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5UfGCgXzoPFzDMMTmPwDMs",
+        "title": "春が灯り - When Spring Glows",
+        "artist": "Kenshi Yonezu",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e02578007dc814994bed76e601a",
+        "url": "https://open.spotify.com/album/5UfGCgXzoPFzDMMTmPwDMs",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4FN2RQI7bqwY3REYF8dlKs",
+        "title": "As Melhores da Lauana Prado Raiz 2026/2027",
+        "artist": "Lauana Prado",
+        "type": "compilation",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e0258f3a7329e41593131302a63",
+        "url": "https://open.spotify.com/album/4FN2RQI7bqwY3REYF8dlKs",
+        "total_tracks": 20,
+        "genres": []
+      },
+      {
+        "id": "1sn4tiVuiiYEbDGQv2RBE0",
+        "title": "Matheus e Kauan - Ilusão de Ótica, Admita, Meu Silêncio, Coração de Plantão e mais...",
+        "artist": "Matheus & Kauan",
+        "type": "compilation",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e020ef1a71cc4f3eacb5395d109",
+        "url": "https://open.spotify.com/album/1sn4tiVuiiYEbDGQv2RBE0",
+        "total_tracks": 14,
+        "genres": []
+      },
+      {
+        "id": "1Znpq9zaA70vNno4gZeUCq",
+        "title": "כבר לא כזה",
+        "artist": "נדב חנציס",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c6e0db86523de4af4cb7ce49",
+        "url": "https://open.spotify.com/album/1Znpq9zaA70vNno4gZeUCq",
+        "total_tracks": 4,
+        "genres": []
+      },
+      {
+        "id": "0YWgcQEUqlW6ZcIBTQPIQT",
+        "title": "Bollywood Chartbusters",
+        "artist": "Sachin-Jigar, Arijit Singh, Tanishk Bagchi",
+        "type": "compilation",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fc5d6bc4535eac0f5c881116",
+        "url": "https://open.spotify.com/album/0YWgcQEUqlW6ZcIBTQPIQT",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "6kwhlQCYMEY425n8Wu1UBO",
+        "title": "Mai Ni Meriye (Remix)",
+        "artist": "Mohit Chauhan, Sachin Gupta",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e021b701a106db8274ab89521c5",
+        "url": "https://open.spotify.com/album/6kwhlQCYMEY425n8Wu1UBO",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0N6DBdqvxMOu5laghZRaAU",
+        "title": "Apla Mou Leipeis",
+        "artist": "Giorgos Sabanis",
+        "type": "album",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a818053140bebd39f4312fdf",
+        "url": "https://open.spotify.com/album/0N6DBdqvxMOu5laghZRaAU",
+        "total_tracks": 13,
+        "genres": []
+      },
+      {
+        "id": "0GxhGLtSSwUo9NRgWdJAwY",
+        "title": "Поки ми тут",
+        "artist": "Domiy",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e028b801114f566ea379df756f4",
+        "url": "https://open.spotify.com/album/0GxhGLtSSwUo9NRgWdJAwY",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "01Z7mlWZdpJlVhIAEskoWQ",
+        "title": "ערבה בוכיה",
+        "artist": "Idan Rafael Haviv",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e02339db61d2899f813ca7a55d8",
+        "url": "https://open.spotify.com/album/01Z7mlWZdpJlVhIAEskoWQ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2Y5KW6N6a2LVRVTgbd5PmE",
+        "title": "Naa Manasu Neelo (Lofi by Abhishek Martyn)",
+        "artist": "Devi Sri Prasad, Sharmila, Abhishek Martyn",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b64d3a9d7c2656732d1a8c9b",
+        "url": "https://open.spotify.com/album/2Y5KW6N6a2LVRVTgbd5PmE",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7FUDqcLBA1GHLSGBFGnVHU",
+        "title": "Winter Special Single 'Snowball'",
+        "artist": "N.Flying",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e029806753598cd28883778f737",
+        "url": "https://open.spotify.com/album/7FUDqcLBA1GHLSGBFGnVHU",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7lr8E8a8pqyOnBWK9YugKr",
+        "title": "Do It Again (Put Ya Hands Up)",
+        "artist": "JAŸ-Z",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e02730079e306d8f9b6de856213",
+        "url": "https://open.spotify.com/album/7lr8E8a8pqyOnBWK9YugKr",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "4QPqlyLjCUHcIzB65mLmBv",
+        "title": "Susipažįstam",
+        "artist": "Kamaniu Silelis",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d2c69981d71e478e531c1047",
+        "url": "https://open.spotify.com/album/4QPqlyLjCUHcIzB65mLmBv",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "14qCUT13sbsBFCT6o8Tqgp",
+        "title": "Na Favela o Baile Poca",
+        "artist": "Mc DR, OGBEATZZ, Progresso Funk",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e021e5cebe43258fc3ee0645b39",
+        "url": "https://open.spotify.com/album/14qCUT13sbsBFCT6o8Tqgp",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3xel2ycpyYbkLLv6rbohs6",
+        "title": "Confidencial",
+        "artist": "Mc Kadu, MC Neguin da 20, MC GH Original",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e02548c0759b4a54aedab2561e3",
+        "url": "https://open.spotify.com/album/3xel2ycpyYbkLLv6rbohs6",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5EN0wQEDcOSJuvt7a3NMa2",
+        "title": "Deixa Ela",
+        "artist": "Mc Kadu, Ducorti, Mc Jean",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e028cb08d870b3fcda19fcf32f9",
+        "url": "https://open.spotify.com/album/5EN0wQEDcOSJuvt7a3NMa2",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2UamJ3mLOEGAajTzFDVeSX",
+        "title": "Uvaton",
+        "artist": "Jay Elite",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e023627ab865e9d0ef25c1ac694",
+        "url": "https://open.spotify.com/album/2UamJ3mLOEGAajTzFDVeSX",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3DO6HOXEy16cwdJzHzv3rG",
+        "title": "Pilana Sahi Sahi",
+        "artist": "Nusrat Fateh Ali Khan",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e0281a2a1cf2fee595e729c46ac",
+        "url": "https://open.spotify.com/album/3DO6HOXEy16cwdJzHzv3rG",
+        "total_tracks": 1,
         "genres": []
       }
     ]
