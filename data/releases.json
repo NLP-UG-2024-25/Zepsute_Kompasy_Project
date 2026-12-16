@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-15T00:38:55.047Z",
-  "total": 7014,
+  "fetched_at": "2026-12-16T01:56:05.294Z",
+  "total": 7055,
   "by_date": {
     "2026-05-15": [
       {
@@ -77570,6 +77570,461 @@
         "image": "https://i.scdn.co/image/ab67616d00001e0281a2a1cf2fee595e729c46ac",
         "url": "https://open.spotify.com/album/3DO6HOXEy16cwdJzHzv3rG",
         "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7h1DJSMdQEFMoxMZ4WvUyX",
+        "title": "Bro Life (From \"January 12 Vidudala\")",
+        "artist": "G. V. Prakash, Venkatesh, Nandamuri Kalyan Ram, Anantha Sriram",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e023e9fa26e2fa65b6fc9763174",
+        "url": "https://open.spotify.com/album/7h1DJSMdQEFMoxMZ4WvUyX",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2PTNa655SZtoZJaT2EmIvy",
+        "title": "Om Namah Shivay",
+        "artist": "Shankar Mahadevan, Sumeet Tappoo",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e021eab1ee65167d866a0ca9991",
+        "url": "https://open.spotify.com/album/2PTNa655SZtoZJaT2EmIvy",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7Hac5XQdFwZtmeX1AscKEs",
+        "title": "ليه ليه",
+        "artist": "Amr Mostafa",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c8597f48dfd8a8d28953a24c",
+        "url": "https://open.spotify.com/album/7Hac5XQdFwZtmeX1AscKEs",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3jUzxLMLfipUnMVTsfuT9I",
+        "title": "Vết Thương (Thazh x Đông Remix)",
+        "artist": "Fishy, Thazh, Đông",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c7f375d40b4d177c84b17ebe",
+        "url": "https://open.spotify.com/album/3jUzxLMLfipUnMVTsfuT9I",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0dv2go7uVp8A8ZrGun3Ry3",
+        "title": "Como Yo Nadie Te Ha Amado",
+        "artist": "Ulises Bueno",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c4479a285a85df48c8be9fd3",
+        "url": "https://open.spotify.com/album/0dv2go7uVp8A8ZrGun3Ry3",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1GpkVlh4ZgBFPgWB60e9E9",
+        "title": "VINOVAT",
+        "artist": "VANILLA",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e021e17cfb38f4723f6fff48781",
+        "url": "https://open.spotify.com/album/1GpkVlh4ZgBFPgWB60e9E9",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4xPQ4LvcXvJdekZG49QY8X",
+        "title": "بديت اندم (Remix)",
+        "artist": "Mohamed AlSalim",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e02cbeb188809f36ba25f8a4c20",
+        "url": "https://open.spotify.com/album/4xPQ4LvcXvJdekZG49QY8X",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "23cqRARYj812Z5njgkom9B",
+        "title": "KING - EP",
+        "artist": "Sachin-Jigar, Kumaar",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e0279d988c34877dda1f7cbae18",
+        "url": "https://open.spotify.com/album/23cqRARYj812Z5njgkom9B",
+        "total_tracks": 3,
+        "genres": []
+      },
+      {
+        "id": "72u4j9CcZM7IcVJRQDix0t",
+        "title": "Mazhai - Unplugged",
+        "artist": "Devi Sri Prasad, Vairamuthu",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e028e7673524a0830abc8f9882d",
+        "url": "https://open.spotify.com/album/72u4j9CcZM7IcVJRQDix0t",
+        "total_tracks": 6,
+        "genres": []
+      },
+      {
+        "id": "7mb2i9P8ckI4q0210YOdoB",
+        "title": "Mazhai - Instrumental",
+        "artist": "Devi Sri Prasad",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e0293ac31d7f2ba4090cd62dcb9",
+        "url": "https://open.spotify.com/album/7mb2i9P8ckI4q0210YOdoB",
+        "total_tracks": 6,
+        "genres": []
+      },
+      {
+        "id": "1mf0og0fwm0r4uyQgF0VCG",
+        "title": "Eu Te Amo",
+        "artist": "Péricles",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e02050984d9200d4c473bfee023",
+        "url": "https://open.spotify.com/album/1mf0og0fwm0r4uyQgF0VCG",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3QUClPEsqZC8JcfhzXc5Rw",
+        "title": "Tule Mulle Lähemale",
+        "artist": "RAi Soulmusic",
+        "type": "single",
+        "release_date": "2026-12-14",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b9b2e0afaeba4c9c43a016f5",
+        "url": "https://open.spotify.com/album/3QUClPEsqZC8JcfhzXc5Rw",
+        "total_tracks": 1,
+        "genres": []
+      }
+    ],
+    "2026-12-15": [
+      {
+        "id": "5wIRvMYGyznO0lsYFE7tg1",
+        "title": "Resenha dos Amigos: Verão AgroPlay",
+        "artist": "DG e Batidão Stronda, Ana Castela, Mc Livinho, Davi Motta",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ede291a0c037e50309fe2629",
+        "url": "https://open.spotify.com/album/5wIRvMYGyznO0lsYFE7tg1",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6IBhVl8FKuxW6bXpcplEAO",
+        "title": "La Gata Bajo La Lluvia",
+        "artist": "Ado",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d7288c1d299cf53e24cb4cc9",
+        "url": "https://open.spotify.com/album/6IBhVl8FKuxW6bXpcplEAO",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7HoQphrve98btqJv5mw1jU",
+        "title": "HAY JUNTADA #1 - EL LAUTI",
+        "artist": "La Juntada De Los Artistas, El Lauti",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e023ff85700fd92b90ab30cd1e9",
+        "url": "https://open.spotify.com/album/7HoQphrve98btqJv5mw1jU",
+        "total_tracks": 3,
+        "genres": []
+      },
+      {
+        "id": "6Kmg3IABO3LRMcZueVrKgv",
+        "title": "BOOM BOOM BAK",
+        "artist": "Joey Yung",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e024248199a74003f24274fde31",
+        "url": "https://open.spotify.com/album/6Kmg3IABO3LRMcZueVrKgv",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3Jd5oRQdbbuJlM6aK5MRAo",
+        "title": "Original",
+        "artist": "Teto",
+        "type": "album",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e029bcd2d9f3393567276016c99",
+        "url": "https://open.spotify.com/album/3Jd5oRQdbbuJlM6aK5MRAo",
+        "total_tracks": 12,
+        "genres": []
+      },
+      {
+        "id": "0xoE54XebuDEMmOjp4wKKv",
+        "title": "ยังไงก็ไม่เลิกกัน",
+        "artist": "Three Man Down",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e02df1a4c3646a679be4ccdb493",
+        "url": "https://open.spotify.com/album/0xoE54XebuDEMmOjp4wKKv",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6rpPjWk0UtzBRpgQLlBF2n",
+        "title": "ما تنسانيش",
+        "artist": "Bahaa Sultan",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e029d754ed7a59ff9d9e8bf64a0",
+        "url": "https://open.spotify.com/album/6rpPjWk0UtzBRpgQLlBF2n",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "51jkjIlHxLhiThlNrI4XB6",
+        "title": "\"SAY HI\" MULTIVERSE: THE REMIXES, VOL. 1",
+        "artist": "ANH TRAI \"SAY HI\", EM XINH \"SAY HI\", TINH HÀ \"SAY HI\"",
+        "type": "album",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e02aa8d6a4060192cd4f1128043",
+        "url": "https://open.spotify.com/album/51jkjIlHxLhiThlNrI4XB6",
+        "total_tracks": 11,
+        "genres": []
+      },
+      {
+        "id": "0ttztk95H661U5Rd5Al21t",
+        "title": "Smoke It Up",
+        "artist": "Corrella",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e0214122ccee32905079fd5ae4a",
+        "url": "https://open.spotify.com/album/0ttztk95H661U5Rd5Al21t",
+        "total_tracks": 3,
+        "genres": []
+      },
+      {
+        "id": "1DzinHvWmKc04QpIJXMANV",
+        "title": "Rumaal Aapka 2.0",
+        "artist": "Kumar Sanu, Krishnakali Saha",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c6279f214663fa8331487316",
+        "url": "https://open.spotify.com/album/1DzinHvWmKc04QpIJXMANV",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5hOQX5wRyMV6kg7zSXOVsH",
+        "title": "SEZONÓWKA",
+        "artist": "Jan-Rapowanie",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e025bbd8e1f03d99fa87b0fd377",
+        "url": "https://open.spotify.com/album/5hOQX5wRyMV6kg7zSXOVsH",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6lqO1n1wN1XYrCS2k5KD4w",
+        "title": "mixtape freestyle vol.1",
+        "artist": "Mason Nguyen",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e02faa337e457cbb6bd72d5b5b1",
+        "url": "https://open.spotify.com/album/6lqO1n1wN1XYrCS2k5KD4w",
+        "total_tracks": 5,
+        "genres": []
+      },
+      {
+        "id": "6IUS0E0qwapU6SK7gcic8w",
+        "title": "الكارت هنا واحد ( كل الحصنه دكت )",
+        "artist": "مصطفي الجن و هادي الصغير - تيم الابداع, موزه الجارح",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fa85a6e92094c4b8e5d46534",
+        "url": "https://open.spotify.com/album/6IUS0E0qwapU6SK7gcic8w",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0ciXIWyow4qnnOM0KN1RdO",
+        "title": "סינדרלה עסוקה",
+        "artist": "Sarit Hadad",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e022b9277a046f8877684a1f7f4",
+        "url": "https://open.spotify.com/album/0ciXIWyow4qnnOM0KN1RdO",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "22HBBG2poO5n1hvokZRFFy",
+        "title": "وحش الدواير كانو فين؟",
+        "artist": "Eslam Kabonga, Nour el Tot",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e0237ca160a14ad816cd66abba6",
+        "url": "https://open.spotify.com/album/22HBBG2poO5n1hvokZRFFy",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5a5ToT10gV7850svch3itK",
+        "title": "DJ Bachata Disco",
+        "artist": "Juan Luis Guerra 4.40",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e0281bb4465a161acdcc1de5e09",
+        "url": "https://open.spotify.com/album/5a5ToT10gV7850svch3itK",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6cndrujhKkrj4yA7QWD2tR",
+        "title": "ตุ๋ยดุ๋ย (LOSER) [Live Session]",
+        "artist": "YENTED",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e020408eb916f27a0548014558a",
+        "url": "https://open.spotify.com/album/6cndrujhKkrj4yA7QWD2tR",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6Kn6EW0c75Og1hkaN86Mxy",
+        "title": "是名王菲",
+        "artist": "Faye Wong",
+        "type": "album",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e02203bb740dccef13ddf229649",
+        "url": "https://open.spotify.com/album/6Kn6EW0c75Og1hkaN86Mxy",
+        "total_tracks": 8,
+        "genres": []
+      },
+      {
+        "id": "0R4w7csNMB2lNI0r1vb13D",
+        "title": "เหงาข้ามปี (feat. SIMON)",
+        "artist": "The BESTS",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e02509e7e1ae17431c4c04cfba9",
+        "url": "https://open.spotify.com/album/0R4w7csNMB2lNI0r1vb13D",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3frq6QwoktV5C5ImbZkCgv",
+        "title": "HUNNIDS",
+        "artist": "BLANCO",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e022240ddf58c8113ce837fd95e",
+        "url": "https://open.spotify.com/album/3frq6QwoktV5C5ImbZkCgv",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "67JD1vOexbVRkCkFBtdyzB",
+        "title": "On To The Next One",
+        "artist": "JAŸ-Z",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e026cc74a05553d8c31738a40ce",
+        "url": "https://open.spotify.com/album/67JD1vOexbVRkCkFBtdyzB",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "1yP5JMuZFNXHGjIJBWfORe",
+        "title": "Abeit Albadr Farha",
+        "artist": "Mohamed AlSalim",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e025c04e35e02f96d178023cc23",
+        "url": "https://open.spotify.com/album/1yP5JMuZFNXHGjIJBWfORe",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6i4qPWJr18q4A26itN5jSZ",
+        "title": "Wölfe (Klassik Version)",
+        "artist": "Kontra K",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e02280a07ebe402ac8acba197eb",
+        "url": "https://open.spotify.com/album/6i4qPWJr18q4A26itN5jSZ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "320aWndyOzcOsivfWsGaMN",
+        "title": "Ponernos Deacuerdo, Te Esta Pasando Lo Mismo Que a Mi",
+        "artist": "La Bocha 12, Vanelo, ONE PLAY",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e021d79d35341e5bbf7e94084eb",
+        "url": "https://open.spotify.com/album/320aWndyOzcOsivfWsGaMN",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1c6lhEnv7cN6YzFneKtzMG",
+        "title": "Reduto do Prazer",
+        "artist": "DJ Oreia, Mc Bruninho da Praia, MC Jottak, MC Joãozinho VT",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e021e94a5f4f0535de06d017763",
+        "url": "https://open.spotify.com/album/1c6lhEnv7cN6YzFneKtzMG",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0o0Vqaeuu5mVlkbIX0kmdY",
+        "title": "Estoy Pa Ti",
+        "artist": "Maxi Alvarez, ONE PLAY",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fd311bbec40876ee18751adf",
+        "url": "https://open.spotify.com/album/0o0Vqaeuu5mVlkbIX0kmdY",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1TmKPqimw58obRvqDT0hBU",
+        "title": "O3 - الجزء الثالث - كبير الجرح",
+        "artist": "Oumaima Taleb",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e02093418d3d1b21ea32cff1e66",
+        "url": "https://open.spotify.com/album/1TmKPqimw58obRvqDT0hBU",
+        "total_tracks": 6,
+        "genres": []
+      }
+    ],
+    "2026-12-16": [
+      {
+        "id": "6gBiBTpUTPOEb1Cz4XUQlo",
+        "title": "Скажи мне",
+        "artist": "KhaliF, SAMIIYA",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c7954d77d2808a3bf7d3bff7",
+        "url": "https://open.spotify.com/album/6gBiBTpUTPOEb1Cz4XUQlo",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1mqbr81xjqKObRRFNogtCO",
+        "title": "Sin Avisar - 30 Años En Vivo",
+        "artist": "La Vela Puerca",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e0276cf293de1110864d48a3fc8",
+        "url": "https://open.spotify.com/album/1mqbr81xjqKObRRFNogtCO",
+        "total_tracks": 3,
         "genres": []
       }
     ]
