@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-16T01:56:05.294Z",
-  "total": 7055,
+  "fetched_at": "2026-12-16T16:43:53.347Z",
+  "total": 7089,
   "by_date": {
     "2026-05-15": [
       {
@@ -78002,6 +78002,94 @@
         "url": "https://open.spotify.com/album/1TmKPqimw58obRvqDT0hBU",
         "total_tracks": 6,
         "genres": []
+      },
+      {
+        "id": "5tddvCBJfVjijM3DII5O3B",
+        "title": "Call Me Bae - Season 2 (Original Series Soundtrack)",
+        "artist": "Anuv Jain, Vishal Mishra, Rochak Kohli, Anurag Saikia",
+        "type": "album",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e025ffdfb1386702a5cafd94cc7",
+        "url": "https://open.spotify.com/album/5tddvCBJfVjijM3DII5O3B",
+        "total_tracks": 9,
+        "genres": []
+      },
+      {
+        "id": "6VVp8Idnb8E4mGfYAOQrZ1",
+        "title": "Ela vai no Story (Resenha 011)",
+        "artist": "Iguzin, Mc Livinho, DG e Batidão Stronda, DLIMA7",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c91859cf018a875cfc44d88e",
+        "url": "https://open.spotify.com/album/6VVp8Idnb8E4mGfYAOQrZ1",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0QyN32zQtx8fOKiqZ0CXXR",
+        "title": "Baatein Dil Ki",
+        "artist": "Jubin Nautiyal, Arijit Singh, Asees Kaur, Stebin Ben",
+        "type": "compilation",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e02109420255b8e44d9e9d8e1bb",
+        "url": "https://open.spotify.com/album/0QyN32zQtx8fOKiqZ0CXXR",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "3xOJlS6KbB4xDOc2aLpCpl",
+        "title": "Ghum Ka Mara Hon",
+        "artist": "Rahat Fateh Ali Khan",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e0239162b6cc3be683867e5ebcd",
+        "url": "https://open.spotify.com/album/3xOJlS6KbB4xDOc2aLpCpl",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4o8ecwHJqSCN3Ir0sPJ2Cb",
+        "title": "Tabah Kiya",
+        "artist": "Ankit Tiwari",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e025f36685cb4fa68ce690e39da",
+        "url": "https://open.spotify.com/album/4o8ecwHJqSCN3Ir0sPJ2Cb",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "34fsljHc1oqhrviWoPfJI2",
+        "title": "Karobar",
+        "artist": "Shiva Choudhary, Sompal Assaniya, Arvind Beniwal, Ranjan Assaniya",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e027b2a61c22512d6ce5375c5fc",
+        "url": "https://open.spotify.com/album/34fsljHc1oqhrviWoPfJI2",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0R6u5MA3AoysL8Nu64ALNY",
+        "title": "Și ce dacă sunt țigan",
+        "artist": "Ursaru",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e0234c2e1455675736c369b94a7",
+        "url": "https://open.spotify.com/album/0R6u5MA3AoysL8Nu64ALNY",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1MKBgTxM6JfTMOEAJwsq8m",
+        "title": "Show Me Some Love",
+        "artist": "P6ICK",
+        "type": "single",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f6592a0fcf000ce32e3748d7",
+        "url": "https://open.spotify.com/album/1MKBgTxM6JfTMOEAJwsq8m",
+        "total_tracks": 1,
+        "genres": []
       }
     ],
     "2026-12-16": [
@@ -78025,6 +78113,294 @@
         "image": "https://i.scdn.co/image/ab67616d00001e0276cf293de1110864d48a3fc8",
         "url": "https://open.spotify.com/album/1mqbr81xjqKObRRFNogtCO",
         "total_tracks": 3,
+        "genres": []
+      },
+      {
+        "id": "4Eaos5gWjHqi2OlQv13OJ0",
+        "title": "cigarette smoke (live from The Unraveled Tour)",
+        "artist": "Olivia Rodrigo",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e024ab425098cbb893b6b7e9389",
+        "url": "https://open.spotify.com/album/4Eaos5gWjHqi2OlQv13OJ0",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3AO7dqUqtTZmvVGx4MoFq0",
+        "title": "lost demos",
+        "artist": "Phoebe Bridgers",
+        "type": "album",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e023d184698c05ce3a91dcfd70e",
+        "url": "https://open.spotify.com/album/3AO7dqUqtTZmvVGx4MoFq0",
+        "total_tracks": 47,
+        "genres": []
+      },
+      {
+        "id": "2uKSWMXdPsB8VdjQZKXqyR",
+        "title": "Say To Me",
+        "artist": "Sean Paul, Barrington Levy",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e0239013871b527fbf75e0fd788",
+        "url": "https://open.spotify.com/album/2uKSWMXdPsB8VdjQZKXqyR",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7M2nyDs4HVOmVLMxYRseOS",
+        "title": "Ai Car4lh0 (Morena Jambo)",
+        "artist": "DG e Batidão Stronda, DLIMA7",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d1497c97504eb6244ef087ce",
+        "url": "https://open.spotify.com/album/7M2nyDs4HVOmVLMxYRseOS",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2H9KwnxrY4caRMmt99VnjB",
+        "title": "DISRESPECTFULLY // SORRY FOR MY HURT",
+        "artist": "Odetari",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e027fdd3ca1b8f464968e267bd8",
+        "url": "https://open.spotify.com/album/2H9KwnxrY4caRMmt99VnjB",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "6JwfC7hLSNmHLWTlPe3xgU",
+        "title": "repeat (Instrumental)",
+        "artist": "DJ ZUP RAlii",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e0243808708c8cab87fbdc5883f",
+        "url": "https://open.spotify.com/album/6JwfC7hLSNmHLWTlPe3xgU",
+        "total_tracks": 4,
+        "genres": []
+      },
+      {
+        "id": "15L4rZgKCadcwjhmtIbUNo",
+        "title": "Telugu Hits On Repeat",
+        "artist": "G. V. Prakash, Jakes Bejoy, Anirudh Ravichander",
+        "type": "compilation",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e026757799f9c21396768d2628c",
+        "url": "https://open.spotify.com/album/15L4rZgKCadcwjhmtIbUNo",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "2IfPziJWR2Jliw3Xj0pbxt",
+        "title": "Good night",
+        "artist": "BE'O",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e02eea6770fdee479f4e7d3ce5a",
+        "url": "https://open.spotify.com/album/2IfPziJWR2Jliw3Xj0pbxt",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2BDtphLwiKKPhVQ7ywH4hR",
+        "title": "christmas song",
+        "artist": "george, Chan",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e029a22d0a3d23d44c9c8b0c666",
+        "url": "https://open.spotify.com/album/2BDtphLwiKKPhVQ7ywH4hR",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "49yUZ86Z5LOimHDIE2Mu6t",
+        "title": "天下第一可愛鴨 (Miku Ver)",
+        "artist": "Hatsune Miku, Misaka Sarina",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e021f2d12596fdaf7c5e034071c",
+        "url": "https://open.spotify.com/album/49yUZ86Z5LOimHDIE2Mu6t",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2CMNXBrjPbeBPuXrU1pphR",
+        "title": "Resenha do IG",
+        "artist": "Mc IG, DJ Noiskita",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e02eb28e76eadbf5f2369e91ff1",
+        "url": "https://open.spotify.com/album/2CMNXBrjPbeBPuXrU1pphR",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6gZqUosAs9bWB2TfW8FD1t",
+        "title": "Helaa",
+        "artist": "Royal MusiQ",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e022992b3cc0977a49c65b58306",
+        "url": "https://open.spotify.com/album/6gZqUosAs9bWB2TfW8FD1t",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3DRi4tpTFjJJZbS5AhL9N3",
+        "title": "Đám Cưới Cho Em",
+        "artist": "Minh Huy, Dick, Nam Joyy",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c338e2c6259b33b29f6e9aec",
+        "url": "https://open.spotify.com/album/3DRi4tpTFjJJZbS5AhL9N3",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7Cj3w5I5E0SdtbrVWJku5S",
+        "title": "Todo Mundo Erra",
+        "artist": "Kako, Brenninho VJ, Pêpa Beatmaker",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e02845222c4d3b3910857df7e1b",
+        "url": "https://open.spotify.com/album/7Cj3w5I5E0SdtbrVWJku5S",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0H8OVwq9RHmjVFrXHZEJ1g",
+        "title": "CONGB812",
+        "artist": "CONGB",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e021c258fba84b86e331dbbd8c5",
+        "url": "https://open.spotify.com/album/0H8OVwq9RHmjVFrXHZEJ1g",
+        "total_tracks": 4,
+        "genres": []
+      },
+      {
+        "id": "4HZ38UA0l4TVnDIUm75PW3",
+        "title": "Set do Magnata 1.0",
+        "artist": "Mc Paiva ZS, Mc Tato, MC GH do 7, Gabb MC",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e02acf46392da7fbcce1dfb3fbc",
+        "url": "https://open.spotify.com/album/4HZ38UA0l4TVnDIUm75PW3",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6mhhUGu3r7HD5RX7Am3wzT",
+        "title": "Pieces of Me",
+        "artist": "Tman Xpress",
+        "type": "album",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e02831ef62c623a50160eb375e7",
+        "url": "https://open.spotify.com/album/6mhhUGu3r7HD5RX7Am3wzT",
+        "total_tracks": 6,
+        "genres": []
+      },
+      {
+        "id": "3ZsTggbgnMYNceEHh4g2pV",
+        "title": "Ya ââdra",
+        "artist": "Amo",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e0263a0e91898a945903d017e40",
+        "url": "https://open.spotify.com/album/3ZsTggbgnMYNceEHh4g2pV",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1E0MJmMr0PQB9WiCz98PL7",
+        "title": "Kanpeeliyil (From \"Harivarasanam\")",
+        "artist": "K. S. Chithra, Ranjin Raj, B.K. Harinarayanan",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e2523ba8b2665b7a4395ecc9",
+        "url": "https://open.spotify.com/album/1E0MJmMr0PQB9WiCz98PL7",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5MtwzOdZFXHyf5D6LV5SE5",
+        "title": "ทิ้งเธอไว้ในปีนี้ (Last goodbye) (Live Session)",
+        "artist": "Ink Waruntorn, guncharlie",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e026e553e2529556d13ef67a720",
+        "url": "https://open.spotify.com/album/5MtwzOdZFXHyf5D6LV5SE5",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5n80N6Vu6Qosnb922StAqv",
+        "title": "MORENA",
+        "artist": "THE FAVORITES, Okan Yore, Jossimar",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e025d41275fa3b0cd38c12fd2bd",
+        "url": "https://open.spotify.com/album/5n80N6Vu6Qosnb922StAqv",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7hNAB32rxKfD6dNrC3Lp7e",
+        "title": "Astept Sa Sune (Remix)",
+        "artist": "Luis Gabriel, Electric Quartz",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e026c1a28b4b483de6e65bc179e",
+        "url": "https://open.spotify.com/album/7hNAB32rxKfD6dNrC3Lp7e",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5bFmpxKqHCiNEvzKbPvefN",
+        "title": "エトランス・フィーバー",
+        "artist": "chotokkyu",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d89be2009fdb79d16504f44a",
+        "url": "https://open.spotify.com/album/5bFmpxKqHCiNEvzKbPvefN",
+        "total_tracks": 3,
+        "genres": []
+      },
+      {
+        "id": "5GLdjAOWdNIR5YLADumDpK",
+        "title": "Bomba",
+        "artist": "Jay Elite",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c7170639d44f687bf5870403",
+        "url": "https://open.spotify.com/album/5GLdjAOWdNIR5YLADumDpK",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5bGfjnYazrpjwc4Ii5A40r",
+        "title": "Echoes",
+        "artist": "Muribern",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bbb645bd670964fed0c0c6ea",
+        "url": "https://open.spotify.com/album/5bGfjnYazrpjwc4Ii5A40r",
+        "total_tracks": 1,
+        "genres": []
+      }
+    ],
+    "2026-12-17": [
+      {
+        "id": "5Uu8oSUpg0VkPnVYy0Da5y",
+        "title": "分身情人",
+        "artist": "en王翊恩",
+        "type": "single",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e0249dbe5d861f39365d7535747",
+        "url": "https://open.spotify.com/album/5Uu8oSUpg0VkPnVYy0Da5y",
+        "total_tracks": 2,
         "genres": []
       }
     ]
