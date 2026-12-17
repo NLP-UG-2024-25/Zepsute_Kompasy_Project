@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-16T16:43:53.347Z",
-  "total": 7089,
+  "fetched_at": "2026-12-17T12:26:20.521Z",
+  "total": 7111,
   "by_date": {
     "2026-05-15": [
       {
@@ -78090,6 +78090,17 @@
         "url": "https://open.spotify.com/album/1MKBgTxM6JfTMOEAJwsq8m",
         "total_tracks": 1,
         "genres": []
+      },
+      {
+        "id": "5A5an1eeCYY5kGugVeK9bJ",
+        "title": "ИСЦЕЛЕНИЕ",
+        "artist": "TRMR",
+        "type": "album",
+        "release_date": "2026-12-15",
+        "image": "https://i.scdn.co/image/ab67616d00001e02931ac84328dcf879fb8c14b7",
+        "url": "https://open.spotify.com/album/5A5an1eeCYY5kGugVeK9bJ",
+        "total_tracks": 35,
+        "genres": []
       }
     ],
     "2026-12-16": [
@@ -78389,6 +78400,39 @@
         "url": "https://open.spotify.com/album/5bGfjnYazrpjwc4Ii5A40r",
         "total_tracks": 1,
         "genres": []
+      },
+      {
+        "id": "0aaWCESygQuPzkqcgQRUjE",
+        "title": "Job 13:15",
+        "artist": "Boza",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e02410951146dd0d98a5cacf1d3",
+        "url": "https://open.spotify.com/album/0aaWCESygQuPzkqcgQRUjE",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3rsGoxm7Q80I7J1A4qQZLv",
+        "title": "كارهك ولكن",
+        "artist": "Nasser",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e0255a3f044509b81b1522d785e",
+        "url": "https://open.spotify.com/album/3rsGoxm7Q80I7J1A4qQZLv",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "41hVDuP1Tgac4Jfi3nLWGV",
+        "title": "Kiss Me",
+        "artist": "Felipe Amorim",
+        "type": "album",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bb69d6c743a14b0b7cd84539",
+        "url": "https://open.spotify.com/album/41hVDuP1Tgac4Jfi3nLWGV",
+        "total_tracks": 8,
+        "genres": []
       }
     ],
     "2026-12-17": [
@@ -78401,6 +78445,204 @@
         "image": "https://i.scdn.co/image/ab67616d00001e0249dbe5d861f39365d7535747",
         "url": "https://open.spotify.com/album/5Uu8oSUpg0VkPnVYy0Da5y",
         "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "72ycP9LMvD7jQSNigraG7i",
+        "title": "INSTA FAMOSA \"La Bonita & La Placosa\"",
+        "artist": "Neton Vega, Michelle Gomez",
+        "type": "single",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e0227a898ed2b4961eef84234fd",
+        "url": "https://open.spotify.com/album/72ycP9LMvD7jQSNigraG7i",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "37xWuIoFbnhAXriuIR3hJW",
+        "title": "Una Sola Nota",
+        "artist": "Køddy G, THE FAVORITES",
+        "type": "single",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b62347bf624bead766a91930",
+        "url": "https://open.spotify.com/album/37xWuIoFbnhAXriuIR3hJW",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4yJI1jbyzzNuJUELVm3roQ",
+        "title": "Guilty Voice 2",
+        "artist": "Zion",
+        "type": "single",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e934ffa3e88fb8829b448136",
+        "url": "https://open.spotify.com/album/4yJI1jbyzzNuJUELVm3roQ",
+        "total_tracks": 5,
+        "genres": []
+      },
+      {
+        "id": "2EwmSywCxM6yrxRXkdqrOX",
+        "title": "2:22",
+        "artist": "DEAN",
+        "type": "single",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d0d6e0e6ce9187d050117ca9",
+        "url": "https://open.spotify.com/album/2EwmSywCxM6yrxRXkdqrOX",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "1E3vsQeco4OTu5XN97ZssW",
+        "title": "Energy Max Bollywood",
+        "artist": "Diljit Dosanjh, Pawni Pandey, Amit Trivedi, Tanishk Bagchi",
+        "type": "compilation",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bf9a1e15dbd457d6e47eabd0",
+        "url": "https://open.spotify.com/album/1E3vsQeco4OTu5XN97ZssW",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "7h4om0OeiwtISUdB2rD1VY",
+        "title": "Pa'l Juego",
+        "artist": "Guaco, Neomai",
+        "type": "single",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e0238ed3b78fa0a23cd27551698",
+        "url": "https://open.spotify.com/album/7h4om0OeiwtISUdB2rD1VY",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1AENhBbzzVYzowiZYT3alP",
+        "title": "Anbe En Anbe - Chill Lofi Remix",
+        "artist": "Harris Jayaraj, Na.Muthukumar, Harish Raghavendra, Oziee Beatz",
+        "type": "single",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bd77faeeb18259ca605397d1",
+        "url": "https://open.spotify.com/album/1AENhBbzzVYzowiZYT3alP",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "38bW2e4oxLAe3Q6mXZcAc6",
+        "title": "Nova Creta",
+        "artist": "Oldilla, MC Willian, Peteka Mc, Gudy",
+        "type": "single",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bfc9876735b08f4f40f0d614",
+        "url": "https://open.spotify.com/album/38bW2e4oxLAe3Q6mXZcAc6",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4RZbhzo9E5DIhluPb16VdB",
+        "title": "מופע הינדיקים 360",
+        "artist": "חנן בן ארי",
+        "type": "album",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e029bc372d8c14d3d15685b94f5",
+        "url": "https://open.spotify.com/album/4RZbhzo9E5DIhluPb16VdB",
+        "total_tracks": 13,
+        "genres": []
+      },
+      {
+        "id": "2XmCU9qdELAgYV98A7VoqF",
+        "title": "Кінець літа",
+        "artist": "SadSvit",
+        "type": "single",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a8fd09ff8acc57d405d659ea",
+        "url": "https://open.spotify.com/album/2XmCU9qdELAgYV98A7VoqF",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1obuwq9w06T6KIfU2LK4aG",
+        "title": "Mujer Amante",
+        "artist": "Los del Fuego",
+        "type": "single",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e026c0cb0cd7170307eb17e1c04",
+        "url": "https://open.spotify.com/album/1obuwq9w06T6KIfU2LK4aG",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0vRFQapX9jH0j5zx5zyLVH",
+        "title": "เขียว เหลือง แดง (Get high) [STRIPPED]",
+        "artist": "PUN",
+        "type": "single",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ce2bd09c1fb7985f1d21c5bf",
+        "url": "https://open.spotify.com/album/0vRFQapX9jH0j5zx5zyLVH",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "60hmv4l1JrRVKD3feV4KpU",
+        "title": "IZO",
+        "artist": "Mbosso, Lava Lava, S2kizzy, Mfana Kah Gogo",
+        "type": "single",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e0207c96a6eda3486920f6e818e",
+        "url": "https://open.spotify.com/album/60hmv4l1JrRVKD3feV4KpU",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2Z5xQHjJKUfKhGyV81x0m5",
+        "title": "はじめてのSixTONES",
+        "artist": "SixTONES",
+        "type": "album",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e023a3bfe84ae799a027e84b2a3",
+        "url": "https://open.spotify.com/album/2Z5xQHjJKUfKhGyV81x0m5",
+        "total_tracks": 12,
+        "genres": []
+      },
+      {
+        "id": "5aTPWHOswBwU9Z1qCrsAkc",
+        "title": "Діджей",
+        "artist": "Alena Omargalieva",
+        "type": "single",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fc4aa9b38e24d11e55492289",
+        "url": "https://open.spotify.com/album/5aTPWHOswBwU9Z1qCrsAkc",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4fxSNA4xwyRYGin9DvmRYm",
+        "title": "Pensamientos",
+        "artist": "La Penúltima",
+        "type": "single",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e026cdf15f96ffd1c16b59ceba4",
+        "url": "https://open.spotify.com/album/4fxSNA4xwyRYGin9DvmRYm",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1CbF5ltlLHghtHMMFuQGAG",
+        "title": "Beats'n'fries, Vol. 6",
+        "artist": "MACI",
+        "type": "album",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e022ccec82b83fef24da9c0d329",
+        "url": "https://open.spotify.com/album/1CbF5ltlLHghtHMMFuQGAG",
+        "total_tracks": 12,
+        "genres": []
+      },
+      {
+        "id": "0Rl15HsuCKGczAKINxJrBi",
+        "title": "Dubai Nights",
+        "artist": "Muribern",
+        "type": "single",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e023bdaf57ae3720f2a19880ed9",
+        "url": "https://open.spotify.com/album/0Rl15HsuCKGczAKINxJrBi",
+        "total_tracks": 1,
         "genres": []
       }
     ]
