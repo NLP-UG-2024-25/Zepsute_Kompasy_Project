@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-17T12:26:20.521Z",
-  "total": 7111,
+  "fetched_at": "2026-12-18T12:01:30.791Z",
+  "total": 7151,
   "by_date": {
     "2026-05-15": [
       {
@@ -78433,6 +78433,39 @@
         "url": "https://open.spotify.com/album/41hVDuP1Tgac4Jfi3nLWGV",
         "total_tracks": 8,
         "genres": []
+      },
+      {
+        "id": "2HpDBI47L5KQ2KxbRbAMsr",
+        "title": "Tu Mil Jaaye (Arabic Version) (From \"KING\")",
+        "artist": "Sachin-Jigar, Abd El Fattah Grini, Jamila El Badaoui, Jalal Hamdaoui",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e7363f29290ef037a2230ded",
+        "url": "https://open.spotify.com/album/2HpDBI47L5KQ2KxbRbAMsr",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6Hk0l75MTQ09WeW75JLmSN",
+        "title": "Chor Nikal Ke Bhaga 2 Title Track (From \"Chor Nikal Ke Bhaga 2\")",
+        "artist": "Vishal Mishra, Akshay Tripathi AKS, Mellow D, Mitika Kanwar",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e02165854c4e39904f9f4d8489d",
+        "url": "https://open.spotify.com/album/6Hk0l75MTQ09WeW75JLmSN",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "2zt6dutWwzKCPeMKuKQitx",
+        "title": "Kannan Varum Velai x Vocal Drop",
+        "artist": "Yuvan Shankar Raja, Yugabharathi, Anuradha Sriram, Madhushree",
+        "type": "single",
+        "release_date": "2026-12-16",
+        "image": "https://i.scdn.co/image/ab67616d00001e0278eb2a257e98c0460c5e9282",
+        "url": "https://open.spotify.com/album/2zt6dutWwzKCPeMKuKQitx",
+        "total_tracks": 1,
+        "genres": []
       }
     ],
     "2026-12-17": [
@@ -78642,6 +78675,415 @@
         "release_date": "2026-12-17",
         "image": "https://i.scdn.co/image/ab67616d00001e023bdaf57ae3720f2a19880ed9",
         "url": "https://open.spotify.com/album/0Rl15HsuCKGczAKINxJrBi",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4XpZRenU8lIP8zPigNRYKk",
+        "title": "Ohtani",
+        "artist": "Omar Camacho",
+        "type": "single",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e02276e23e775c5ab61ab684ea9",
+        "url": "https://open.spotify.com/album/4XpZRenU8lIP8zPigNRYKk",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1xZPF0L6AxIxnsoemmOYTy",
+        "title": "Memo Rex Commander y el Corazón Atómico de la Vía Láctea (Revisitado)",
+        "artist": "Zoé",
+        "type": "album",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bf545c607896cc73d21107bb",
+        "url": "https://open.spotify.com/album/1xZPF0L6AxIxnsoemmOYTy",
+        "total_tracks": 14,
+        "genres": []
+      },
+      {
+        "id": "3SAqWv4ugmAemxbnFemoXz",
+        "title": "No Sentimento em Brasília Vol. 2 (Ao Vivo)",
+        "artist": "Felipe e Rodrigo",
+        "type": "album",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e026df025801dd952d8b20bdeae",
+        "url": "https://open.spotify.com/album/3SAqWv4ugmAemxbnFemoXz",
+        "total_tracks": 13,
+        "genres": []
+      },
+      {
+        "id": "6VZOmzXymyQV5JPPORvM1F",
+        "title": "T.Q.S. Villancico",
+        "artist": "Gera MX, Villax, Drama Theme, Rich Vagos",
+        "type": "single",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e028b577d4085a0e73354bb9bbc",
+        "url": "https://open.spotify.com/album/6VZOmzXymyQV5JPPORvM1F",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1cZJ1UsMRG6nDf8YCab5YE",
+        "title": "Parece que dá Ideia (Resenha 011)",
+        "artist": "DG e Batidão Stronda, MC Dricka, DLIMA7",
+        "type": "single",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e023395d77ded03c95d9d18e5c5",
+        "url": "https://open.spotify.com/album/1cZJ1UsMRG6nDf8YCab5YE",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5qXvLI5gVq6rnv9dfdIiEq",
+        "title": "December",
+        "artist": "Kizz Daniel",
+        "type": "single",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e027ac6c7e374eab5e68fd68c82",
+        "url": "https://open.spotify.com/album/5qXvLI5gVq6rnv9dfdIiEq",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "23BwGFcxhq10gQeC4K1Jh9",
+        "title": "15 Anos - Vol.1 (Ao Vivo Em Brasília)",
+        "artist": "Zé Neto & Cristiano",
+        "type": "album",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ce112917f663a78d7fc1e04c",
+        "url": "https://open.spotify.com/album/23BwGFcxhq10gQeC4K1Jh9",
+        "total_tracks": 9,
+        "genres": []
+      },
+      {
+        "id": "6SdBkQwpmfVDUXBlQCDR2g",
+        "title": "Colecionando Momentos 💠 Vol. 1 (Ao Vivo)",
+        "artist": "Hugo & Guilherme",
+        "type": "album",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e02da70204b0a6e5fa661c8ae24",
+        "url": "https://open.spotify.com/album/6SdBkQwpmfVDUXBlQCDR2g",
+        "total_tracks": 9,
+        "genres": []
+      },
+      {
+        "id": "7MmZW6SiboSqOe68HqOrdV",
+        "title": "Especial de Fiestas",
+        "artist": "Los Palmeras",
+        "type": "album",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e3bdb146f16b5fbff1b96c1d",
+        "url": "https://open.spotify.com/album/7MmZW6SiboSqOe68HqOrdV",
+        "total_tracks": 12,
+        "genres": []
+      },
+      {
+        "id": "6L2BNUDkYEw44GBJachu0h",
+        "title": "TRILHA - Parte 1 (Ao Vivo)",
+        "artist": "Grupo Menos É Mais",
+        "type": "album",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ff33ee4eaca1f44845f8c077",
+        "url": "https://open.spotify.com/album/6L2BNUDkYEw44GBJachu0h",
+        "total_tracks": 9,
+        "genres": []
+      }
+    ],
+    "2026-12-18": [
+      {
+        "id": "2I0SAecOwRo1luRvR95r1v",
+        "title": "Jeremih: The 5 Senses of Rhythm",
+        "artist": "Jeremih",
+        "type": "album",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e0241f498169b84a6cec8537a11",
+        "url": "https://open.spotify.com/album/2I0SAecOwRo1luRvR95r1v",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "2AyGkd17AX24eB9zbCoR66",
+        "title": "Y No Es Mentira",
+        "artist": "LOS DOS DE TAMAULIPAS",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e021177f14189fde3564ef93f3a",
+        "url": "https://open.spotify.com/album/2AyGkd17AX24eB9zbCoR66",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6rjpmpU3SWEp4zSn17JWcv",
+        "title": "Somebody Told Me (Solomun Remix)",
+        "artist": "The Killers, Solomun",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b61821e7719e003db99d0245",
+        "url": "https://open.spotify.com/album/6rjpmpU3SWEp4zSn17JWcv",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "28j3vMUvQzKa69fJppJtXS",
+        "title": "Lean (PUBG MOBILE 2026 THEME SONG)",
+        "artist": "OneRepublic",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e0270b8567b1d1d57dacfadc75e",
+        "url": "https://open.spotify.com/album/28j3vMUvQzKa69fJppJtXS",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5tT6Kizc91isLspJ4qH5Ql",
+        "title": "Gimme That Shit Hard",
+        "artist": "David Guetta, Seth Hills",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02af3e23d3699fcae97ee7095f",
+        "url": "https://open.spotify.com/album/5tT6Kizc91isLspJ4qH5Ql",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "4KreWlitnJr9cINWjXoUhF",
+        "title": "Money, Cash, Hoes",
+        "artist": "JAŸ-Z",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e023bbd45c82d1dd3d6ca9dd218",
+        "url": "https://open.spotify.com/album/4KreWlitnJr9cINWjXoUhF",
+        "total_tracks": 3,
+        "genres": []
+      },
+      {
+        "id": "05BNuc4A3prhYgZYraj3xZ",
+        "title": "Pop (Holiday Ver.)",
+        "artist": "ILLIT",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e027eab53234cb468ec7e1be316",
+        "url": "https://open.spotify.com/album/05BNuc4A3prhYgZYraj3xZ",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "5nnqj7NjW9pW5PGe0uGY5J",
+        "title": "UNETHICAL (Anyma Remix)",
+        "artist": "Faouzia, Anyma",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02cfc58a607ba649426eb2b1fb",
+        "url": "https://open.spotify.com/album/5nnqj7NjW9pW5PGe0uGY5J",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "5qrg7rKD9n09QgK67qQWeg",
+        "title": "EL GREEN PRINT: La Saga (Disc 3) - BABYXXITA MOR",
+        "artist": "Feid, Alvaro Diaz",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02689d43224380e401618adfcb",
+        "url": "https://open.spotify.com/album/5qrg7rKD9n09QgK67qQWeg",
+        "total_tracks": 5,
+        "genres": []
+      },
+      {
+        "id": "6Hjblats1CxVagUBC02mMZ",
+        "title": "Hipnotique",
+        "artist": "Jason Derulo, Suleymer, DJ Goja",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e824407e7ded104cca86fd39",
+        "url": "https://open.spotify.com/album/6Hjblats1CxVagUBC02mMZ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "28yafDfanNap1RK5IBtsBG",
+        "title": "Te Imagino",
+        "artist": "Myke Towers",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e020e0b7429c5dcfbc4d2007d80",
+        "url": "https://open.spotify.com/album/28yafDfanNap1RK5IBtsBG",
+        "total_tracks": 3,
+        "genres": []
+      },
+      {
+        "id": "6fdGsUXZtKpos64c5C5Oiq",
+        "title": "School (KAYTRANADA Remix)",
+        "artist": "Madonna, KAYTRANADA",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02daca7e58428e9b1e05450bb9",
+        "url": "https://open.spotify.com/album/6fdGsUXZtKpos64c5C5Oiq",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3PtsVImJvWzoEeaCZJA0r4",
+        "title": "Light Year",
+        "artist": "The Chainsmokers",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e029830d0a7507def650e811af9",
+        "url": "https://open.spotify.com/album/3PtsVImJvWzoEeaCZJA0r4",
+        "total_tracks": 4,
+        "genres": []
+      },
+      {
+        "id": "62IrJ0nr2MiXqtj7ddmDAg",
+        "title": "Campeón Gabacho (From the Motion Picture \"Campeón Gabacho\")",
+        "artist": "Los Tigres Del Norte, Campeón Gabacho",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e0254dae17376c055e9f376d0b2",
+        "url": "https://open.spotify.com/album/62IrJ0nr2MiXqtj7ddmDAg",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4adDYf0iZlS4TvxbVlX4Gu",
+        "title": "El Gato (From the Motion Picture \"Campeón Gabacho\")",
+        "artist": "Anitta, Campeón Gabacho",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e025872ea83d1eba4fca183a1e8",
+        "url": "https://open.spotify.com/album/4adDYf0iZlS4TvxbVlX4Gu",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5t9h3ZSqTlwEG3FNefU7sU",
+        "title": "Play With The Voice",
+        "artist": "Armin van Buuren, AVIRA, Joe T Vannelli",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02af0a685257877886d8eb4867",
+        "url": "https://open.spotify.com/album/5t9h3ZSqTlwEG3FNefU7sU",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "2qDyFaJ06YsnLmNPJPDNiO",
+        "title": "Eines Tages (feat. Barbara Thalheim)",
+        "artist": "Robin Schulz, Barbara Thalheim",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e020116adf1e0f2d8c7c5879946",
+        "url": "https://open.spotify.com/album/2qDyFaJ06YsnLmNPJPDNiO",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2cBNHFQqBjSUYB9pwQ2taU",
+        "title": "The Sun",
+        "artist": "Vybz Kartel",
+        "type": "album",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c85768f685449df5235ea5cc",
+        "url": "https://open.spotify.com/album/2cBNHFQqBjSUYB9pwQ2taU",
+        "total_tracks": 16,
+        "genres": []
+      },
+      {
+        "id": "4PboakZYyJgcm3kke1dds7",
+        "title": "JEENA NAHI",
+        "artist": "Maanu, Taha G",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e0258883870d7dba9fd6b09b4d5",
+        "url": "https://open.spotify.com/album/4PboakZYyJgcm3kke1dds7",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0zOWdFNXxYGCFBXemJdxys",
+        "title": "Vamos Muchachos",
+        "artist": "Pirlo, America de Cali, Murcielago, High Galaxy Music",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e0437c94595690f67abe7c0e",
+        "url": "https://open.spotify.com/album/0zOWdFNXxYGCFBXemJdxys",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7GXrLYdvymjZzpNBqyXm8o",
+        "title": "COSAS PASAN",
+        "artist": "Lenny Tavárez",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02dede6bb89d71aa7bf3b441c2",
+        "url": "https://open.spotify.com/album/7GXrLYdvymjZzpNBqyXm8o",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3qlvAeKLG1MTdXSrHF2ktU",
+        "title": "I AM 2",
+        "artist": "MACAN",
+        "type": "album",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e020b10e5a94902faf615a66bf4",
+        "url": "https://open.spotify.com/album/3qlvAeKLG1MTdXSrHF2ktU",
+        "total_tracks": 24,
+        "genres": []
+      },
+      {
+        "id": "23Z3LnlmfEmqT3LtRdDMKK",
+        "title": "Hans Kazan 2.0",
+        "artist": "Dopebwoy, Leto, La Mano 1.9",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02aef702d72f4f347851bd642d",
+        "url": "https://open.spotify.com/album/23Z3LnlmfEmqT3LtRdDMKK",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4FdAofToWnq4voywcCwOAb",
+        "title": "Unang Kilig (Cursebox Remix)",
+        "artist": "BINI",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e024ad695b7cc31cd8f032d482b",
+        "url": "https://open.spotify.com/album/4FdAofToWnq4voywcCwOAb",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0B2mFdXkMScsUHglbTxgvG",
+        "title": "Ich wünsch mir Frieden auf der Welt",
+        "artist": "Simone Sommerland, Karsten Glück, Die Kita-Frösche",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e022e35a7819e0b4892a8268711",
+        "url": "https://open.spotify.com/album/0B2mFdXkMScsUHglbTxgvG",
+        "total_tracks": 3,
+        "genres": []
+      },
+      {
+        "id": "2WMGkpVlgpaLDXXPMgfYS1",
+        "title": "FÜR SVENNI (LIVE)",
+        "artist": "Ikkimel",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02951bf63db13fbc46106caf56",
+        "url": "https://open.spotify.com/album/2WMGkpVlgpaLDXXPMgfYS1",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7DCktPRjzkv8wCOysLrxNC",
+        "title": "Antonijas Iela",
+        "artist": "Daaguchii, BIGMANDIS",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e021fee13e8fa72505b345fd680",
+        "url": "https://open.spotify.com/album/7DCktPRjzkv8wCOysLrxNC",
         "total_tracks": 1,
         "genres": []
       }
