@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-18T12:01:30.791Z",
-  "total": 7151,
+  "fetched_at": "2026-12-19T11:31:41.215Z",
+  "total": 7184,
   "by_date": {
     "2026-05-15": [
       {
@@ -78787,6 +78787,72 @@
         "url": "https://open.spotify.com/album/6L2BNUDkYEw44GBJachu0h",
         "total_tracks": 9,
         "genres": []
+      },
+      {
+        "id": "1CEl7HOfstqIsukjqbLTxl",
+        "title": "DMX (Olivia La Flaka 2)",
+        "artist": "Natanael Cano, Tito Double P, Victor Mendivil, Ovi",
+        "type": "single",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e029c6b621370d2e241f7dec079",
+        "url": "https://open.spotify.com/album/1CEl7HOfstqIsukjqbLTxl",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "7yWhGXT2ZetunIqf62X5WU",
+        "title": "Ako Lang To",
+        "artist": "Uncle Dags",
+        "type": "single",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e023dda9a8b6292264f3e0b8f26",
+        "url": "https://open.spotify.com/album/7yWhGXT2ZetunIqf62X5WU",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0YxNouptitce2aiU7w5j8S",
+        "title": "Paredão Do Nattan (Vol. II)",
+        "artist": "NATTAN",
+        "type": "album",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e026b52661376aadae40fff1ca0",
+        "url": "https://open.spotify.com/album/0YxNouptitce2aiU7w5j8S",
+        "total_tracks": 12,
+        "genres": []
+      },
+      {
+        "id": "0P3HVn0lkotLcHz962Qt0R",
+        "title": "Garainis (Soundtrack from the TV series)",
+        "artist": "Reinis Sējāns",
+        "type": "album",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e91dcab050ae0b1e9d4ccd9c",
+        "url": "https://open.spotify.com/album/0P3HVn0lkotLcHz962Qt0R",
+        "total_tracks": 17,
+        "genres": []
+      },
+      {
+        "id": "4LpEDxg74g2aULod7Fz6LF",
+        "title": "Ma Valin Sind",
+        "artist": "RAi Soulmusic",
+        "type": "single",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e02222ab6b0379143a82673e0ab",
+        "url": "https://open.spotify.com/album/4LpEDxg74g2aULod7Fz6LF",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2cG7xYEgmBcYqLHbmLrf0S",
+        "title": "joanna",
+        "artist": "multimahl",
+        "type": "single",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e02756e82068e1c62833ab0bb45",
+        "url": "https://open.spotify.com/album/2cG7xYEgmBcYqLHbmLrf0S",
+        "total_tracks": 1,
+        "genres": []
       }
     ],
     "2026-12-18": [
@@ -79084,6 +79150,305 @@
         "release_date": "2026-12-18",
         "image": "https://i.scdn.co/image/ab67616d00001e021fee13e8fa72505b345fd680",
         "url": "https://open.spotify.com/album/7DCktPRjzkv8wCOysLrxNC",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3oZhG6iJieK9bOxHuxU4va",
+        "title": "Lights Burn (Sidhu tour version)",
+        "artist": "Fred again.., Sidhu Moose Wala, Steel Banglez",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e0270cc694798e5fd3c3d67bd46",
+        "url": "https://open.spotify.com/album/3oZhG6iJieK9bOxHuxU4va",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4OLwLnZplF8JbzEaaf6KWe",
+        "title": "CoComelon Lane, Vol 8 (Songs From the Netflix Series)",
+        "artist": "CoComelon",
+        "type": "album",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e027473bc0000483e7cfed306ae",
+        "url": "https://open.spotify.com/album/4OLwLnZplF8JbzEaaf6KWe",
+        "total_tracks": 9,
+        "genres": []
+      },
+      {
+        "id": "0xokRoQ4cfPh8uiRNacrEa",
+        "title": "Sinfønico",
+        "artist": "Pablo Alborán",
+        "type": "album",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e024681a41a9e4719b3233a0c1f",
+        "url": "https://open.spotify.com/album/0xokRoQ4cfPh8uiRNacrEa",
+        "total_tracks": 21,
+        "genres": []
+      },
+      {
+        "id": "7GgE8hwVhLSmtK3nMOtVbB",
+        "title": "Lo Más Escuchado - Nanpa Básico 2026",
+        "artist": "Nanpa Básico",
+        "type": "compilation",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02713cab0b3499ca8b32a05c11",
+        "url": "https://open.spotify.com/album/7GgE8hwVhLSmtK3nMOtVbB",
+        "total_tracks": 11,
+        "genres": []
+      },
+      {
+        "id": "0xsRyhbR5N8oU58DuIXEyO",
+        "title": "LUVLOOP",
+        "artist": "Dj Samir, Nulteex",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d66b114807f1bc587e429894",
+        "url": "https://open.spotify.com/album/0xsRyhbR5N8oU58DuIXEyO",
+        "total_tracks": 5,
+        "genres": []
+      },
+      {
+        "id": "2NQunKH9lrfGRwg9ngoUYh",
+        "title": "Love Balloon (Deluxe)",
+        "artist": "Ocean Alley",
+        "type": "album",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e0206555f33b6c68510460f8624",
+        "url": "https://open.spotify.com/album/2NQunKH9lrfGRwg9ngoUYh",
+        "total_tracks": 17,
+        "genres": []
+      },
+      {
+        "id": "7qwUtCcTxwqEFrGv10w5PD",
+        "title": "MOTION I",
+        "artist": "Peruzzi, Zlatan, Shoday",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e0217af1abbe998c73b7836aaa6",
+        "url": "https://open.spotify.com/album/7qwUtCcTxwqEFrGv10w5PD",
+        "total_tracks": 4,
+        "genres": []
+      },
+      {
+        "id": "2vZ5lPTIjn4I5oD2MObxrg",
+        "title": "NO CALLER ID",
+        "artist": "Issah, Jonna Fraser",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d984d952514f9491535391f9",
+        "url": "https://open.spotify.com/album/2vZ5lPTIjn4I5oD2MObxrg",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7wM2aLlIePNSsKZqI7LCZs",
+        "title": "VP13 (Vp X Arr Announcement Theme)",
+        "artist": "A.R. Rahman",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a73763238468f8e563e109a9",
+        "url": "https://open.spotify.com/album/7wM2aLlIePNSsKZqI7LCZs",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6zALt6IBolaZKlkcYwO9GH",
+        "title": "Quiet December",
+        "artist": "JESSE, Posple",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e025be7d14f19aea52cd06b98cf",
+        "url": "https://open.spotify.com/album/6zALt6IBolaZKlkcYwO9GH",
+        "total_tracks": 3,
+        "genres": []
+      },
+      {
+        "id": "2dlfks4qGQzlemVlquf0QV",
+        "title": "I'll become the me you hate.",
+        "artist": "Tote",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c5ffb485162671a2bd1fd42f",
+        "url": "https://open.spotify.com/album/2dlfks4qGQzlemVlquf0QV",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7yZMG19VK9JtPvhZUsmpxj",
+        "title": "João Gomes no Rock In Rio (Ao Vivo)",
+        "artist": "João Gomes",
+        "type": "album",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c4d10f1ac1e68ce8a6c6af13",
+        "url": "https://open.spotify.com/album/7yZMG19VK9JtPvhZUsmpxj",
+        "total_tracks": 17,
+        "genres": []
+      },
+      {
+        "id": "6LPdELVrcNf8VHegrFFZE5",
+        "title": "AI-muusikud",
+        "artist": "Virge",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e027541cdc446289695e67f7e3e",
+        "url": "https://open.spotify.com/album/6LPdELVrcNf8VHegrFFZE5",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6YNwXUZzQj6NXMubjAQV8M",
+        "title": "Conecciones",
+        "artist": "rut rubio",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b4946588b0f462d9675d325d",
+        "url": "https://open.spotify.com/album/6YNwXUZzQj6NXMubjAQV8M",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "22ZmPaqilzR1N3rJTEb5fC",
+        "title": "Desarrollate pe",
+        "artist": "rut rubio",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ad0bdbdd8ed49411fcd2e278",
+        "url": "https://open.spotify.com/album/22ZmPaqilzR1N3rJTEb5fC",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2usxWioNy92Lxwz18Bq2pP",
+        "title": "Meil on aega",
+        "artist": "Synne Valtri",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c7a55348675b339b7453ab57",
+        "url": "https://open.spotify.com/album/2usxWioNy92Lxwz18Bq2pP",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3GUsjMj6VQeDWckkmwVnxy",
+        "title": "Dime qué si",
+        "artist": "rut rubio",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02203cb061461d7b3e1b1c25d9",
+        "url": "https://open.spotify.com/album/3GUsjMj6VQeDWckkmwVnxy",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2VEarZ4VoZ5KnD9C1K3w04",
+        "title": "Pal yate",
+        "artist": "rut rubio",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02dfc654031121e2c0556d87aa",
+        "url": "https://open.spotify.com/album/2VEarZ4VoZ5KnD9C1K3w04",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6hv3iYuzFHh0shgmxDrLF6",
+        "title": "Te extraño",
+        "artist": "rut rubio",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e0207db33ac0a0a9a89ec96cf89",
+        "url": "https://open.spotify.com/album/6hv3iYuzFHh0shgmxDrLF6",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1Kh9GkpQVtIYaUEx5jvZ9X",
+        "title": "Yatusa",
+        "artist": "rut rubio",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02dfc5dc5b30017da2f3ee3084",
+        "url": "https://open.spotify.com/album/1Kh9GkpQVtIYaUEx5jvZ9X",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3dmn8WambsAaBLTLZLTwtN",
+        "title": "Quiere dick",
+        "artist": "rut rubio",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e022baf1d5e3bcfacb884fd8c0f",
+        "url": "https://open.spotify.com/album/3dmn8WambsAaBLTLZLTwtN",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5vplCxYVaeFONZUrmEcSyv",
+        "title": "Perfect",
+        "artist": "rut rubio",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e027a9c139993d747e4fd07073d",
+        "url": "https://open.spotify.com/album/5vplCxYVaeFONZUrmEcSyv",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3WHfaZfRoPzUjHDEI5Y4sk",
+        "title": "Pago",
+        "artist": "rut rubio",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e0283e1b2d8fba502acf8dd87c8",
+        "url": "https://open.spotify.com/album/3WHfaZfRoPzUjHDEI5Y4sk",
+        "total_tracks": 1,
+        "genres": []
+      }
+    ],
+    "2026-12-19": [
+      {
+        "id": "40sg64TIROnhR69Sy7d7gs",
+        "title": "A Cinematic Christmas",
+        "artist": "Hans Zimmer, Pyotr Ilyich Tchaikovsky, John Williams, Dario Marianelli, Danny Elfman",
+        "type": "album",
+        "release_date": "2026-12-19",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a56dd33ebfe53659848fa8c4",
+        "url": "https://open.spotify.com/album/40sg64TIROnhR69Sy7d7gs",
+        "total_tracks": 24,
+        "genres": []
+      },
+      {
+        "id": "3Qz4daLIqPi2SNUS0ICdkW",
+        "title": "As Melhores do Jorge & Mateus - 2027 (Ao Vivo)",
+        "artist": "Jorge & Mateus",
+        "type": "compilation",
+        "release_date": "2026-12-19",
+        "image": "https://i.scdn.co/image/ab67616d00001e02704af7b7aedfd95e98519cc5",
+        "url": "https://open.spotify.com/album/3Qz4daLIqPi2SNUS0ICdkW",
+        "total_tracks": 36,
+        "genres": []
+      },
+      {
+        "id": "2sI9CbQmHlItLdr88zTJp4",
+        "title": "As Melhores do Danilo e Davi - 2027 (Ao Vivo)",
+        "artist": "Danilo e Davi",
+        "type": "compilation",
+        "release_date": "2026-12-19",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f357bc06f05ab59ad47100d0",
+        "url": "https://open.spotify.com/album/2sI9CbQmHlItLdr88zTJp4",
+        "total_tracks": 28,
+        "genres": []
+      },
+      {
+        "id": "1hNZ5KRfsgDW9hAQ1Twgmw",
+        "title": "Putamare",
+        "artist": "rut rubio",
+        "type": "single",
+        "release_date": "2026-12-19",
+        "image": "https://i.scdn.co/image/ab67616d00001e022af7983fbb13a3e2915ca098",
+        "url": "https://open.spotify.com/album/1hNZ5KRfsgDW9hAQ1Twgmw",
         "total_tracks": 1,
         "genres": []
       }
