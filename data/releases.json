@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-19T11:31:41.215Z",
-  "total": 7184,
+  "fetched_at": "2026-12-20T11:40:56.654Z",
+  "total": 7226,
   "by_date": {
     "2026-05-15": [
       {
@@ -79405,6 +79405,314 @@
         "url": "https://open.spotify.com/album/3WHfaZfRoPzUjHDEI5Y4sk",
         "total_tracks": 1,
         "genres": []
+      },
+      {
+        "id": "0hducURtb2cSl1u1ue5EiP",
+        "title": "Exit",
+        "artist": "YoungBoy Never Broke Again",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b6c2f64a565d4269a3aecce2",
+        "url": "https://open.spotify.com/album/0hducURtb2cSl1u1ue5EiP",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4x4XiUFc4EjdRMPT2CXm6Z",
+        "title": "Don't Forget Where You Came From",
+        "artist": "Imagine Dragons",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02279e8ff82895a9bc7cca955f",
+        "url": "https://open.spotify.com/album/4x4XiUFc4EjdRMPT2CXm6Z",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2rFi7iKkVbKPc8df8ocDZb",
+        "title": "Thom Thadhithom",
+        "artist": "Various Artists",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02063651fd210798f6d14b4f21",
+        "url": "https://open.spotify.com/album/2rFi7iKkVbKPc8df8ocDZb",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "269w5rS4viMFaaWEkL7SeP",
+        "title": "Una Vez Mas",
+        "artist": "Herencia De Grandes",
+        "type": "album",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02181ce90d4ccf45b3288afbcf",
+        "url": "https://open.spotify.com/album/269w5rS4viMFaaWEkL7SeP",
+        "total_tracks": 15,
+        "genres": []
+      },
+      {
+        "id": "6drKzUUN8HZWJXk0DgEiGW",
+        "title": "Resenha 085",
+        "artist": "DG e Batidão Stronda, Xand Avião, NATTAN, Mc Don Juan",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e026700a9712b8a960026e830cf",
+        "url": "https://open.spotify.com/album/6drKzUUN8HZWJXk0DgEiGW",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1sUgsoBJbRscu2FNMdOVK6",
+        "title": "School (KAYTRANADA Remix)",
+        "artist": "Madonna, KAYTRANADA",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e021e5964629003784f464565a5",
+        "url": "https://open.spotify.com/album/1sUgsoBJbRscu2FNMdOVK6",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "6nEBIwtCYtu5V5yq7Wvnez",
+        "title": "Jaan Hai Tu Meri Title Track (From \"Jaan Hai Tu Meri\")",
+        "artist": "Vishal Mishra, Raj Shekhar",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e0219a707cefbf93227647f7822",
+        "url": "https://open.spotify.com/album/6nEBIwtCYtu5V5yq7Wvnez",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "78XGJiyWkmjYTTVE5mKYNN",
+        "title": "Camion De Valores",
+        "artist": "Kiry Curu, Alexy 2blek, Savage Music",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e0202779e08299d0d8eef769a4e",
+        "url": "https://open.spotify.com/album/78XGJiyWkmjYTTVE5mKYNN",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2YaVcHO6cH9t2nyvI1qvW9",
+        "title": "Raaja Raaja (From \"Vettuvam\")",
+        "artist": "G. V. Prakash, Arivu, Sinduri Vishal, K.Muthulakshmi",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e026fe34a6a235834097de5f264",
+        "url": "https://open.spotify.com/album/2YaVcHO6cH9t2nyvI1qvW9",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4EiGoztbIaPGhsbODBMJ0T",
+        "title": "New Year Trending Party 2027",
+        "artist": "Badshah, Sachin-Jigar, Vishal Dadlani, Neha Kakkar",
+        "type": "album",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c52e965e5ce85460098155a7",
+        "url": "https://open.spotify.com/album/4EiGoztbIaPGhsbODBMJ0T",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "3MHiWfTyZRJm2Q4x1Fo4gw",
+        "title": "Seu Dia de Sorte",
+        "artist": "MC Meno K, ENRI, Marquinho no Beat",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e025d8610bea9f4fe38eb971731",
+        "url": "https://open.spotify.com/album/3MHiWfTyZRJm2Q4x1Fo4gw",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3dcGWIjs5255oChyYOPQY8",
+        "title": "About Live",
+        "artist": "Andy Lau",
+        "type": "album",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b447688302e9281c14fc50df",
+        "url": "https://open.spotify.com/album/3dcGWIjs5255oChyYOPQY8",
+        "total_tracks": 9,
+        "genres": []
+      },
+      {
+        "id": "4wVlxNJLshhVVbzeFI8gVL",
+        "title": "121",
+        "artist": "Little Loove, Ricchie",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fe77c73464482db699989ec1",
+        "url": "https://open.spotify.com/album/4wVlxNJLshhVVbzeFI8gVL",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0B1zJ26vjkR81mxJMRhWgO",
+        "title": "Runjhun (From \"Papitaicha Daba\")",
+        "artist": "Shreya Ghoshal, Avadhoot Gupte, Varun Likhate, Mandar Cholkar",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ec3b8863331958cec05aa32d",
+        "url": "https://open.spotify.com/album/0B1zJ26vjkR81mxJMRhWgO",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1pRBDl20VDGdDM97AyKLzC",
+        "title": "Montagem Fenix",
+        "artist": "MC Dricka, DJ BARBIE DAI, DJ Sadão",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e020983185a9ac40221015a6d81",
+        "url": "https://open.spotify.com/album/1pRBDl20VDGdDM97AyKLzC",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "30X92KBbO8tjnnrqrJmHgi",
+        "title": "Lenge leve livet",
+        "artist": "Ruben, Hver gang vi møtes",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e023f09e6e3d92e714f3f67fa1a",
+        "url": "https://open.spotify.com/album/30X92KBbO8tjnnrqrJmHgi",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2d0GcWTzIKfIH9btvIl2oS",
+        "title": "dnight",
+        "artist": "auratoshi, mapt0v",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e0289dfd2e81ad900440e9cd5ed",
+        "url": "https://open.spotify.com/album/2d0GcWTzIKfIH9btvIl2oS",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4rReej8LAuCRVhf0SpB0y0",
+        "title": "Chapter 4: Những Đứa Trẻ Vỡ Tim",
+        "artist": "Đạt G",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e0288546950c74702ef202bad8f",
+        "url": "https://open.spotify.com/album/4rReej8LAuCRVhf0SpB0y0",
+        "total_tracks": 5,
+        "genres": []
+      },
+      {
+        "id": "1Z9Z5r8KMEzHl92wCwW6KM",
+        "title": "Niramezhin Nigarey (From \"Rage - Tamil\")",
+        "artist": "Karthik, Saindhavi, Vibin R, Vivek",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e022b1634a73aa91149582f4a77",
+        "url": "https://open.spotify.com/album/1Z9Z5r8KMEzHl92wCwW6KM",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0NrwOZq81mdB8eHA9DR7uk",
+        "title": "Good Looking Sajna",
+        "artist": "Kumaar, Rashmi Aarya, Buddhaa M",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e0288fbc1673b2774a71181ea94",
+        "url": "https://open.spotify.com/album/0NrwOZq81mdB8eHA9DR7uk",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "02BV4tZbgOrJ9v4M4Ih46N",
+        "title": "Gran The Fauto",
+        "artist": "Bayron Fire",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e0204dc6a088c3a7ba215105e7f",
+        "url": "https://open.spotify.com/album/02BV4tZbgOrJ9v4M4Ih46N",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3Iu7WkloyzC1hJ0yspPmjW",
+        "title": "Velho Truque",
+        "artist": "MC Willian",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bf83c2e10eed7f4a46449ebb",
+        "url": "https://open.spotify.com/album/3Iu7WkloyzC1hJ0yspPmjW",
+        "total_tracks": 5,
+        "genres": []
+      },
+      {
+        "id": "0qLcGJMi0mc8P9yBL9OrGP",
+        "title": "يا عيال فرافير (انا جوه مربع اموت)",
+        "artist": "Essam Sasa",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02673dd803e56cd0f90c47dd32",
+        "url": "https://open.spotify.com/album/0qLcGJMi0mc8P9yBL9OrGP",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "39fQZiyYdL6jZDrNbJXkGy",
+        "title": "Dalba-i floarea marului",
+        "artist": "Cipri Popescu",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e027f4e1afee65f571a2a38cd21",
+        "url": "https://open.spotify.com/album/39fQZiyYdL6jZDrNbJXkGy",
+        "total_tracks": 6,
+        "genres": []
+      },
+      {
+        "id": "4ikm0a4FSaUW0i69JDHzSP",
+        "title": "Кючека на годината",
+        "artist": "DJ Damyan, KSIOR, SISS",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e023a78deb0ddedd7f79dedb4a5",
+        "url": "https://open.spotify.com/album/4ikm0a4FSaUW0i69JDHzSP",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1rjeev8dtGMN1JlcVwalxw",
+        "title": "MAL CHEGOU SEGUNDA FEIRA JA TO DESEJANDO A SEXTA",
+        "artist": "Mc Rodrigo do CN, DJ BL, Dj Kelvinho",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e020eba1685d678ca7031108e1d",
+        "url": "https://open.spotify.com/album/1rjeev8dtGMN1JlcVwalxw",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5QFlUdXrpRv67URaV373Nl",
+        "title": "No Outside!",
+        "artist": "DIAMOND MQT",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e0253a146e63dbde2289696107b",
+        "url": "https://open.spotify.com/album/5QFlUdXrpRv67URaV373Nl",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "52AfARYaB8qG4bTOo2Qn5m",
+        "title": "Press Play",
+        "artist": "Amara",
+        "type": "single",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a1a727996b7a2ca67f6b45e0",
+        "url": "https://open.spotify.com/album/52AfARYaB8qG4bTOo2Qn5m",
+        "total_tracks": 1,
+        "genres": []
       }
     ],
     "2026-12-19": [
@@ -79450,6 +79758,162 @@
         "image": "https://i.scdn.co/image/ab67616d00001e022af7983fbb13a3e2915ca098",
         "url": "https://open.spotify.com/album/1hNZ5KRfsgDW9hAQ1Twgmw",
         "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2FsdnRMrhiVzkfcRxsVxzo",
+        "title": "Éxitos La Juntada De Los Artistas",
+        "artist": "La Juntada De Los Artistas",
+        "type": "compilation",
+        "release_date": "2026-12-19",
+        "image": "https://i.scdn.co/image/ab67616d00001e02aea2f09274c3c889962df3b9",
+        "url": "https://open.spotify.com/album/2FsdnRMrhiVzkfcRxsVxzo",
+        "total_tracks": 21,
+        "genres": []
+      },
+      {
+        "id": "7LCZT62rPLgC5YPUxMLtqK",
+        "title": "THE MASKED SINGER VIETNAM 2026, TẬP 12",
+        "artist": "The Masked Singer",
+        "type": "single",
+        "release_date": "2026-12-19",
+        "image": "https://i.scdn.co/image/ab67616d00001e020e5a9c628da31158b7b08cc7",
+        "url": "https://open.spotify.com/album/7LCZT62rPLgC5YPUxMLtqK",
+        "total_tracks": 4,
+        "genres": []
+      },
+      {
+        "id": "49yDzMq4uXzt9genG3UUC3",
+        "title": "Morena da Porr4 (Resenha dos Amigos)",
+        "artist": "Iguzin, DLIMA7",
+        "type": "single",
+        "release_date": "2026-12-19",
+        "image": "https://i.scdn.co/image/ab67616d00001e02334782f27f364af5826f8d7d",
+        "url": "https://open.spotify.com/album/49yDzMq4uXzt9genG3UUC3",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5elTnEmwUHYQmHXnWA7j6Q",
+        "title": "LA MISMA CUADRA / Zapada EN VIVO en LA BANDURRIA !",
+        "artist": "La Misma Cuadra, La Bandurria",
+        "type": "album",
+        "release_date": "2026-12-19",
+        "image": "https://i.scdn.co/image/ab67616d00001e020fb8bf1ec08d4bc74680d1da",
+        "url": "https://open.spotify.com/album/5elTnEmwUHYQmHXnWA7j6Q",
+        "total_tracks": 11,
+        "genres": []
+      },
+      {
+        "id": "6yWuBUPFqbb4BUF7mzMeBz",
+        "title": "Vou Tacar Na Bb",
+        "artist": "Mc DR, MC Kauan PV, MC Zignani, Oracioh MC",
+        "type": "single",
+        "release_date": "2026-12-19",
+        "image": "https://i.scdn.co/image/ab67616d00001e02537e13bd769d42b54f98b645",
+        "url": "https://open.spotify.com/album/6yWuBUPFqbb4BUF7mzMeBz",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1qJcHMMTYevs5EB5Gyyf6b",
+        "title": "Gipsy Talent",
+        "artist": "Jador",
+        "type": "single",
+        "release_date": "2026-12-19",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c0992c949b30581c1260a968",
+        "url": "https://open.spotify.com/album/1qJcHMMTYevs5EB5Gyyf6b",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4YaQlvvv6s1mwmOWcWURk8",
+        "title": "PERLAI GINTARAI (Paistalai remix)",
+        "artist": "Angelou",
+        "type": "single",
+        "release_date": "2026-12-19",
+        "image": "https://i.scdn.co/image/ab67616d00001e02381f23c4625d79f773fe56af",
+        "url": "https://open.spotify.com/album/4YaQlvvv6s1mwmOWcWURk8",
+        "total_tracks": 1,
+        "genres": []
+      }
+    ],
+    "2026-12-20": [
+      {
+        "id": "1kWFqAbKasYKJXqSOxK9O9",
+        "title": "My Garden",
+        "artist": "Jang Beom June",
+        "type": "album",
+        "release_date": "2026-12-20",
+        "image": "https://i.scdn.co/image/ab67616d00001e0276b919d30b96b49064cf69ee",
+        "url": "https://open.spotify.com/album/1kWFqAbKasYKJXqSOxK9O9",
+        "total_tracks": 18,
+        "genres": []
+      },
+      {
+        "id": "0atPl0o4gruzxvTF66rV8v",
+        "title": "นารีอุปถัมภ์ (กาลครั้ง 6 TATTOO STADIUM)",
+        "artist": "Tattoo Colour",
+        "type": "album",
+        "release_date": "2026-12-20",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b4251feccff2322627e0c4c1",
+        "url": "https://open.spotify.com/album/0atPl0o4gruzxvTF66rV8v",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "74uZrN3URllIyPLUD5TAAg",
+        "title": "ครองโลก (Interlude)",
+        "artist": "YUNGTARR",
+        "type": "single",
+        "release_date": "2026-12-20",
+        "image": "https://i.scdn.co/image/ab67616d00001e0252d5f72b5e7cf488e9d01b98",
+        "url": "https://open.spotify.com/album/74uZrN3URllIyPLUD5TAAg",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "15EzlTsBF5wv3GaI0vq3MU",
+        "title": "Жаңа Жылда",
+        "artist": "Duman",
+        "type": "single",
+        "release_date": "2026-12-20",
+        "image": "https://i.scdn.co/image/ab67616d00001e028b1252ca261f2b2579699bf3",
+        "url": "https://open.spotify.com/album/15EzlTsBF5wv3GaI0vq3MU",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0SqWdk8X6L32Uu3b1CG6vu",
+        "title": "Альбом",
+        "artist": "MYNBAY",
+        "type": "single",
+        "release_date": "2026-12-20",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fae49d6e969dc36db215f2fe",
+        "url": "https://open.spotify.com/album/0SqWdk8X6L32Uu3b1CG6vu",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4FAHWtp4gbCG1icFLPGBh8",
+        "title": "Губя те бавно",
+        "artist": "Medi",
+        "type": "single",
+        "release_date": "2026-12-20",
+        "image": "https://i.scdn.co/image/ab67616d00001e020b96abdd212f8d4b2a574a72",
+        "url": "https://open.spotify.com/album/4FAHWtp4gbCG1icFLPGBh8",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7FSuTXGq6YGCDHESnaAn3B",
+        "title": "Jeb System 4",
+        "artist": "Dollar Prync",
+        "type": "album",
+        "release_date": "2026-12-20",
+        "image": "https://i.scdn.co/image/ab67616d00001e02da5ee5407adfede4a5ac1824",
+        "url": "https://open.spotify.com/album/7FSuTXGq6YGCDHESnaAn3B",
+        "total_tracks": 13,
         "genres": []
       }
     ]
