@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-20T11:40:56.654Z",
-  "total": 7226,
+  "fetched_at": "2026-12-21T14:20:16.466Z",
+  "total": 7265,
   "by_date": {
     "2026-05-15": [
       {
@@ -76894,6 +76894,39 @@
         "url": "https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt",
         "total_tracks": 26,
         "genres": []
+      },
+      {
+        "id": "4Snp23EanbkhgtzUbrS0qF",
+        "title": "Grand Theft Auto VI: Original Score",
+        "artist": "Justice, Grand Theft Auto VI",
+        "type": "album",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f5c39659ecbfe9caadcd00b5",
+        "url": "https://open.spotify.com/album/4Snp23EanbkhgtzUbrS0qF",
+        "total_tracks": 51,
+        "genres": []
+      },
+      {
+        "id": "21jesCqY9ohYAtbeigSxu0",
+        "title": "VISIONS IN THE NIGHT",
+        "artist": "Kid Cudi, RAGER",
+        "type": "album",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f88b47d51a9262f302476610",
+        "url": "https://open.spotify.com/album/21jesCqY9ohYAtbeigSxu0",
+        "total_tracks": 14,
+        "genres": []
+      },
+      {
+        "id": "2qVMVPIqIf39mP2tVlPAUa",
+        "title": "Stoney (10 Year Anniversary)",
+        "artist": "Post Malone",
+        "type": "album",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e02511590ebbfac009cfa3511ef",
+        "url": "https://open.spotify.com/album/2qVMVPIqIf39mP2tVlPAUa",
+        "total_tracks": 26,
+        "genres": []
       }
     ],
     "2026-12-12": [
@@ -78853,6 +78886,17 @@
         "url": "https://open.spotify.com/album/2cG7xYEgmBcYqLHbmLrf0S",
         "total_tracks": 1,
         "genres": []
+      },
+      {
+        "id": "2ay9eYq6jeYv76mGoyw7gA",
+        "title": "SKZ-REPLAY 2026 Pt.2",
+        "artist": "Stray Kids",
+        "type": "album",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c3e9d7a6f66a31b4697d0a90",
+        "url": "https://open.spotify.com/album/2ay9eYq6jeYv76mGoyw7gA",
+        "total_tracks": 21,
+        "genres": []
       }
     ],
     "2026-12-18": [
@@ -79713,6 +79757,17 @@
         "url": "https://open.spotify.com/album/52AfARYaB8qG4bTOo2Qn5m",
         "total_tracks": 1,
         "genres": []
+      },
+      {
+        "id": "7zpGwx2CIFkr5Ac54Htiw0",
+        "title": "Abominable",
+        "artist": "Jeezy",
+        "type": "album",
+        "release_date": "2026-12-18",
+        "image": "https://i.scdn.co/image/ab67616d00001e02448ef63ca3455349dd36d909",
+        "url": "https://open.spotify.com/album/7zpGwx2CIFkr5Ac54Htiw0",
+        "total_tracks": 10,
+        "genres": []
       }
     ],
     "2026-12-19": [
@@ -79914,6 +79969,382 @@
         "image": "https://i.scdn.co/image/ab67616d00001e02da5ee5407adfede4a5ac1824",
         "url": "https://open.spotify.com/album/7FSuTXGq6YGCDHESnaAn3B",
         "total_tracks": 13,
+        "genres": []
+      },
+      {
+        "id": "4qYn5rvd94GJgmQpk5fO91",
+        "title": "לב שבור & שמפניות ומאניות & הייתי חוזרת & לזאת שניצחה (LIVE)",
+        "artist": "Agam Buhbut, Eden Ben Zaken, Rinat Bar",
+        "type": "single",
+        "release_date": "2026-12-20",
+        "image": "https://i.scdn.co/image/ab67616d00001e0267d453aab3da6b386a4ef219",
+        "url": "https://open.spotify.com/album/4qYn5rvd94GJgmQpk5fO91",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2SpIw0CjSa9DUrobf6hUpI",
+        "title": "Raei Alawalah",
+        "artist": "Hussain Aljassmi",
+        "type": "single",
+        "release_date": "2026-12-20",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ff4878dd1d7323cfe2679e8b",
+        "url": "https://open.spotify.com/album/2SpIw0CjSa9DUrobf6hUpI",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1TN3P0FCzYDMXwUFfrJKtu",
+        "title": "CHAMPIONS",
+        "artist": "Bonez MC, RAF Camora, Maxwell",
+        "type": "single",
+        "release_date": "2026-12-20",
+        "image": "https://i.scdn.co/image/ab67616d00001e025fee0d784e89cf75b6301382",
+        "url": "https://open.spotify.com/album/1TN3P0FCzYDMXwUFfrJKtu",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "06egO9y52osSAHy9xD06cI",
+        "title": "Oheň",
+        "artist": "Calin",
+        "type": "single",
+        "release_date": "2026-12-20",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c010f3a6bdcefdabe9b5ee27",
+        "url": "https://open.spotify.com/album/06egO9y52osSAHy9xD06cI",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0jBwZuJTefJ9vpApebLpst",
+        "title": "Daca Iubesti O Tiganca (Live)",
+        "artist": "Florin Salam, Leo de Vis",
+        "type": "single",
+        "release_date": "2026-12-20",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e7ef7284ea9ec8853734367e",
+        "url": "https://open.spotify.com/album/0jBwZuJTefJ9vpApebLpst",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0toxFxfzdcAJ6WrLnVBUUB",
+        "title": "احنا استعبطنا علي راحتنا ( نتعرف ايه ما بتعرفش )",
+        "artist": "مصطفي الجن و هادي الصغير - تيم الابداع",
+        "type": "single",
+        "release_date": "2026-12-20",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e53ed5721307aac07e3ead6f",
+        "url": "https://open.spotify.com/album/0toxFxfzdcAJ6WrLnVBUUB",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5A4yo2PrUx13MXk1Yy6jb0",
+        "title": "Sanie Cu Zurgalai (Live)",
+        "artist": "Adrian Minune",
+        "type": "single",
+        "release_date": "2026-12-20",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ad1089c2fa99b365d01c504b",
+        "url": "https://open.spotify.com/album/5A4yo2PrUx13MXk1Yy6jb0",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5UKqWnYfihuaok4NgWWqE2",
+        "title": "اغاني هجوله .غربي اقلاع",
+        "artist": "Abu hayaa",
+        "type": "single",
+        "release_date": "2026-12-20",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ab94d18c8b3e4edffef29734",
+        "url": "https://open.spotify.com/album/5UKqWnYfihuaok4NgWWqE2",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7FlB9FKrzfMAFj2iWC0YSG",
+        "title": "مغربي طرب , الزين الزين",
+        "artist": "Abu hayaa",
+        "type": "single",
+        "release_date": "2026-12-20",
+        "image": "https://i.scdn.co/image/ab67616d00001e02dfa01834a20b004acececedf",
+        "url": "https://open.spotify.com/album/7FlB9FKrzfMAFj2iWC0YSG",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3hyYSGuDRtaqk3oRvTau9t",
+        "title": "Maanath Makara Vilakk (Remix)",
+        "artist": "K. J. Yesudas, Ram Surendar, Gangai Amaran, Chovvallur Krishnankutty",
+        "type": "single",
+        "release_date": "2026-12-20",
+        "image": "https://i.scdn.co/image/ab67616d00001e025db7185077e54aa6a597f92b",
+        "url": "https://open.spotify.com/album/3hyYSGuDRtaqk3oRvTau9t",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "60Aieg1Vpje4wagTAml3qn",
+        "title": "Quedate (En Vivo)",
+        "artist": "Maxi Alvarez, ONE PLAY",
+        "type": "single",
+        "release_date": "2026-12-20",
+        "image": "https://i.scdn.co/image/ab67616d00001e021d0562bf73c9ae7741353535",
+        "url": "https://open.spotify.com/album/60Aieg1Vpje4wagTAml3qn",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2gvsIcMs9cwKYBJoTroN4d",
+        "title": "Take a Shot!",
+        "artist": "Ryytel",
+        "type": "single",
+        "release_date": "2026-12-20",
+        "image": "https://i.scdn.co/image/ab67616d00001e02146f6a0480add2024c094076",
+        "url": "https://open.spotify.com/album/2gvsIcMs9cwKYBJoTroN4d",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "0SxGhvw0PgDlnGCr3y6Tyg",
+        "title": "Piedirsu Savu Zārku",
+        "artist": "Rajona Romeo",
+        "type": "single",
+        "release_date": "2026-12-20",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e244b97104be280be65382ae",
+        "url": "https://open.spotify.com/album/0SxGhvw0PgDlnGCr3y6Tyg",
+        "total_tracks": 1,
+        "genres": []
+      }
+    ],
+    "2026-12-21": [
+      {
+        "id": "2UDyoJQPZu4DIcwXmOz8fW",
+        "title": "RIPPLE(波紋) piece#1",
+        "artist": "M.C the Max",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e020377a64103f8515a61de9120",
+        "url": "https://open.spotify.com/album/2UDyoJQPZu4DIcwXmOz8fW",
+        "total_tracks": 5,
+        "genres": []
+      },
+      {
+        "id": "1CxHp0x8ELlxsHK4tTj4tD",
+        "title": "REBON / BUGS LIFE / DIGITAL GIRL (Deluxe)",
+        "artist": "Number_i",
+        "type": "album",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e02910ae3ba3bbce30d2fd9c3c8",
+        "url": "https://open.spotify.com/album/1CxHp0x8ELlxsHK4tTj4tD",
+        "total_tracks": 7,
+        "genres": []
+      },
+      {
+        "id": "05oMDyPkuBJ1TUPFmXsUdE",
+        "title": "ta không nên",
+        "artist": "Jaysonlei, Lazii",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e021a31becf1e7cdd2c09dbf9fc",
+        "url": "https://open.spotify.com/album/05oMDyPkuBJ1TUPFmXsUdE",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2beFJBSqV5rJoU5e22EYQt",
+        "title": "השיר הכי יפה שלךּ Live",
+        "artist": "Bar Tzabary",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c425ea7ab3c73fc976d7c31a",
+        "url": "https://open.spotify.com/album/2beFJBSqV5rJoU5e22EYQt",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5vniqkrlcHkUWaS3gtrybL",
+        "title": "Gençliğimde Gel",
+        "artist": "Ebru Gündeş",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b58bc6db76e8876f646fbd97",
+        "url": "https://open.spotify.com/album/5vniqkrlcHkUWaS3gtrybL",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3J028u4zIsCgiClURXehE5",
+        "title": "EL DIABLO",
+        "artist": "Likeboss, M3NTRA",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e027917afe7b2e491371978375e",
+        "url": "https://open.spotify.com/album/3J028u4zIsCgiClURXehE5",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1cHQ0ZfJPxhZJzvgClhW1J",
+        "title": "SAVDHAAN INDIA",
+        "artist": "Masoom Sharma, Swara Verma",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fdb7a6a0a40d333805d95933",
+        "url": "https://open.spotify.com/album/1cHQ0ZfJPxhZJzvgClhW1J",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "76BFUkFb62R2tWMc2QpY5Z",
+        "title": "68 ХВИЛИН РІЗДВА",
+        "artist": "МУР",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ed93a681ec867f8ae318e4bf",
+        "url": "https://open.spotify.com/album/76BFUkFb62R2tWMc2QpY5Z",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4pGCgNKZ5yTsJGQ0WfyV4g",
+        "title": "Medley de Gangster 2027",
+        "artist": "Mc Dena, DJ Yuri Castro, BM RECORDS",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e0291e15b94d7de1175d528cd8d",
+        "url": "https://open.spotify.com/album/4pGCgNKZ5yTsJGQ0WfyV4g",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0H7lkY47uaNgMITD4PG08U",
+        "title": "Aaj Mohabbat (Raahi Remix)",
+        "artist": "Aditya Rikhari, Raahi",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e02890b2911a8876972d79ce2aa",
+        "url": "https://open.spotify.com/album/0H7lkY47uaNgMITD4PG08U",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1v4oc9Y6ewjObgJmvoRIqE",
+        "title": "Sempre Que Brota",
+        "artist": "Mc Kadu, Mc DR, MC Neguin da 20, Mc Karrera",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b7f919f1b645fc7d96227aa4",
+        "url": "https://open.spotify.com/album/1v4oc9Y6ewjObgJmvoRIqE",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6WGQWouh4xsQtaad4U0EDL",
+        "title": "Live Sessions Church & DOV",
+        "artist": "Mirai",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a1c5af3962fdf2e31802c242",
+        "url": "https://open.spotify.com/album/6WGQWouh4xsQtaad4U0EDL",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "7A4BQmvFi4xQDrsMcgZKQT",
+        "title": "Fluent in Quiet",
+        "artist": "Darell, Sachin Railhan",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a8026c2ef83f2ee2f12f8483",
+        "url": "https://open.spotify.com/album/7A4BQmvFi4xQDrsMcgZKQT",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4q0ay61TzyhhCgzf8d5gxz",
+        "title": "Saadgi Toh Humari",
+        "artist": "Nusrat Fateh Ali Khan",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e02652ec231b40e3e7f05b764fd",
+        "url": "https://open.spotify.com/album/4q0ay61TzyhhCgzf8d5gxz",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4xV75QaebaCOcoFzjIwgUB",
+        "title": "Devotional Songs On Lord Ayyappa Vol 9",
+        "artist": "K. J. Yesudas, Sampath Selvam, Sembanaar Kovil Shanmugam",
+        "type": "album",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e02de24196855eca7995f3ebcc8",
+        "url": "https://open.spotify.com/album/4xV75QaebaCOcoFzjIwgUB",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "5KTe7xEPhvj605lgVQ2oZf",
+        "title": "Ayyanuku Aanandha Thalattu",
+        "artist": "K. J. Yesudas, Jaya Vijaya (Jayan), Vijay Yesudas, Poovai Amudhan",
+        "type": "album",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f8f7ee46c935b62575732498",
+        "url": "https://open.spotify.com/album/5KTe7xEPhvj605lgVQ2oZf",
+        "total_tracks": 11,
+        "genres": []
+      },
+      {
+        "id": "3cZSXpHhHnLfwBbedKDKeO",
+        "title": "Bamse: Rövarjul i Småköping (Del 21)",
+        "artist": "Bamse",
+        "type": "album",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a0e6560c3edacd7b41767ed8",
+        "url": "https://open.spotify.com/album/3cZSXpHhHnLfwBbedKDKeO",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "46g4ARYIrflcn7HrKacW7A",
+        "title": "Grootste Hits Live",
+        "artist": "Marco Borsato",
+        "type": "album",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e023921a83a07f0119cc0035921",
+        "url": "https://open.spotify.com/album/46g4ARYIrflcn7HrKacW7A",
+        "total_tracks": 15,
+        "genres": []
+      },
+      {
+        "id": "5GG1eda7EsSN1Tm9N94mQZ",
+        "title": "In Italiano",
+        "artist": "Marco Borsato",
+        "type": "album",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e0296b060d069f19e82fa1981a0",
+        "url": "https://open.spotify.com/album/5GG1eda7EsSN1Tm9N94mQZ",
+        "total_tracks": 9,
+        "genres": []
+      },
+      {
+        "id": "7spZtrM5hsOMuac9pGLOKT",
+        "title": "Familie",
+        "artist": "Marco Borsato",
+        "type": "album",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e02237f44f9effc92ff27f86ffc",
+        "url": "https://open.spotify.com/album/7spZtrM5hsOMuac9pGLOKT",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "4se7xaPKj3YGzf2Cp7fBJf",
+        "title": "Hoian Sammud Päikse Poole",
+        "artist": "Marju Länik",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f1678dc747809ec274c757fe",
+        "url": "https://open.spotify.com/album/4se7xaPKj3YGzf2Cp7fBJf",
+        "total_tracks": 1,
         "genres": []
       }
     ]
