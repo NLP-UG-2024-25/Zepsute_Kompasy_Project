@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-21T14:20:16.466Z",
-  "total": 7265,
+  "fetched_at": "2026-12-22T13:32:15.193Z",
+  "total": 7285,
   "by_date": {
     "2026-05-15": [
       {
@@ -80344,6 +80344,228 @@
         "release_date": "2026-12-21",
         "image": "https://i.scdn.co/image/ab67616d00001e02f1678dc747809ec274c757fe",
         "url": "https://open.spotify.com/album/4se7xaPKj3YGzf2Cp7fBJf",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3poS15Qx6BGHdmLL9q0Cij",
+        "title": "Baguncinha Original",
+        "artist": "Ana Castela, J. Eskine, DJ Japa NK",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e027c8eb997b1dfdfc7c95e4a1e",
+        "url": "https://open.spotify.com/album/3poS15Qx6BGHdmLL9q0Cij",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2nWnkEWkM42RV5UjmbVrCu",
+        "title": "Bebezona Grandona",
+        "artist": "DJ Oreia, MC Brinquedo, MC RN do Capão",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e0252b89389dbd1d84ef237c089",
+        "url": "https://open.spotify.com/album/2nWnkEWkM42RV5UjmbVrCu",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1hw2BkDvcenJIBZTyi7T7u",
+        "title": "Difícil (En Vivo en La Plata 26-01-25)",
+        "artist": "Los Piojos",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fd051ae07a81e3747251af23",
+        "url": "https://open.spotify.com/album/1hw2BkDvcenJIBZTyi7T7u",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7xktnTSestxewYQhsL5Fhs",
+        "title": "اني مو مشتاك",
+        "artist": "Nasrat Al Badr",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fae2a021379cfed99bac542e",
+        "url": "https://open.spotify.com/album/7xktnTSestxewYQhsL5Fhs",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5fO6QHDh0OPuB5pu6M6hp3",
+        "title": "Beep Beep (Carol Remix)",
+        "artist": "LNGSHOT",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e02260cc52c130cdb9eb00192bb",
+        "url": "https://open.spotify.com/album/5fO6QHDh0OPuB5pu6M6hp3",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "19LECzyhprs2wZURsFgcut",
+        "title": "عشت زي الديب ( قولي ساب اكدبي وقولي انه خاب )",
+        "artist": "Karim Cristiano, Nour Al Toot",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e02377a1cf35a8d6f956bfe508f",
+        "url": "https://open.spotify.com/album/19LECzyhprs2wZURsFgcut",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3pEDmlQtSHzw3vEKzNLGph",
+        "title": "Dá Palinha",
+        "artist": "MC GP, tal do dias, Borges, BG",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e027156553da4b0849e88bd1edf",
+        "url": "https://open.spotify.com/album/3pEDmlQtSHzw3vEKzNLGph",
+        "total_tracks": 1,
+        "genres": []
+      }
+    ],
+    "2026-12-22": [
+      {
+        "id": "1c09q3RHwHLyt830zVfG05",
+        "title": "PRA EU TE VÊ",
+        "artist": "Mc Jacaré, Guga Divulga",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e023786d1788903d43438e04be2",
+        "url": "https://open.spotify.com/album/1c09q3RHwHLyt830zVfG05",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0kldKWBzvUT2ZTNO6Pv7Rb",
+        "title": "你",
+        "artist": "A-Lin",
+        "type": "album",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e028b45fdf1db0fb1a116203033",
+        "url": "https://open.spotify.com/album/0kldKWBzvUT2ZTNO6Pv7Rb",
+        "total_tracks": 9,
+        "genres": []
+      },
+      {
+        "id": "1JBWbvCwLvsYEzmT3InU58",
+        "title": "Різдвяна",
+        "artist": "Максим Бородін",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e02701a30fa66e606b7ff4fb214",
+        "url": "https://open.spotify.com/album/1JBWbvCwLvsYEzmT3InU58",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2uQCrt0KWSo24QuWuUGpfw",
+        "title": "Resenha de Maloka",
+        "artist": "MC Cebezinho, Lacxrda, Love Funk",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f8479a9e574fcec371a564fa",
+        "url": "https://open.spotify.com/album/2uQCrt0KWSo24QuWuUGpfw",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "27YzrY2ejuX6JNPMSAbnv4",
+        "title": "Vos En Mi Vida",
+        "artist": "Lucas Sugo, La Nueva Historia",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c0445af14ff7e42cf4e49ca5",
+        "url": "https://open.spotify.com/album/27YzrY2ejuX6JNPMSAbnv4",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0fFXtOBYqkkAeOC1wsCLyk",
+        "title": "คืนคำ (Live Session)",
+        "artist": "guncharlie, Ink Waruntorn",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bffcae9e0cd10a7b53500da8",
+        "url": "https://open.spotify.com/album/0fFXtOBYqkkAeOC1wsCLyk",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "55UKMec3hYXfQNiJnbcN65",
+        "title": "Vou Viver",
+        "artist": "MC RN do Capão, MC MENO U MALTA, Vulgo P7, Tropa da W&S",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ceeb50cf29ee00bae16a0afd",
+        "url": "https://open.spotify.com/album/55UKMec3hYXfQNiJnbcN65",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1HkHs7Nx0IdQO9NXSHdDYa",
+        "title": "Of of of Dusmanilor",
+        "artist": "Florin Salam",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e02226fa14fdbca8d1f39e90a9d",
+        "url": "https://open.spotify.com/album/1HkHs7Nx0IdQO9NXSHdDYa",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7svtamQS0pLawNuQ8rkw7k",
+        "title": "NOIS JA TE CONHECE",
+        "artist": "Perera DJ",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e3ad8b2677ad8290fe86d3e7",
+        "url": "https://open.spotify.com/album/7svtamQS0pLawNuQ8rkw7k",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7IrBzk1p082aZDyAzfjTWO",
+        "title": "O Que Que Ela Quer (RAULS)",
+        "artist": "MC GP, MC Ryan SP, Mc Sk, DJ Menor PR",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a88424cbda2e72f7d688fd4e",
+        "url": "https://open.spotify.com/album/7IrBzk1p082aZDyAzfjTWO",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0NOPkeoicv3ScTBQJpI23v",
+        "title": "Loud About It",
+        "artist": "Darell, Dinesh Railhan",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e020590c912ec5c3511e279c0a1",
+        "url": "https://open.spotify.com/album/0NOPkeoicv3ScTBQJpI23v",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "66AEqN1Vr5WoVAhKdCiWQq",
+        "title": "Bewafa Aur Sitamgar",
+        "artist": "Nusrat Fateh Ali Khan",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e0260c56027f5df8411cfcd8858",
+        "url": "https://open.spotify.com/album/66AEqN1Vr5WoVAhKdCiWQq",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2povb5OSfBSQvI67vTE9Yc",
+        "title": "Halka Halka Suroor (House Mix)",
+        "artist": "Nusrat Fateh Ali Khan, Moin",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e028f7dbc2945ae3bbf2583c401",
+        "url": "https://open.spotify.com/album/2povb5OSfBSQvI67vTE9Yc",
         "total_tracks": 1,
         "genres": []
       }
