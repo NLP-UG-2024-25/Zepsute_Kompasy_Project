@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-22T13:32:15.193Z",
-  "total": 7285,
+  "fetched_at": "2026-12-23T13:09:32.988Z",
+  "total": 7323,
   "by_date": {
     "2026-05-15": [
       {
@@ -80423,6 +80423,72 @@
         "url": "https://open.spotify.com/album/3pEDmlQtSHzw3vEKzNLGph",
         "total_tracks": 1,
         "genres": []
+      },
+      {
+        "id": "4jwlRm5FNPIfTehYDvu1si",
+        "title": "KING",
+        "artist": "Sachin-Jigar, Anirudh Ravichander, Kumaar, Priya Saraiya",
+        "type": "album",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c8877b6a31924a2857c67ea2",
+        "url": "https://open.spotify.com/album/4jwlRm5FNPIfTehYDvu1si",
+        "total_tracks": 9,
+        "genres": []
+      },
+      {
+        "id": "3Gs4lYEsdRPgHoIDOvEPMA",
+        "title": "The Soul Of Yellamma (From \"Yellamma\")",
+        "artist": "Devi Sri Prasad, Jangi Reddy, Shyam Kasarla",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bdd0374d4b8721acf3096963",
+        "url": "https://open.spotify.com/album/3Gs4lYEsdRPgHoIDOvEPMA",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5MjO2OKWMXOZKjHOWbv9XR",
+        "title": "Chỉ Còn Một Đêm (Remix)",
+        "artist": "Quang Hùng MasterD, F.HERO",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e026d435df842753ce4144635d9",
+        "url": "https://open.spotify.com/album/5MjO2OKWMXOZKjHOWbv9XR",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2efjAOCVAzJDNTZORIakc1",
+        "title": "Best Year (Stripped Down)",
+        "artist": "fellow fellow",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e0215810536d78fbd5790b1e33c",
+        "url": "https://open.spotify.com/album/2efjAOCVAzJDNTZORIakc1",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4LSJ2A90ioav9fI2E7y9Gf",
+        "title": "Te urăsc (Live Version)",
+        "artist": "Iuly Neamtu",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e021226a16e90320ceb6861fe70",
+        "url": "https://open.spotify.com/album/4LSJ2A90ioav9fI2E7y9Gf",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1F3iophCqjg5zUNeqR8O37",
+        "title": "Ljósið",
+        "artist": "Trausti Laufdal",
+        "type": "single",
+        "release_date": "2026-12-21",
+        "image": "https://i.scdn.co/image/ab67616d00001e020b5930cfee3844da98b484e0",
+        "url": "https://open.spotify.com/album/1F3iophCqjg5zUNeqR8O37",
+        "total_tracks": 1,
+        "genres": []
       }
     ],
     "2026-12-22": [
@@ -80566,6 +80632,360 @@
         "release_date": "2026-12-22",
         "image": "https://i.scdn.co/image/ab67616d00001e028f7dbc2945ae3bbf2583c401",
         "url": "https://open.spotify.com/album/2povb5OSfBSQvI67vTE9Yc",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0pzwqw9Xo6OLLmvVQhcMxW",
+        "title": "农民与土地",
+        "artist": "Joker Xue",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e02def616c779fe29fc6ffc59ea",
+        "url": "https://open.spotify.com/album/0pzwqw9Xo6OLLmvVQhcMxW",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "75hlKFNSpG3wCQsbeXhbOV",
+        "title": "מאוהב בגשם (Live)",
+        "artist": "Itay Levi",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e022f31c6d5b8954fc7ff820519",
+        "url": "https://open.spotify.com/album/75hlKFNSpG3wCQsbeXhbOV",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5ZrqnSgDl8uaJGSVkqA1BZ",
+        "title": "THE MASKED SINGER VIETNAM 2026, TẬP 12",
+        "artist": "The Masked Singer",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e020eb4dcdfab376ee8f1e959c3",
+        "url": "https://open.spotify.com/album/5ZrqnSgDl8uaJGSVkqA1BZ",
+        "total_tracks": 5,
+        "genres": []
+      },
+      {
+        "id": "2c6IXHghu2DHijD7dd4rBM",
+        "title": "PÉ NA RUA",
+        "artist": "Mc Lele JP, Raul GR",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e02714d651baca7987b4a0fc00a",
+        "url": "https://open.spotify.com/album/2c6IXHghu2DHijD7dd4rBM",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5qcOXS8iddIjbwClRlxolB",
+        "title": "DOKKAN SHEHATA FLOW",
+        "artist": "Marwan Moussa",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ec70e626d33d06e027c6fe29",
+        "url": "https://open.spotify.com/album/5qcOXS8iddIjbwClRlxolB",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6qGzp0hJAeggsvfG32U42m",
+        "title": "TANNEN AUS PLASTIK 2",
+        "artist": "Bonez MC, RAF Camora",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c0f2895a08b5b338bdc7b8f8",
+        "url": "https://open.spotify.com/album/6qGzp0hJAeggsvfG32U42m",
+        "total_tracks": 5,
+        "genres": []
+      },
+      {
+        "id": "64gzIEMtoJRTtOPHwjy8Sb",
+        "title": "Mehbooba Mehbooba (From \"Sholay\" / Remix)",
+        "artist": "R. D. Burman, Anand Bakshi, Sachin Gupta",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e0267176dc35636677163f85a62",
+        "url": "https://open.spotify.com/album/64gzIEMtoJRTtOPHwjy8Sb",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0gPJQtJTgmNzstAaU6RWKE",
+        "title": "Bajo la Lluvia",
+        "artist": "La Bella Luz",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e02306cc29dc2e00437abf8c76d",
+        "url": "https://open.spotify.com/album/0gPJQtJTgmNzstAaU6RWKE",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6YFRpp1nAaz8H5Z8ilC4Ok",
+        "title": "Bebeto e Romário 2",
+        "artist": "MC Joãozinho VT, DJ BOY",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e021b06fe29710964396087549c",
+        "url": "https://open.spotify.com/album/6YFRpp1nAaz8H5Z8ilC4Ok",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4Xpnq7S08MWNE57fNWgH2o",
+        "title": "رد الغلط بالغلط ( اعرف حمل في الجيها )",
+        "artist": "مصطفي الجن و هادي الصغير - تيم الابداع",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e025ed9f673e6493b7187f9a86b",
+        "url": "https://open.spotify.com/album/4Xpnq7S08MWNE57fNWgH2o",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2LO2djpLmuQFWB3Uu4iMeB",
+        "title": "Ado's Utattemita Album 2",
+        "artist": "Ado",
+        "type": "album",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d4cd2ddf08cdec702e0aff32",
+        "url": "https://open.spotify.com/album/2LO2djpLmuQFWB3Uu4iMeB",
+        "total_tracks": 9,
+        "genres": []
+      },
+      {
+        "id": "2ZN7hPCYBjZhXXN0kwUPNJ",
+        "title": "Meneando la Cola, Ay Cucu",
+        "artist": "La Bocha 12, ONE PLAY",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e0273f09fee3d61ed655d8a0d7f",
+        "url": "https://open.spotify.com/album/2ZN7hPCYBjZhXXN0kwUPNJ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7xQ2IpLWDWKzrwDgwN492q",
+        "title": "SKINNY JEANS (Spaccone)",
+        "artist": "Bruno X Spacc",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e02345f71982d70323046b72d95",
+        "url": "https://open.spotify.com/album/7xQ2IpLWDWKzrwDgwN492q",
+        "total_tracks": 1,
+        "genres": []
+      }
+    ],
+    "2026-12-23": [
+      {
+        "id": "1zdYkxJYGdWYtVY9W3czZX",
+        "title": "2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN JAPAN",
+        "artist": "BABYMONSTER",
+        "type": "album",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bcbd274097350a647bc2470b",
+        "url": "https://open.spotify.com/album/1zdYkxJYGdWYtVY9W3czZX",
+        "total_tracks": 23,
+        "genres": []
+      },
+      {
+        "id": "0LowqNH4rakqVgYGmulrHX",
+        "title": "Resenha 081",
+        "artist": "DG e Batidão Stronda, Mc Livinho, Mc Don Juan, João Gomes",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e0216fa41cd7e9a5bcb25b92d34",
+        "url": "https://open.spotify.com/album/0LowqNH4rakqVgYGmulrHX",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1DhQW1rnym733UsW9vghG9",
+        "title": "SLICK Afro Remix (with Rema)",
+        "artist": "Victony, Rema",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e022fa81e62a8202dd25568f641",
+        "url": "https://open.spotify.com/album/1DhQW1rnym733UsW9vghG9",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5dTuKx9MPFzw0HDObrwmIj",
+        "title": "Dos Leyendas, una Fiesta (Live Performance)",
+        "artist": "Grupo 5, Grupo Niche",
+        "type": "album",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e02eaacba7c32fb158d070d19c6",
+        "url": "https://open.spotify.com/album/5dTuKx9MPFzw0HDObrwmIj",
+        "total_tracks": 24,
+        "genres": []
+      },
+      {
+        "id": "5AS82MaRyTIJnLQss4FF3F",
+        "title": "Everything…",
+        "artist": "KK",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e026855930eb9f2233ca61fcbe8",
+        "url": "https://open.spotify.com/album/5AS82MaRyTIJnLQss4FF3F",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0mTUxUQUQKhkUZAgX6yAXX",
+        "title": "unravel",
+        "artist": "ヨルシカ",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e02170d6efe53df8b589b2353d3",
+        "url": "https://open.spotify.com/album/0mTUxUQUQKhkUZAgX6yAXX",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "09sG0lFD4u8sA7Ju8s2GFl",
+        "title": "Thơm Xinh Bling",
+        "artist": "Phương Ly",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fb5eeb28c48945f1dbb37913",
+        "url": "https://open.spotify.com/album/09sG0lFD4u8sA7Ju8s2GFl",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5BXH05Hudj4XftGk9wRmBm",
+        "title": "вместо аспирина sped up & slowed",
+        "artist": "ЯРЧЕ СОЛНЦА",
+        "type": "album",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bc7bd6f894566464715cee2e",
+        "url": "https://open.spotify.com/album/5BXH05Hudj4XftGk9wRmBm",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "0kWzKtNLWsIciYXD4p6Pe4",
+        "title": "Donos da Noite Paulista",
+        "artist": "Mc Paiva ZS, Gabb MC, LeoZera, Mc Tato",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f34dd16bcaaa8e2a3f225dab",
+        "url": "https://open.spotify.com/album/0kWzKtNLWsIciYXD4p6Pe4",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7ClZO2fLQ8dNsVd60pVVOl",
+        "title": "За Карпатами",
+        "artist": "CHEEV",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e0281672fcec1d9fba2ec34804d",
+        "url": "https://open.spotify.com/album/7ClZO2fLQ8dNsVd60pVVOl",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3sYOpm8FIATcyXiq4eF9ZE",
+        "title": "Жаңа жыл",
+        "artist": "Sadraddin",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e02844126c39d2e04d024d6927c",
+        "url": "https://open.spotify.com/album/3sYOpm8FIATcyXiq4eF9ZE",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5P7aQqDF5Jq5bKssVefBng",
+        "title": "Oameni",
+        "artist": "Babasha",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e0292206713f81138f7168931cd",
+        "url": "https://open.spotify.com/album/5P7aQqDF5Jq5bKssVefBng",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "35JzPufTRHlvos4MlNUXiM",
+        "title": "Ranjha",
+        "artist": "Shiva Choudhary, DK Sharma Buwana, Deepty",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e0256bd8b695518eb8d6b071ba5",
+        "url": "https://open.spotify.com/album/35JzPufTRHlvos4MlNUXiM",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4EdhH45F2DVQcp2dVMfLFY",
+        "title": "มิตรภาพ (เพลงประกอบภาพยนตร์ \"ยายสปีด 20.15\")",
+        "artist": "D Gerrard",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e021cb91620c0658b48ab19ea2f",
+        "url": "https://open.spotify.com/album/4EdhH45F2DVQcp2dVMfLFY",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "69ymamdnwHt0mV8DkJwKlU",
+        "title": "Otrava (Remix)",
+        "artist": "Luis Gabriel, Electric Quartz",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e027f778e5434c2aa1b785ce078",
+        "url": "https://open.spotify.com/album/69ymamdnwHt0mV8DkJwKlU",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3CJlbtLzi2TtWCs5KKN9BK",
+        "title": "Manelista",
+        "artist": "Denis Ramniceanu",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e0260557f69b254854251c0b049",
+        "url": "https://open.spotify.com/album/3CJlbtLzi2TtWCs5KKN9BK",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0Zwf8p0GchaFHuZmi6wOAk",
+        "title": "tamsias vietas",
+        "artist": "Papi",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e022cfbf2358ed6f264f29a1e39",
+        "url": "https://open.spotify.com/album/0Zwf8p0GchaFHuZmi6wOAk",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0ENWxlj32g5U96PLQyAdCh",
+        "title": "Čas vánoční",
+        "artist": "Sofian Medjmedj",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e027d5f5401c6c52ec06eb39e23",
+        "url": "https://open.spotify.com/album/0ENWxlj32g5U96PLQyAdCh",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "43fhst5hiHGPdRdwno4OAs",
+        "title": "Stay With Me",
+        "artist": "Muribern",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e0279cbea98c84b3925d8395d69",
+        "url": "https://open.spotify.com/album/43fhst5hiHGPdRdwno4OAs",
         "total_tracks": 1,
         "genres": []
       }
