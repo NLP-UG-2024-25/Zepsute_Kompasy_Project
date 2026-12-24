@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-23T13:09:32.988Z",
-  "total": 7323,
+  "fetched_at": "2026-12-24T13:18:10.006Z",
+  "total": 7357,
   "by_date": {
     "2026-05-15": [
       {
@@ -79891,6 +79891,17 @@
         "url": "https://open.spotify.com/album/4YaQlvvv6s1mwmOWcWURk8",
         "total_tracks": 1,
         "genres": []
+      },
+      {
+        "id": "3mJXGrGagVDOzvHkZsnOu1",
+        "title": "Merry Chaos",
+        "artist": "Ryytel",
+        "type": "single",
+        "release_date": "2026-12-19",
+        "image": "https://i.scdn.co/image/ab67616d00001e021eb5d950e962ee1e60f1e5fb",
+        "url": "https://open.spotify.com/album/3mJXGrGagVDOzvHkZsnOu1",
+        "total_tracks": 2,
+        "genres": []
       }
     ],
     "2026-12-20": [
@@ -80111,6 +80122,17 @@
         "release_date": "2026-12-20",
         "image": "https://i.scdn.co/image/ab67616d00001e02e244b97104be280be65382ae",
         "url": "https://open.spotify.com/album/0SxGhvw0PgDlnGCr3y6Tyg",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "688nV3zgrjaVywJX8exktQ",
+        "title": "APNICIS",
+        "artist": "Denchiksss, 2min$",
+        "type": "single",
+        "release_date": "2026-12-20",
+        "image": "https://i.scdn.co/image/ab67616d00001e0275d0c5c0af300d35ad0f202c",
+        "url": "https://open.spotify.com/album/688nV3zgrjaVywJX8exktQ",
         "total_tracks": 1,
         "genres": []
       }
@@ -80777,6 +80799,39 @@
         "url": "https://open.spotify.com/album/7xQ2IpLWDWKzrwDgwN492q",
         "total_tracks": 1,
         "genres": []
+      },
+      {
+        "id": "1KsRoTZLrIhet5XwrBLZgJ",
+        "title": "Bran Stark",
+        "artist": "RDB",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bf353480bf42b7c19432a516",
+        "url": "https://open.spotify.com/album/1KsRoTZLrIhet5XwrBLZgJ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4UL2RUDl6QVXo8M2JUra6H",
+        "title": "Bras Cassés",
+        "artist": "Djalil Palermo",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e027a5734d80213c8d60c1108f9",
+        "url": "https://open.spotify.com/album/4UL2RUDl6QVXo8M2JUra6H",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7cHvz3Zq3zGyZtJlfVOXdp",
+        "title": "O viață întreagă cu tine (Ești Tot Ce Vreau, Ești Acasă)",
+        "artist": "rares",
+        "type": "single",
+        "release_date": "2026-12-22",
+        "image": "https://i.scdn.co/image/ab67616d00001e028fdc0c0d5ff9509ffaad7143",
+        "url": "https://open.spotify.com/album/7cHvz3Zq3zGyZtJlfVOXdp",
+        "total_tracks": 1,
+        "genres": []
       }
     ],
     "2026-12-23": [
@@ -80986,6 +81041,327 @@
         "release_date": "2026-12-23",
         "image": "https://i.scdn.co/image/ab67616d00001e0279cbea98c84b3925d8395d69",
         "url": "https://open.spotify.com/album/43fhst5hiHGPdRdwno4OAs",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6rZEBkYcpUa6ZCarUvY3dB",
+        "title": "El Pajarillo (En Vivo)",
+        "artist": "Calle 24",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e0232b1e4ab4dc02da937fc6615",
+        "url": "https://open.spotify.com/album/6rZEBkYcpUa6ZCarUvY3dB",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6E9dd3CkOxXajy54A9ZHY4",
+        "title": "Have Yourself a Merry Little Christmas (Live at the Kia Forum)",
+        "artist": "Gracie Abrams",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e0238c33f8afb0e52f771aa275b",
+        "url": "https://open.spotify.com/album/6E9dd3CkOxXajy54A9ZHY4",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2R7atobqsCM8GuscGHdc3Z",
+        "title": "kadå paskö",
+        "artist": "Maki",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f8b07421198e77ba22e0a78f",
+        "url": "https://open.spotify.com/album/2R7atobqsCM8GuscGHdc3Z",
+        "total_tracks": 5,
+        "genres": []
+      },
+      {
+        "id": "5kfpc1odJfi15SiPkl1PCe",
+        "title": "Ruivinha Cruel",
+        "artist": "Iguzin, DLIMA7",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e028d0e9d51cdc2cb0cf9ad4443",
+        "url": "https://open.spotify.com/album/5kfpc1odJfi15SiPkl1PCe",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "12NZ1nHCuvz1iCjRaqCvRG",
+        "title": "Puxa o Lança (Remix)",
+        "artist": "MC Jvila, Henry Freitas",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d6d14439a609406d41d07d2d",
+        "url": "https://open.spotify.com/album/12NZ1nHCuvz1iCjRaqCvRG",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3S7PFuF4GRBuH5IjeXKxGK",
+        "title": "Matcha",
+        "artist": "Lagui, Freeze corleone",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bc954775a13e5c26a58ac5e4",
+        "url": "https://open.spotify.com/album/3S7PFuF4GRBuH5IjeXKxGK",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6khoaCtFfVOfpVqTtzvnel",
+        "title": "Que Sera de Mi Vida Sin Tu Amor",
+        "artist": "La Bella Luz",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e025854eb2600a8f37cfb2baec7",
+        "url": "https://open.spotify.com/album/6khoaCtFfVOfpVqTtzvnel",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6qRLseMMuWhZlknh3dyjTq",
+        "title": "Areia da Praia",
+        "artist": "MC Hariel, DJ BOY, Xaolin Records",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b68ed3ee0a6ca402a5282af2",
+        "url": "https://open.spotify.com/album/6qRLseMMuWhZlknh3dyjTq",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0X0Pr5yLa6zu33bPeFRvtO",
+        "title": "Tá Pedindo Toma",
+        "artist": "Rey Vaqueiro, MC Leozinho ZS",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fe9a87b75be27b5ffcadb8ce",
+        "url": "https://open.spotify.com/album/0X0Pr5yLa6zu33bPeFRvtO",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4s2s82MhIMfFx2jmmFbjQP",
+        "title": "No Podrás (Arena Buenos Aires 2026)",
+        "artist": "La K'onga, Valentino Merlo",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e028de4c53264f7892fa6a05b9a",
+        "url": "https://open.spotify.com/album/4s2s82MhIMfFx2jmmFbjQP",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "79PSo5Yki4m5oM2GPW4E7t",
+        "title": "Una Cancioncita",
+        "artist": "La Misma Cuadra, Herederos Para Vos",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e023867cd3339e67f7e1b7d8270",
+        "url": "https://open.spotify.com/album/79PSo5Yki4m5oM2GPW4E7t",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6OYVXKbINurm2om6YXD25L",
+        "title": "Colocartelo (version plena)",
+        "artist": "Juanjo Morgade, Renzo ED, ONE PLAY",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e028e09fb8e4db870a254ccb3f9",
+        "url": "https://open.spotify.com/album/6OYVXKbINurm2om6YXD25L",
+        "total_tracks": 1,
+        "genres": []
+      }
+    ],
+    "2026-12-24": [
+      {
+        "id": "0QBEovEW6FKsTV15XvACaQ",
+        "title": "Sinceramente, No",
+        "artist": "Grupo Firme",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e02d93916b958a4a51d430aa",
+        "url": "https://open.spotify.com/album/0QBEovEW6FKsTV15XvACaQ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4rGt8akYusvn7d7Ni3S2Nl",
+        "title": "hurry back again",
+        "artist": "CHANMINA, HANA, ふみの, TAKARA",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e0907558fdb8d36b45079aba",
+        "url": "https://open.spotify.com/album/4rGt8akYusvn7d7Ni3S2Nl",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1YL8Wk86H4DUZ9M4XRVa5Q",
+        "title": "Mangda Wapis Kyun (with Afusic)",
+        "artist": "Talwiinder, Kidjaywest, Afusic, NDS",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e4bc0be9f7fe10e42c44be52",
+        "url": "https://open.spotify.com/album/1YL8Wk86H4DUZ9M4XRVa5Q",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4xYqelYzq9lWpaWvbihIuU",
+        "title": "Joeun saram",
+        "artist": "SYSTEM SEOUL",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b40f7031737f6ec0d9304ee6",
+        "url": "https://open.spotify.com/album/4xYqelYzq9lWpaWvbihIuU",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3bjee7NlcuATNw92xqTRNk",
+        "title": "เพื่อนผมเป็นหมอ(he a doc) [Christmas Ver.]",
+        "artist": "PROXIE",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e0295c0f7883e99e95be65724d7",
+        "url": "https://open.spotify.com/album/3bjee7NlcuATNw92xqTRNk",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3p57DGZOctrdI2xoDLNFD5",
+        "title": "Sebelum Selesai (From \"5 cm: Revolusi Hati\" Movie)",
+        "artist": "For Revenge",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e025109e64c0c43a597685abae4",
+        "url": "https://open.spotify.com/album/3p57DGZOctrdI2xoDLNFD5",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1JEza322swSWKxkpmNeiOA",
+        "title": "Y2K",
+        "artist": "頑童Mj116",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e02567af81590aa604a5126ef9d",
+        "url": "https://open.spotify.com/album/1JEza322swSWKxkpmNeiOA",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2C2I5zgSaeQ67r5OtTY8Tt",
+        "title": "Medley Passar de Foguetão",
+        "artist": "Mc Don Juan, Perera DJ",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c9a5cb09432b59a292c00920",
+        "url": "https://open.spotify.com/album/2C2I5zgSaeQ67r5OtTY8Tt",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3tudErnRZUZXwdbnKGvzgX",
+        "title": "Conexão De Verão (Ao Vivo)",
+        "artist": "Xand Avião",
+        "type": "album",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e020a3915322bb0617c293878f5",
+        "url": "https://open.spotify.com/album/3tudErnRZUZXwdbnKGvzgX",
+        "total_tracks": 8,
+        "genres": []
+      },
+      {
+        "id": "79V8ouL46a7oUH7NlO9Mnh",
+        "title": "Red Bull Symphonic - Kelvin Momo (Live)",
+        "artist": "Kelvin Momo, Adam Howard, Egoli Symphonic Orchestra",
+        "type": "album",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e02271df93a7dafbf869f7a64aa",
+        "url": "https://open.spotify.com/album/79V8ouL46a7oUH7NlO9Mnh",
+        "total_tracks": 20,
+        "genres": []
+      },
+      {
+        "id": "6pBsnczHy9qzzLLKyEEIZT",
+        "title": "Инструкции за край",
+        "artist": "Preslava",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e0254dac2713fe5f8fea461afbc",
+        "url": "https://open.spotify.com/album/6pBsnczHy9qzzLLKyEEIZT",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5b36VhkQqUa8u3UmAemiiX",
+        "title": "BARE BADNESS",
+        "artist": "Toxic Lyrikali, Original Zula",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e020980f6bdbf967be00fb0aa73",
+        "url": "https://open.spotify.com/album/5b36VhkQqUa8u3UmAemiiX",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5y7RY1jFfdEtCtKPpygQYO",
+        "title": "Amoolya Ragangal - Malayalam film Melodies of 2000",
+        "artist": "K. J. Yesudas",
+        "type": "album",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e029d0bf0f77c00dce4d77a1cd4",
+        "url": "https://open.spotify.com/album/5y7RY1jFfdEtCtKPpygQYO",
+        "total_tracks": 7,
+        "genres": []
+      },
+      {
+        "id": "1TKj0Mrb8JIO3fobmiE02b",
+        "title": "White girl music",
+        "artist": "Robin Zoot, DANZ HUN",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ece58a993d652e26b0ed8a75",
+        "url": "https://open.spotify.com/album/1TKj0Mrb8JIO3fobmiE02b",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1yGKyjc9URUYEHPA5mmehS",
+        "title": "Seful (Remake)",
+        "artist": "Nicolae Guta, Susanu",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e020c59f05b580030b78d4e672f",
+        "url": "https://open.spotify.com/album/1yGKyjc9URUYEHPA5mmehS",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "54wSM42e0qaYBJzydZjWpS",
+        "title": "Muusika Mu Peas",
+        "artist": "Virge",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fbb52b4c13531946511400e3",
+        "url": "https://open.spotify.com/album/54wSM42e0qaYBJzydZjWpS",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0JSNovEgOwYXd0J9KYChVd",
+        "title": "I KNOW I KNOW",
+        "artist": "BH!.xe, 1jowisen",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e025c871ca64515114adfd5476f",
+        "url": "https://open.spotify.com/album/0JSNovEgOwYXd0J9KYChVd",
         "total_tracks": 1,
         "genres": []
       }
