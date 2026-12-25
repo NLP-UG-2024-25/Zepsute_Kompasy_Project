@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-24T13:18:10.006Z",
-  "total": 7357,
+  "fetched_at": "2026-12-25T13:07:01.902Z",
+  "total": 7395,
   "by_date": {
     "2026-05-15": [
       {
@@ -81175,6 +81175,94 @@
         "url": "https://open.spotify.com/album/6OYVXKbINurm2om6YXD25L",
         "total_tracks": 1,
         "genres": []
+      },
+      {
+        "id": "2DH9Pvg8g2lddG7hxeyzk1",
+        "title": "New Year Party Hits",
+        "artist": "Pritam, Tanishk Bagchi, Anu Malik, Badshah",
+        "type": "album",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e0221c1ddf3fa90e25751794475",
+        "url": "https://open.spotify.com/album/2DH9Pvg8g2lddG7hxeyzk1",
+        "total_tracks": 30,
+        "genres": []
+      },
+      {
+        "id": "6i4g7t7QpGurQwbUwBGonu",
+        "title": "Cuckoo (From \"Inji Vellam\")",
+        "artist": "A.R. Rahman, Isai",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e0236bcbed8092ce0bb6c37f9fa",
+        "url": "https://open.spotify.com/album/6i4g7t7QpGurQwbUwBGonu",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6PFvSj5YxzRkaLdvNzk67o",
+        "title": "Haider Haider A.s",
+        "artist": "Zain Zohaib",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f9f9510a1aaf6547d915151f",
+        "url": "https://open.spotify.com/album/6PFvSj5YxzRkaLdvNzk67o",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6yEqkkgiVjYXhQTUYZc8RR",
+        "title": "Andama Chandama (From \"Dada\")",
+        "artist": "Thaman S, Anantha Sriram, Mohit Chauhan, Anjana Sowmya",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e0233095a046334229e487f03d3",
+        "url": "https://open.spotify.com/album/6yEqkkgiVjYXhQTUYZc8RR",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1mlGJMBgrUDoIW4Yz8BP6z",
+        "title": "Villu (Bonus Tracks)",
+        "artist": "Devi Sri Prasad",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e023355502b3251feffd307053a",
+        "url": "https://open.spotify.com/album/1mlGJMBgrUDoIW4Yz8BP6z",
+        "total_tracks": 3,
+        "genres": []
+      },
+      {
+        "id": "5X0kEWcv8glJ9AD4emtGKU",
+        "title": "Na Liga do Brega (Ao Vivo)",
+        "artist": "Natanzinho Lima",
+        "type": "album",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e023261cc9867494679c5ea2f8b",
+        "url": "https://open.spotify.com/album/5X0kEWcv8glJ9AD4emtGKU",
+        "total_tracks": 20,
+        "genres": []
+      },
+      {
+        "id": "42GIxBk2yLAQ5bfyKDjQ9N",
+        "title": "Medley Fim de Ano",
+        "artist": "MC GP, Fepache, MC Meno K",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e02988328c18040dae0d91a648c",
+        "url": "https://open.spotify.com/album/42GIxBk2yLAQ5bfyKDjQ9N",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2ZqOEhRz0TTk01cyGOvfUi",
+        "title": "Mình Chia Tay Nha",
+        "artist": "Minh Huy, ChangMie",
+        "type": "single",
+        "release_date": "2026-12-23",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fd9c27c49da4f6a5c6b45efd",
+        "url": "https://open.spotify.com/album/2ZqOEhRz0TTk01cyGOvfUi",
+        "total_tracks": 1,
+        "genres": []
       }
     ],
     "2026-12-24": [
@@ -81363,6 +81451,338 @@
         "image": "https://i.scdn.co/image/ab67616d00001e025c871ca64515114adfd5476f",
         "url": "https://open.spotify.com/album/0JSNovEgOwYXd0J9KYChVd",
         "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0SdtMvxbYHFrDrsWIhHE0S",
+        "title": "Casi Siempre Estoy Pensando en Ti",
+        "artist": "Oscar Maydon, Canelos Jrs",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e02dd31670e532020fad8eeb7af",
+        "url": "https://open.spotify.com/album/0SdtMvxbYHFrDrsWIhHE0S",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6QapYFzWDVUPldvHSerNKb",
+        "title": "COMPA COLETO (con_el_cole)",
+        "artist": "ARIA VEGA, Beéle",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e021a931fb61b0c203131017a27",
+        "url": "https://open.spotify.com/album/6QapYFzWDVUPldvHSerNKb",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0GK8zMZjmfX7tqGwqlu6s4",
+        "title": "The Sun Will Never Settle (Piano Version)",
+        "artist": "Kingfishr",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e0231b359abee977d1fcbc8fdaf",
+        "url": "https://open.spotify.com/album/0GK8zMZjmfX7tqGwqlu6s4",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "1rTtjk1irHAI4yh4tzJjer",
+        "title": "Papa Noël (4 Pt. 2)",
+        "artist": "Mauvais djo, iDS",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d735288aaf879ec2b8b4794d",
+        "url": "https://open.spotify.com/album/1rTtjk1irHAI4yh4tzJjer",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1NSZzhsbYkaYiklt5ySjS6",
+        "title": "VŨ KHÚC GIA LAI",
+        "artist": "TINH HÀ \"SAY HI\", ANH TRAI \"SAY HI\", EM XINH \"SAY HI\"",
+        "type": "album",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e020bfa8b1dda0ad114a1dac4f6",
+        "url": "https://open.spotify.com/album/1NSZzhsbYkaYiklt5ySjS6",
+        "total_tracks": 8,
+        "genres": []
+      },
+      {
+        "id": "5ujgYd1pVxnI3kdzioXc0n",
+        "title": "Ред флаг",
+        "artist": "Basta",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e022d325bb6cf82fcb019b04438",
+        "url": "https://open.spotify.com/album/5ujgYd1pVxnI3kdzioXc0n",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2aibg6AMqF9Q1duuof5uto",
+        "title": "Silsila Ye Chahat Ka (From \"Devdas\" / Remix)",
+        "artist": "Shreya Ghoshal, Ismail Darbar, Nusrat Badr, Sachin Gupta",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e02469178531190f5d1cf4c92d4",
+        "url": "https://open.spotify.com/album/2aibg6AMqF9Q1duuof5uto",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1c5YHSdptpxEYN1K2LTvBT",
+        "title": "MINISTRO L.H",
+        "artist": "MC Cabelinho, Palma",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e151397e0b5fe08c9aa35bc3",
+        "url": "https://open.spotify.com/album/1c5YHSdptpxEYN1K2LTvBT",
+        "total_tracks": 1,
+        "genres": []
+      }
+    ],
+    "2026-12-25": [
+      {
+        "id": "5HFukIiqjMl0A8boKBxdQg",
+        "title": "JUSTIN QUILES | Espacio Sonoro",
+        "artist": "Justin Quiles, Espacio Sonoro",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e027913aa037e5cc49b907cdc01",
+        "url": "https://open.spotify.com/album/5HFukIiqjMl0A8boKBxdQg",
+        "total_tracks": 5,
+        "genres": []
+      },
+      {
+        "id": "0PubfG9M3wDW3ExKcxjk0T",
+        "title": "Tudo Vai Dar Certo",
+        "artist": "Alok, Natiruts",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e028ef62ed6c8c8f77af88c5d90",
+        "url": "https://open.spotify.com/album/0PubfG9M3wDW3ExKcxjk0T",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1kdYdMJrpczF7wCmbVhGSA",
+        "title": "no way",
+        "artist": "DJ ZUP RAlii",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e0275f18a44d39f48ff392d40ee",
+        "url": "https://open.spotify.com/album/1kdYdMJrpczF7wCmbVhGSA",
+        "total_tracks": 4,
+        "genres": []
+      },
+      {
+        "id": "4YlHXSXjGhXjNwoBgTLCTP",
+        "title": "Время летит",
+        "artist": "MATRANG",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e023faa6fdce907ce04b6f02a1f",
+        "url": "https://open.spotify.com/album/4YlHXSXjGhXjNwoBgTLCTP",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4jrwJ3JbLOisL1d215RhuK",
+        "title": "вредно",
+        "artist": "madk1d",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e026f7286211c82fc9f2759e83f",
+        "url": "https://open.spotify.com/album/4jrwJ3JbLOisL1d215RhuK",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0ikUrX0N7aAt92AJPFsB3c",
+        "title": "Tømmermænd",
+        "artist": "Christopher",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e028e94b5858110367a8c67a2a9",
+        "url": "https://open.spotify.com/album/0ikUrX0N7aAt92AJPFsB3c",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2ZAV8wQTUzZPAXuwIlklYn",
+        "title": "Let It Show",
+        "artist": "ALBLAK 52",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c5ef85539759ada7f0385f57",
+        "url": "https://open.spotify.com/album/2ZAV8wQTUzZPAXuwIlklYn",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5OHLsQAk8spFQCSX1xCR5s",
+        "title": "Pakka Mela (From \"Mela\")",
+        "artist": "Vishnu Vijay, Mammootty, Suhail Koya",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bc5e29a76ec4e92fed288335",
+        "url": "https://open.spotify.com/album/5OHLsQAk8spFQCSX1xCR5s",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4r8rd4JUdebVpVwZjGBiI3",
+        "title": "Зачем ты врёшь? (Concert Version)",
+        "artist": "NAVAI",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e028aa58b55dc050638f6436c39",
+        "url": "https://open.spotify.com/album/4r8rd4JUdebVpVwZjGBiI3",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6AtPpohkBTPBkAlwpZ29tX",
+        "title": "Windows",
+        "artist": "Big Baby Tape, kizaru",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e028739b7ad7e71abc564e26b4c",
+        "url": "https://open.spotify.com/album/6AtPpohkBTPBkAlwpZ29tX",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4tclaf6iT1RKadPJGyKIEL",
+        "title": "POPPSTAR IN CONCERT",
+        "artist": "Ikkimel",
+        "type": "album",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a52e21fb5ea09422a312fc0c",
+        "url": "https://open.spotify.com/album/4tclaf6iT1RKadPJGyKIEL",
+        "total_tracks": 15,
+        "genres": []
+      },
+      {
+        "id": "4QPSG9YoEkiZ3sQEUW6yPI",
+        "title": "JNG",
+        "artist": "Lacrim",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e02072dcfb328297e6da2a1a74e",
+        "url": "https://open.spotify.com/album/4QPSG9YoEkiZ3sQEUW6yPI",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "19f6pxeIKBUcGUCYbwWLWL",
+        "title": "11:12",
+        "artist": "YANGHONGWON, HW MUSIC",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e026e633436ff6b29a6b9422e55",
+        "url": "https://open.spotify.com/album/19f6pxeIKBUcGUCYbwWLWL",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "0A3aPuXCMisECdlsXxk9NJ",
+        "title": "今夜我們相聚",
+        "artist": "Hatsune Miku, Misaka Sarina",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e024f8e8381151b6ce6b8eee6e8",
+        "url": "https://open.spotify.com/album/0A3aPuXCMisECdlsXxk9NJ",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "6A0wGpxaUienbQqYr0Vj39",
+        "title": "Andjeo cuvar",
+        "artist": "Sasa Matic",
+        "type": "album",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c65114fb053047e1be0552b1",
+        "url": "https://open.spotify.com/album/6A0wGpxaUienbQqYr0Vj39",
+        "total_tracks": 11,
+        "genres": []
+      },
+      {
+        "id": "6jrsa8X4Vsbhi1GcwaLyc2",
+        "title": "Play-ON!",
+        "artist": "CONGB, Trang Pháp",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e0244f619808ed8f76cf5808bbb",
+        "url": "https://open.spotify.com/album/6jrsa8X4Vsbhi1GcwaLyc2",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3MR1H1AD5DEdQv75GCB1Kj",
+        "title": "Навсегда",
+        "artist": "Ваня Дмитриенко",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e029ef6c827f8d9e5423ced87f7",
+        "url": "https://open.spotify.com/album/3MR1H1AD5DEdQv75GCB1Kj",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "03KjJGc7c7imxp9wtsf1hG",
+        "title": "De Ce Eu?",
+        "artist": "Florin Salam",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e02008a1d10500b473834ecdf91",
+        "url": "https://open.spotify.com/album/03KjJGc7c7imxp9wtsf1hG",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "68L6pnHKqbosTv1iSOfrNq",
+        "title": "Papai Noel Não Vem",
+        "artist": "Aaron Modesto",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e0244cc6839ca1178485b97570b",
+        "url": "https://open.spotify.com/album/68L6pnHKqbosTv1iSOfrNq",
+        "total_tracks": 5,
+        "genres": []
+      },
+      {
+        "id": "6NrUr10eNFKo30ZWOarrmF",
+        "title": "Mind Ei Koti",
+        "artist": "Virge",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e0257301755e3e9579325097cae",
+        "url": "https://open.spotify.com/album/6NrUr10eNFKo30ZWOarrmF",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0ifaqnFe3WjxaYqmEKPHmv",
+        "title": "Колыбельная",
+        "artist": "Mir Lan",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ac762ec8cd092209b92458e9",
+        "url": "https://open.spotify.com/album/0ifaqnFe3WjxaYqmEKPHmv",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5Kxv2riRpsaCznuiDatpj9",
+        "title": "vinston",
+        "artist": "Vintage.Justin",
+        "type": "album",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e021f7d29608c65b552a27c9deb",
+        "url": "https://open.spotify.com/album/5Kxv2riRpsaCznuiDatpj9",
+        "total_tracks": 10,
         "genres": []
       }
     ]
