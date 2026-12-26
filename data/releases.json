@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-25T13:07:01.902Z",
-  "total": 7395,
+  "fetched_at": "2026-12-26T12:29:34.956Z",
+  "total": 7418,
   "by_date": {
     "2026-05-15": [
       {
@@ -81540,6 +81540,105 @@
         "url": "https://open.spotify.com/album/1c5YHSdptpxEYN1K2LTvBT",
         "total_tracks": 1,
         "genres": []
+      },
+      {
+        "id": "0Ll3bdN2hz2GUiqVhvhDeK",
+        "title": "ASOT 1309 - A State of Trance Episode 1309 (Top 50 of 2026)",
+        "artist": "Armin van Buuren, Armin van Buuren ASOT Radio",
+        "type": "album",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e02697e02fb43d29d1f2d506569",
+        "url": "https://open.spotify.com/album/0Ll3bdN2hz2GUiqVhvhDeK",
+        "total_tracks": 191,
+        "genres": []
+      },
+      {
+        "id": "0FXIp8PpFQJZmHgqn3m3Nn",
+        "title": "Resenha 071",
+        "artist": "DG e Batidão Stronda, Léo Santana, Mc Don Juan, MC PH",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e02769cf3f8b216cf9f6e758092",
+        "url": "https://open.spotify.com/album/0FXIp8PpFQJZmHgqn3m3Nn",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4z7TrATDn90cRgKwC9xcft",
+        "title": "Dada (Original Motion Picture Soundtrack)",
+        "artist": "Thaman S, Anantha Sriram, Ramajogayya Sastry, Kasarla Shyam",
+        "type": "album",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e02371337a3590b5584093adba8",
+        "url": "https://open.spotify.com/album/4z7TrATDn90cRgKwC9xcft",
+        "total_tracks": 7,
+        "genres": []
+      },
+      {
+        "id": "3V3IWLRXNksfcewFjwRAew",
+        "title": "Namoos Al Watan",
+        "artist": "Hussain Aljassmi",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e022f91a3e554bcd32795c4faa6",
+        "url": "https://open.spotify.com/album/3V3IWLRXNksfcewFjwRAew",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "031mh7SZ6TA26en28UF1WV",
+        "title": "Christmas Fever",
+        "artist": "R. D. Burman",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d5d8675ed89adbe824738fb6",
+        "url": "https://open.spotify.com/album/031mh7SZ6TA26en28UF1WV",
+        "total_tracks": 5,
+        "genres": []
+      },
+      {
+        "id": "2CZCUdzbcJiE8u0bJrVTXT",
+        "title": "LOOP EXT",
+        "artist": "Brandão85",
+        "type": "album",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e02650e4e7c42015a3bbcaf9f2a",
+        "url": "https://open.spotify.com/album/2CZCUdzbcJiE8u0bJrVTXT",
+        "total_tracks": 21,
+        "genres": []
+      },
+      {
+        "id": "1Y9xgyzyKbMViXxX8iGT68",
+        "title": "Guerra nos Lençóis (Resenha dos Amigos)",
+        "artist": "DLIMA7",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e0294061d2e95eb37b8d66d95ac",
+        "url": "https://open.spotify.com/album/1Y9xgyzyKbMViXxX8iGT68",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0pmfbE6pmePp9qJG6z5mlV",
+        "title": "Dil Ka Rishta (Trending Version)",
+        "artist": "Alka Yagnik, Udit Narayan, Kumar Sanu, Nadeem Shravan",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ae7d362c00d4b839bc2ab24d",
+        "url": "https://open.spotify.com/album/0pmfbE6pmePp9qJG6z5mlV",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3meofrgLz8BVOyKfaCcSz7",
+        "title": "Mīlas Kurjers",
+        "artist": "Artūrs M",
+        "type": "single",
+        "release_date": "2026-12-24",
+        "image": "https://i.scdn.co/image/ab67616d00001e021344c4c4c026eda99fdd6158",
+        "url": "https://open.spotify.com/album/3meofrgLz8BVOyKfaCcSz7",
+        "total_tracks": 1,
+        "genres": []
       }
     ],
     "2026-12-25": [
@@ -81783,6 +81882,162 @@
         "image": "https://i.scdn.co/image/ab67616d00001e021f7d29608c65b552a27c9deb",
         "url": "https://open.spotify.com/album/5Kxv2riRpsaCznuiDatpj9",
         "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "5kkksAAjS1pqNpmcI9J8il",
+        "title": "The Listening Chair (0 to 49 years)",
+        "artist": "Imogen Heap",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a52ab313d1d538f64ee69f61",
+        "url": "https://open.spotify.com/album/5kkksAAjS1pqNpmcI9J8il",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "56dAvfOvYJfbnF14yuQhaU",
+        "title": "The Boy Who Lived (from \"Harry Potter and the Philosopher's Stone\")",
+        "artist": "Hans Zimmer, Kara Talve, Anže Rozman",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f720ee7836fb8a0bb93e9959",
+        "url": "https://open.spotify.com/album/56dAvfOvYJfbnF14yuQhaU",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1yqbieYGB7D8ZeBpNHEjXQ",
+        "title": "Guru Da Khalsa",
+        "artist": "Jordan Sandhu",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b8062ab6a33c6e8c58a2065b",
+        "url": "https://open.spotify.com/album/1yqbieYGB7D8ZeBpNHEjXQ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2ErafLdwAKjfFNA7ov2EF2",
+        "title": "Theeraadhey (From \"Gladiators\")",
+        "artist": "G. V. Prakash, Anirudh Ravichander, Madhan Karky",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e02da49ce4889335ec7089a5dc9",
+        "url": "https://open.spotify.com/album/2ErafLdwAKjfFNA7ov2EF2",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6e1pLMcnpZq0CyRMNpidcq",
+        "title": "Jesus Filho de Deus (Ao Vivo em Israel)",
+        "artist": "Get Worship, Vinicius Cruz, Paulo Neto, Get Records",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e026c7254aefdaadbbabc37c917",
+        "url": "https://open.spotify.com/album/6e1pLMcnpZq0CyRMNpidcq",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7ou2Ji6pWTegO6XJLX9A9B",
+        "title": "As Curvas da Estrada de Santos",
+        "artist": "Seu Jorge",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e023717d36e219bdfa8e968ddae",
+        "url": "https://open.spotify.com/album/7ou2Ji6pWTegO6XJLX9A9B",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2b3OF4HMvEiRPna1wIhEro",
+        "title": "CODE NOIR",
+        "artist": "Gazo, Freeze corleone",
+        "type": "album",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d9a5017369159840a690cb27",
+        "url": "https://open.spotify.com/album/2b3OF4HMvEiRPna1wIhEro",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "6qHr20BWwfoMr7UqWGwMkp",
+        "title": "снеговик",
+        "artist": "KRISTIEE",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e021b39b896e35c6b8d9988b457",
+        "url": "https://open.spotify.com/album/6qHr20BWwfoMr7UqWGwMkp",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4Cfh3H4oq6Y1Vcxmg88lk7",
+        "title": "Добряк",
+        "artist": "Voskresenskii",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e0283da7d9ddb1b2794c64611da",
+        "url": "https://open.spotify.com/album/4Cfh3H4oq6Y1Vcxmg88lk7",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4fmsKnW1DoJsRf2gUgPb5v",
+        "title": "Сукины дети 2",
+        "artist": "1.Kla$",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e0258c95133945d3db0b9065b16",
+        "url": "https://open.spotify.com/album/4fmsKnW1DoJsRf2gUgPb5v",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3RL3EIwPaQLmPd3Z3HBva9",
+        "title": "Gazze'de Bir Çiçek",
+        "artist": "Semicenk",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fe3336ffda33d0665efaca7b",
+        "url": "https://open.spotify.com/album/3RL3EIwPaQLmPd3Z3HBva9",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5TsAkpbEz3OCq6ufDLll6U",
+        "title": "Te Olvidé",
+        "artist": "La Única Tropical",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e022b89fee26d074b0132621856",
+        "url": "https://open.spotify.com/album/5TsAkpbEz3OCq6ufDLll6U",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6veaQBxRgwAT6GwY4ocdTy",
+        "title": "FEL'ADOLU I",
+        "artist": "Emre Fel",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e02442c206e40239e1e5b89da99",
+        "url": "https://open.spotify.com/album/6veaQBxRgwAT6GwY4ocdTy",
+        "total_tracks": 6,
+        "genres": []
+      }
+    ],
+    "2026-12-26": [
+      {
+        "id": "3HNBfYswqa62EcQXPnvUTv",
+        "title": "Woh Tassavur Ka Aalam (Trending Version)",
+        "artist": "Udit Narayan, Alka Yagnik, Himesh Reshammiya, Sameer Anjaan",
+        "type": "single",
+        "release_date": "2026-12-26",
+        "image": "https://i.scdn.co/image/ab67616d00001e0202a550c93bc062c620f20629",
+        "url": "https://open.spotify.com/album/3HNBfYswqa62EcQXPnvUTv",
+        "total_tracks": 1,
         "genres": []
       }
     ]
