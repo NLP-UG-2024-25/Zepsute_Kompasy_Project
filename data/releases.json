@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-26T12:29:34.956Z",
-  "total": 7418,
+  "fetched_at": "2026-12-27T12:42:51.206Z",
+  "total": 7460,
   "by_date": {
     "2026-05-15": [
       {
@@ -82026,6 +82026,160 @@
         "url": "https://open.spotify.com/album/6veaQBxRgwAT6GwY4ocdTy",
         "total_tracks": 6,
         "genres": []
+      },
+      {
+        "id": "0htQPsXE6sn3kiftoMlDZx",
+        "title": "No Dicen Na",
+        "artist": "Dowel King",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c036fc0036f9d7ed02b7e4ed",
+        "url": "https://open.spotify.com/album/0htQPsXE6sn3kiftoMlDZx",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7ipOrtIgjzMs2W5Z4JzCmr",
+        "title": "Houma city",
+        "artist": "Space X Music",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e029f126de5f85577d3f2880c17",
+        "url": "https://open.spotify.com/album/7ipOrtIgjzMs2W5Z4JzCmr",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "19uTPRX19Rdw4OAfJUa8Wy",
+        "title": "METGHAYER",
+        "artist": "Wezza Montaser",
+        "type": "album",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e02936e7806e8a51e8a5cf3e98e",
+        "url": "https://open.spotify.com/album/19uTPRX19Rdw4OAfJUa8Wy",
+        "total_tracks": 8,
+        "genres": []
+      },
+      {
+        "id": "68fGjr3PHwe7Oeawn6Rb0v",
+        "title": "Te Amo",
+        "artist": "GRUPO ECLISMA",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e02724bccac97ee6ea99b067706",
+        "url": "https://open.spotify.com/album/68fGjr3PHwe7Oeawn6Rb0v",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3sQwMrUcEF2OYCIBM8IiHL",
+        "title": "اسود برعبها في عرينها",
+        "artist": "Karim Cristiano",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e0234bb55ce5efd614687cae9c0",
+        "url": "https://open.spotify.com/album/3sQwMrUcEF2OYCIBM8IiHL",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6RCswXG8dGiEBFhB6PkoIH",
+        "title": "ASAP",
+        "artist": "2bona",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b668125838c57f52416ce8d7",
+        "url": "https://open.spotify.com/album/6RCswXG8dGiEBFhB6PkoIH",
+        "total_tracks": 4,
+        "genres": []
+      },
+      {
+        "id": "6hJ1dgrR8rCd6ouKukmyED",
+        "title": "Danseaza Strada",
+        "artist": "Asu",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e02823b7b18a1953498dc759e04",
+        "url": "https://open.spotify.com/album/6hJ1dgrR8rCd6ouKukmyED",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1fcbTxuM4cAHmZsh6kMnGO",
+        "title": "EN EL BLOQUE",
+        "artist": "Kiry Curu",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e028e7498cb54ccf5fcc5086a99",
+        "url": "https://open.spotify.com/album/1fcbTxuM4cAHmZsh6kMnGO",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "79xV6pL5QOB9fwaghjeIrg",
+        "title": "الرجاله بيدلدقو ( عمد ايه ومعلمين وده باشا وده بيه )",
+        "artist": "Ahmed Moza",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f48fd3a0d30ad61fa1e7bb9a",
+        "url": "https://open.spotify.com/album/79xV6pL5QOB9fwaghjeIrg",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4jyMsiQrughs2Elyj9ne0x",
+        "title": "244 de Raíz",
+        "artist": "Mc Kadu, MC Menor ZL, Dj Di, DJ Bruninho Beat",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e02247ae3ed0bd6ec926c8b0ade",
+        "url": "https://open.spotify.com/album/4jyMsiQrughs2Elyj9ne0x",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4Wa2RMBr3l2DzMcH6fIxn8",
+        "title": "Live in de Ziggo Dome 2026",
+        "artist": "Yves Berendse",
+        "type": "album",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e029952e9110b9a986454eb902b",
+        "url": "https://open.spotify.com/album/4Wa2RMBr3l2DzMcH6fIxn8",
+        "total_tracks": 25,
+        "genres": []
+      },
+      {
+        "id": "1byYDoGrZFEItVdcCY8lk3",
+        "title": "طول ما لسه بصحتي ( ركبتهم موديل السنة )",
+        "artist": "مصطفي الجن و هادي الصغير - تيم الابداع",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e023b0cb540452291474e2d4451",
+        "url": "https://open.spotify.com/album/1byYDoGrZFEItVdcCY8lk3",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0D6qgOH8vbHDMOLmt56UCP",
+        "title": "POHMELA",
+        "artist": "KASSU",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c3949e624b53e74b2a6704e1",
+        "url": "https://open.spotify.com/album/0D6qgOH8vbHDMOLmt56UCP",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7BtgGqYZhRfuER1yUhOLE7",
+        "title": "Jólahnakki",
+        "artist": "Maggi Mix",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e02434415adcfa3787ab8c553de",
+        "url": "https://open.spotify.com/album/7BtgGqYZhRfuER1yUhOLE7",
+        "total_tracks": 1,
+        "genres": []
       }
     ],
     "2026-12-26": [
@@ -82037,6 +82191,316 @@
         "release_date": "2026-12-26",
         "image": "https://i.scdn.co/image/ab67616d00001e0202a550c93bc062c620f20629",
         "url": "https://open.spotify.com/album/3HNBfYswqa62EcQXPnvUTv",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7GPdsqrWGj2mVC5BOBxspd",
+        "title": "GIRLJUNK MIXTAPE",
+        "artist": "Doja Cat",
+        "type": "album",
+        "release_date": "2026-12-26",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ffc52bed163ff61b7f7173db",
+        "url": "https://open.spotify.com/album/7GPdsqrWGj2mVC5BOBxspd",
+        "total_tracks": 20,
+        "genres": []
+      },
+      {
+        "id": "5RUAQpk92dWzbe1mX3SXeL",
+        "title": "2026",
+        "artist": "Joshua Baraka",
+        "type": "single",
+        "release_date": "2026-12-26",
+        "image": "https://i.scdn.co/image/ab67616d00001e02125f17898ca2adf16693990c",
+        "url": "https://open.spotify.com/album/5RUAQpk92dWzbe1mX3SXeL",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7H06ftUKt1A5MnW9Jn2pg1",
+        "title": "THE MASKED SINGER VIETNAM 2026, TẬP 13",
+        "artist": "The Masked Singer",
+        "type": "single",
+        "release_date": "2026-12-26",
+        "image": "https://i.scdn.co/image/ab67616d00001e022b3082aad70301846f7101df",
+        "url": "https://open.spotify.com/album/7H06ftUKt1A5MnW9Jn2pg1",
+        "total_tracks": 5,
+        "genres": []
+      },
+      {
+        "id": "4xWnqCBaE58KDYvUsGbb09",
+        "title": "8:08",
+        "artist": "Sobel, Malik Montana, Oskar83",
+        "type": "single",
+        "release_date": "2026-12-26",
+        "image": "https://i.scdn.co/image/ab67616d00001e028504934b0fe3082408d79778",
+        "url": "https://open.spotify.com/album/4xWnqCBaE58KDYvUsGbb09",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7mzIc4Q2Ox1GBSNAggNg4h",
+        "title": "Top Gun x Lego x Supernova (IDJ PEPSI SHOW Live Performance)",
+        "artist": "Relja",
+        "type": "single",
+        "release_date": "2026-12-26",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f5c65ba16b8eb400a6bdad0e",
+        "url": "https://open.spotify.com/album/7mzIc4Q2Ox1GBSNAggNg4h",
+        "total_tracks": 3,
+        "genres": []
+      },
+      {
+        "id": "1kx2LwngU4hKUKKmEwFu2H",
+        "title": "Estelik",
+        "artist": "Kazybek Kuraiysh",
+        "type": "single",
+        "release_date": "2026-12-26",
+        "image": "https://i.scdn.co/image/ab67616d00001e0264ea12e581479ad5c215363e",
+        "url": "https://open.spotify.com/album/1kx2LwngU4hKUKKmEwFu2H",
+        "total_tracks": 3,
+        "genres": []
+      },
+      {
+        "id": "0zetmHlczrbQv4vXIXN8fJ",
+        "title": "Farmor och Fumler",
+        "artist": "Bamse",
+        "type": "album",
+        "release_date": "2026-12-26",
+        "image": "https://i.scdn.co/image/ab67616d00001e0237a184e0ccb261e2de49068e",
+        "url": "https://open.spotify.com/album/0zetmHlczrbQv4vXIXN8fJ",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "2GrJcSHmbVzYbsXxH4XY1G",
+        "title": "Vou Viver",
+        "artist": "Perera DJ, MC Italo, Mc Capelinha",
+        "type": "single",
+        "release_date": "2026-12-26",
+        "image": "https://i.scdn.co/image/ab67616d00001e025b19828a038992bff39ee472",
+        "url": "https://open.spotify.com/album/2GrJcSHmbVzYbsXxH4XY1G",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6QDNjv7owpsMiqt5AWobxf",
+        "title": "NAGLI GLARUSI",
+        "artist": "Shunaka, BEZIM MAN",
+        "type": "album",
+        "release_date": "2026-12-26",
+        "image": "https://i.scdn.co/image/ab67616d00001e02248180103d6702c237a11e03",
+        "url": "https://open.spotify.com/album/6QDNjv7owpsMiqt5AWobxf",
+        "total_tracks": 12,
+        "genres": []
+      },
+      {
+        "id": "3rQbPAYu2sPFl4OGI4t50N",
+        "title": "Only One Stays",
+        "artist": "Darell, Sachin Railhan",
+        "type": "single",
+        "release_date": "2026-12-26",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c7880124a5797b3a16ee0f22",
+        "url": "https://open.spotify.com/album/3rQbPAYu2sPFl4OGI4t50N",
+        "total_tracks": 1,
+        "genres": []
+      }
+    ],
+    "2026-12-27": [
+      {
+        "id": "0u2vbpkamkQ3xsN5BRFZpQ",
+        "title": "The World of MONSTER",
+        "artist": "Vishal Mishra",
+        "type": "single",
+        "release_date": "2026-12-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e020f06fd25eec3265b7088728e",
+        "url": "https://open.spotify.com/album/0u2vbpkamkQ3xsN5BRFZpQ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7sFu05GQACEx86NhQKK2LF",
+        "title": "Alone - in Unity",
+        "artist": "Alan Walker",
+        "type": "single",
+        "release_date": "2026-12-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02359b2f0646076a1733bf7e0f",
+        "url": "https://open.spotify.com/album/7sFu05GQACEx86NhQKK2LF",
+        "total_tracks": 4,
+        "genres": []
+      },
+      {
+        "id": "4I4XCFOeaLLGOdP5TmTdJW",
+        "title": "כל קשר בין המתואר באלבום זה לבין המציאות מקרי בהחלט",
+        "artist": "Omer Adam",
+        "type": "album",
+        "release_date": "2026-12-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bc9d2d2cd4d773819442b94e",
+        "url": "https://open.spotify.com/album/4I4XCFOeaLLGOdP5TmTdJW",
+        "total_tracks": 13,
+        "genres": []
+      },
+      {
+        "id": "2krfelCHFzegTOkVjLujQs",
+        "title": "Dai Dai (feat. Burna Boy) [Spanish Version Rvssian Remix]",
+        "artist": "Shakira, Rvssian",
+        "type": "single",
+        "release_date": "2026-12-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e024c7cbafe2a9420eb83a146bb",
+        "url": "https://open.spotify.com/album/2krfelCHFzegTOkVjLujQs",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5tqUF5nyhg70PGGnNHNAAx",
+        "title": "Libu-Libong Buwan (Uuwian) - Wedding Version",
+        "artist": "Kyle Raphael",
+        "type": "single",
+        "release_date": "2026-12-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02dd53740f9fc9c8d7a9ce1285",
+        "url": "https://open.spotify.com/album/5tqUF5nyhg70PGGnNHNAAx",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2OvhzB2H4tWXXYCj86isxq",
+        "title": "GIFT (Original Television Soundtrack), Pt. 7",
+        "artist": "N.Flying",
+        "type": "single",
+        "release_date": "2026-12-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f65e40aa0e319f50677bdd04",
+        "url": "https://open.spotify.com/album/2OvhzB2H4tWXXYCj86isxq",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "5XrUROMco1bepa6kQskwQO",
+        "title": "ช่างเธอ",
+        "artist": "PORZAX",
+        "type": "single",
+        "release_date": "2026-12-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a89a26dee6bd2ee0c7d8b8a7",
+        "url": "https://open.spotify.com/album/5XrUROMco1bepa6kQskwQO",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5b1daUddheeGyyBOtx8I38",
+        "title": "Kagome, Pt. 2",
+        "artist": "Lo ki",
+        "type": "single",
+        "release_date": "2026-12-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e029cd47b703dcbbd6ecd127b5d",
+        "url": "https://open.spotify.com/album/5b1daUddheeGyyBOtx8I38",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "50QCZdqeMLA8s81FYKkYuU",
+        "title": "Sorry",
+        "artist": "TRADE L, MATTHEW",
+        "type": "single",
+        "release_date": "2026-12-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e8d989323e3f141eab8d25bb",
+        "url": "https://open.spotify.com/album/50QCZdqeMLA8s81FYKkYuU",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "6knpPQzgdQaxj94KYzX5QQ",
+        "title": "Când îmi dai banii înapoi?",
+        "artist": "F.Charm",
+        "type": "single",
+        "release_date": "2026-12-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b867411ea0ac52ea3ff9a92d",
+        "url": "https://open.spotify.com/album/6knpPQzgdQaxj94KYzX5QQ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "71GPKiF8nWlHFA9L39cPco",
+        "title": "M-aș preface",
+        "artist": "Iuly Neamtu",
+        "type": "single",
+        "release_date": "2026-12-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b58ec5a8cd26147db82819d0",
+        "url": "https://open.spotify.com/album/71GPKiF8nWlHFA9L39cPco",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2NYSbPywPlVgzAFINmf2DM",
+        "title": "Cat costa sa iubesti",
+        "artist": "Leo de la Rosiori",
+        "type": "single",
+        "release_date": "2026-12-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f8bb7ef7755901bcac9e33eb",
+        "url": "https://open.spotify.com/album/2NYSbPywPlVgzAFINmf2DM",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3Kjvx22ocADZwbEW3Ky77w",
+        "title": "Do Dil Mil Rahe Hai (Trending Version)",
+        "artist": "Kumar Sanu, Nadeem Shravan, Anand Bakshi",
+        "type": "single",
+        "release_date": "2026-12-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e0275fbacf7675dfa088a6bac85",
+        "url": "https://open.spotify.com/album/3Kjvx22ocADZwbEW3Ky77w",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1MisvSQDcGQL7G6UkePMgG",
+        "title": "Sindssygt År (feat. Benjamin Hav)",
+        "artist": "Tobias Rahim, Benjamin Hav",
+        "type": "single",
+        "release_date": "2026-12-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e027ff3fa0d7f3e761e1536c996",
+        "url": "https://open.spotify.com/album/1MisvSQDcGQL7G6UkePMgG",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6GAKKyOpdJn1uB5jSYLqVh",
+        "title": "Fehér ruha",
+        "artist": "Szalai",
+        "type": "single",
+        "release_date": "2026-12-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e8073bed653f6c03f1fb520a",
+        "url": "https://open.spotify.com/album/6GAKKyOpdJn1uB5jSYLqVh",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1UzCNdK7pH3UIGu2e0zibT",
+        "title": "Gentle Classical for New Years Eve",
+        "artist": "Wolfgang Amadeus Mozart, Johann Sebastian Bach, Camille Saint-Saëns, Pyotr Ilyich Tchaikovsky, Joseph Haydn, Frédéric Chopin, George Frideric Handel",
+        "type": "compilation",
+        "release_date": "2026-12-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d0d5b680c7ef5dfc7248d299",
+        "url": "https://open.spotify.com/album/1UzCNdK7pH3UIGu2e0zibT",
+        "total_tracks": 30,
+        "genres": []
+      },
+      {
+        "id": "2AcT5S3yJieCQTO3cZIF7G",
+        "title": "Воскресенье",
+        "artist": "REBUS",
+        "type": "single",
+        "release_date": "2026-12-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c93513c10dd97f396d9cb4dd",
+        "url": "https://open.spotify.com/album/2AcT5S3yJieCQTO3cZIF7G",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "27xlCkhNTQ1OonFbkA8Nb7",
+        "title": "Long Fuse",
+        "artist": "Darell, Railhan Studios, Sachin Railhan",
+        "type": "single",
+        "release_date": "2026-12-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f495ca0526dd07e73959ad62",
+        "url": "https://open.spotify.com/album/27xlCkhNTQ1OonFbkA8Nb7",
         "total_tracks": 1,
         "genres": []
       }
