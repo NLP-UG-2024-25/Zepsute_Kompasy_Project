@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-27T12:42:51.206Z",
-  "total": 7460,
+  "fetched_at": "2026-12-28T15:39:56.966Z",
+  "total": 7496,
   "by_date": {
     "2026-05-15": [
       {
@@ -78897,6 +78897,17 @@
         "url": "https://open.spotify.com/album/2ay9eYq6jeYv76mGoyw7gA",
         "total_tracks": 21,
         "genres": []
+      },
+      {
+        "id": "5UDCUG3ADIithNd84M96sn",
+        "title": "STRANGER THAN HEAVEN",
+        "artist": "Snoop Dogg, Tori Kelly, Satoshi Fujihara, Ado",
+        "type": "single",
+        "release_date": "2026-12-17",
+        "image": "https://i.scdn.co/image/ab67616d00001e021c6a79bcd5b3b4550726462d",
+        "url": "https://open.spotify.com/album/5UDCUG3ADIithNd84M96sn",
+        "total_tracks": 1,
+        "genres": []
       }
     ],
     "2026-12-18": [
@@ -82501,6 +82512,393 @@
         "release_date": "2026-12-27",
         "image": "https://i.scdn.co/image/ab67616d00001e02f495ca0526dd07e73959ad62",
         "url": "https://open.spotify.com/album/27xlCkhNTQ1OonFbkA8Nb7",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7cUeDGAicMmhObSHu34QcJ",
+        "title": "Wo Ladki - KING Version (From \"KING\")",
+        "artist": "Sachin-Jigar, Anu Malik, Javed Akhtar, Abhijeet",
+        "type": "single",
+        "release_date": "2026-12-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02be5a995526d18827874bbc1e",
+        "url": "https://open.spotify.com/album/7cUeDGAicMmhObSHu34QcJ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2KFh7LIZYI61YTPetjSLfe",
+        "title": "KHO BÁU SAU MỖI ĐƯỜNG LAU (VER.2)",
+        "artist": "Rhymastic, Văn Mai Hương",
+        "type": "single",
+        "release_date": "2026-12-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a6105c6f8aef280b760745e1",
+        "url": "https://open.spotify.com/album/2KFh7LIZYI61YTPetjSLfe",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5x1Kz1izAI2BTmDAUgmk6F",
+        "title": "הכוכב הבא לאירוויזיון 2027 - פרק 16",
+        "artist": "הכוכב הבא",
+        "type": "single",
+        "release_date": "2026-12-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e027fe89a731c9fa59bb331e794",
+        "url": "https://open.spotify.com/album/5x1Kz1izAI2BTmDAUgmk6F",
+        "total_tracks": 5,
+        "genres": []
+      },
+      {
+        "id": "3ghSwORZBUJOGBRUNyzaRg",
+        "title": "كل دا بتاعنا و الباقي تبعنا ( انا عارف انك مش شايفاهم )",
+        "artist": "مصطفي الجن و هادي الصغير - تيم الابداع",
+        "type": "single",
+        "release_date": "2026-12-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e022dfb2a6dd80138c0aa8e2f61",
+        "url": "https://open.spotify.com/album/3ghSwORZBUJOGBRUNyzaRg",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "00P0IP009BHcjcx7F2QZ5V",
+        "title": "Shadow Beats Me",
+        "artist": "Ryytel",
+        "type": "single",
+        "release_date": "2026-12-27",
+        "image": "https://i.scdn.co/image/ab67616d00001e025563c7bf74e40745b86d86bb",
+        "url": "https://open.spotify.com/album/00P0IP009BHcjcx7F2QZ5V",
+        "total_tracks": 1,
+        "genres": []
+      }
+    ],
+    "2026-12-28": [
+      {
+        "id": "5zWsjh2ocbg23GLXTGOC7K",
+        "title": "Ngày Lành Tháng Tốt",
+        "artist": "Jack - J97",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e40ecc21799932963105b559",
+        "url": "https://open.spotify.com/album/5zWsjh2ocbg23GLXTGOC7K",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2dtRO3bMZMEZp9V8oEB9XM",
+        "title": "Quem Perdeu Foi Tu",
+        "artist": "DG e Batidão Stronda, Mari Fernandez, MC Mari, DLIMA7",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ccb034177f8736e6b571aa66",
+        "url": "https://open.spotify.com/album/2dtRO3bMZMEZp9V8oEB9XM",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2EjXDr5YH4sp8HHEVscaTj",
+        "title": "Solo dime",
+        "artist": "Corazón Serrano",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a854e527da6b572ba74e9bcb",
+        "url": "https://open.spotify.com/album/2EjXDr5YH4sp8HHEVscaTj",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2tuF9mJSuNeaMx199WR4qK",
+        "title": "daisuki",
+        "artist": "akkiemi",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e0223d0f0ff0c3d8d9906f4c9a8",
+        "url": "https://open.spotify.com/album/2tuF9mJSuNeaMx199WR4qK",
+        "total_tracks": 4,
+        "genres": []
+      },
+      {
+        "id": "4eUe6L097VAQfiMPeHKW2m",
+        "title": "Me Alucina",
+        "artist": "MC Meno K, Mc Leozin, MC DN, Mc WS",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e838e100e0cb5a7675a655c8",
+        "url": "https://open.spotify.com/album/4eUe6L097VAQfiMPeHKW2m",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1bOcyttXCwqTQQcaLph1wp",
+        "title": "matamo",
+        "artist": "Arthur Nery",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e023badaaeb01fd152c5f66a320",
+        "url": "https://open.spotify.com/album/1bOcyttXCwqTQQcaLph1wp",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2wEC76YS3asctTDebf3OK8",
+        "title": "Phir Aur Kya Chahiye - Synthwave Mix",
+        "artist": "Arijit Singh, Sachin-Jigar, VDJ Fly, Amlan Barua",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e0287a691b2fed31e810f562216",
+        "url": "https://open.spotify.com/album/2wEC76YS3asctTDebf3OK8",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "437R8aUIaCv6AcAd3B0f8q",
+        "title": "Đinh Mùi Có Đôi Mình",
+        "artist": "Hoàng Tôn, Osad, Thái Lê Minh Hiếu",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e0294b99e09d17574c7c10426bf",
+        "url": "https://open.spotify.com/album/437R8aUIaCv6AcAd3B0f8q",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5rvD6hBhTOaMvYyMNoZBlE",
+        "title": "Menor Chefe",
+        "artist": "Mc Paiva ZS, MC Tuto, LeoZera",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e0281ef153273436696025b4047",
+        "url": "https://open.spotify.com/album/5rvD6hBhTOaMvYyMNoZBlE",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6Ccrsr3diHQNgyLnumm8l6",
+        "title": "Signal: Part 2 (Original Television Soundtrack), Pt. 6",
+        "artist": "Roy Kim",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d3e9df6aa2e99d64add471d7",
+        "url": "https://open.spotify.com/album/6Ccrsr3diHQNgyLnumm8l6",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "0cEmII0No1Zg5jU3YFWddp",
+        "title": "Dear",
+        "artist": "PATEKO, SEUNGHOO",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e06f6e1232b87a7ddab871a8",
+        "url": "https://open.spotify.com/album/0cEmII0No1Zg5jU3YFWddp",
+        "total_tracks": 4,
+        "genres": []
+      },
+      {
+        "id": "7nyk3BKiMYL49XuqJyDk6O",
+        "title": "Dior",
+        "artist": "THCF, Mixa Dolar, Struka",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bd1a6ca27cc074adaf9d3732",
+        "url": "https://open.spotify.com/album/7nyk3BKiMYL49XuqJyDk6O",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2lVimdu79oLdGNxXtfORYF",
+        "title": "Power of Love",
+        "artist": "Sammi Cheng",
+        "type": "album",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e027f51df222b1d20362d35f336",
+        "url": "https://open.spotify.com/album/2lVimdu79oLdGNxXtfORYF",
+        "total_tracks": 7,
+        "genres": []
+      },
+      {
+        "id": "5IC9PGOF7lksnpBjVss55k",
+        "title": "Xronia Mou Polla",
+        "artist": "Fy",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ffc007ba173172ddeb33dc30",
+        "url": "https://open.spotify.com/album/5IC9PGOF7lksnpBjVss55k",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3TlC6M0BGcUEM7qSKfZzXo",
+        "title": "BRUJI",
+        "artist": "2soma, Coby",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e020322b68c782db676c1b268aa",
+        "url": "https://open.spotify.com/album/3TlC6M0BGcUEM7qSKfZzXo",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5HqXEBpa0RlMDSlES7ISqG",
+        "title": "PRADA",
+        "artist": "Frxndi, Haquil, Puketondatrack",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e022626c90fdfe5471f263e71e7",
+        "url": "https://open.spotify.com/album/5HqXEBpa0RlMDSlES7ISqG",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3XX2Ipfcc5zkYzPzP8Er5d",
+        "title": "Aaj Mohabbat (VDJ Fly LoFi Mix)",
+        "artist": "Aditya Rikhari, VDJ Fly",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e026f520d566a1a7a988dd3c432",
+        "url": "https://open.spotify.com/album/3XX2Ipfcc5zkYzPzP8Er5d",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0fPYRz6n9uLbDf6wkBjvcn",
+        "title": "YEEZY FREESTYLE",
+        "artist": "NANE",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e028b6fbd1eb6403ee94a75e09a",
+        "url": "https://open.spotify.com/album/0fPYRz6n9uLbDf6wkBjvcn",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6NtLFnxQ8b8eomjm8c9isQ",
+        "title": "Hai Kai",
+        "artist": "Yiannis Kotsiras, Miltos Pashalidis, Alkis Alkaios, Dimitris Karras",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02964425d96295665a1a7933e7",
+        "url": "https://open.spotify.com/album/6NtLFnxQ8b8eomjm8c9isQ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "69551nzmp1lhtftlcMz7wz",
+        "title": "Volumen 14",
+        "artist": "Taanga Producciones, DJ Matías Diaz",
+        "type": "album",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e0262759e53db57d0a3f3188fb6",
+        "url": "https://open.spotify.com/album/69551nzmp1lhtftlcMz7wz",
+        "total_tracks": 20,
+        "genres": []
+      },
+      {
+        "id": "5ciPGoa8crBFK1YWrQM7Fe",
+        "title": "It's Beginning To Look A Lot Like Christmas - uit Liefde Voor Muziek",
+        "artist": "Jan Smit",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e0206ab44c2913afea4ed3f3031",
+        "url": "https://open.spotify.com/album/5ciPGoa8crBFK1YWrQM7Fe",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "77RzVGuDTpoq3iu0sDJ8y9",
+        "title": "Das Fischernetz",
+        "artist": "Sherlock Holmes, Die Holmes-Akten",
+        "type": "album",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e021861cf5477ca39a98ec7dade",
+        "url": "https://open.spotify.com/album/77RzVGuDTpoq3iu0sDJ8y9",
+        "total_tracks": 17,
+        "genres": []
+      },
+      {
+        "id": "4RuUkFWfO4DxmzHcWIOXnc",
+        "title": "Friend Like This",
+        "artist": "Darell, Paras Midha",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02248b03d71ef935a4ec636fc4",
+        "url": "https://open.spotify.com/album/4RuUkFWfO4DxmzHcWIOXnc",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "62NXe9EUHmvADvHlMIuas7",
+        "title": "Kitni Hasrat Hai Humein (Trending Version)",
+        "artist": "Kumar Sanu, Sadhana Sargam, Nadeem Shravan, Sameer Anjaan",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e025759faa44531ecd7185c3d40",
+        "url": "https://open.spotify.com/album/62NXe9EUHmvADvHlMIuas7",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0n4t0CUzoS3i63QGDJCixk",
+        "title": "Tumhen Dillagi Bhool Jani Padegi",
+        "artist": "Nusrat Fateh Ali Khan",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c8b49a5182bc8be12f5c7092",
+        "url": "https://open.spotify.com/album/0n4t0CUzoS3i63QGDJCixk",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0KOnF3lfBO5cM1YjeLsGsT",
+        "title": "Peer Ba Kamar Me",
+        "artist": "Shilpi Raj",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02697cf56dd18b362e3740e036",
+        "url": "https://open.spotify.com/album/0KOnF3lfBO5cM1YjeLsGsT",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4DylWTSxyzqz8sre5DYOTk",
+        "title": "Pati Ke Sampati",
+        "artist": "Shilpi Raj",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e0204bdae77917d3fdb31b9b347",
+        "url": "https://open.spotify.com/album/4DylWTSxyzqz8sre5DYOTk",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "74wxu4RifmCCtJ2jfojlLO",
+        "title": "Toc Toc Quem é",
+        "artist": "FreesTyle Sounds, DJ BIELL DN, Mc Brunin JP, Dj careca",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fea30ff9e5e1b8ee6ea703af",
+        "url": "https://open.spotify.com/album/74wxu4RifmCCtJ2jfojlLO",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3YVpspqnfvcIx4jXgXi7kZ",
+        "title": "After The Fire",
+        "artist": "Muribern",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b3d56cf30a06d55cbd3045ce",
+        "url": "https://open.spotify.com/album/3YVpspqnfvcIx4jXgXi7kZ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "139UOpPxK4l2n1iVtmtkfL",
+        "title": "Eliisabeth",
+        "artist": "KASSU",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02556a12c5c9b6270545b1311c",
+        "url": "https://open.spotify.com/album/139UOpPxK4l2n1iVtmtkfL",
         "total_tracks": 1,
         "genres": []
       }
