@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-28T15:39:56.966Z",
-  "total": 7496,
+  "fetched_at": "2026-12-29T14:36:48.718Z",
+  "total": 7531,
   "by_date": {
     "2026-05-15": [
       {
@@ -82899,6 +82899,393 @@
         "release_date": "2026-12-28",
         "image": "https://i.scdn.co/image/ab67616d00001e02556a12c5c9b6270545b1311c",
         "url": "https://open.spotify.com/album/139UOpPxK4l2n1iVtmtkfL",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0EvX1h87tegTqIGPb8KLgD",
+        "title": "Betterdayz",
+        "artist": "Pashanim",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e026a7c05a955f412e049d47103",
+        "url": "https://open.spotify.com/album/0EvX1h87tegTqIGPb8KLgD",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "1baZZNLqFvfeaPDp7SWEcU",
+        "title": "Sahiba",
+        "artist": "Jubin Nautiyal",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fb34b96e2b68ba4f23e32675",
+        "url": "https://open.spotify.com/album/1baZZNLqFvfeaPDp7SWEcU",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7oreMiAFqY7rPZYQbhjJWx",
+        "title": "Resenha Que Faltava",
+        "artist": "MC Ryan SP, Nego Trufa, MC Fioti, Mc Delux",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e027fe94fa271af0464fbb9627c",
+        "url": "https://open.spotify.com/album/7oreMiAFqY7rPZYQbhjJWx",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2oUAeLgZELywkvw6InsiVq",
+        "title": "Beny W Benek",
+        "artist": "Tommyy",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e0276709a93040752b3cf18c703",
+        "url": "https://open.spotify.com/album/2oUAeLgZELywkvw6InsiVq",
+        "total_tracks": 4,
+        "genres": []
+      },
+      {
+        "id": "5fG34Z3DFF0ewI6pWkPAN4",
+        "title": "حضور وكاريزما",
+        "artist": "حمو المرشدي",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a9ba7db92d3cfdc4bd2ed906",
+        "url": "https://open.spotify.com/album/5fG34Z3DFF0ewI6pWkPAN4",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6AP8c6jfhm98xTBFsATSPG",
+        "title": "Tiene Espinas El Rosal",
+        "artist": "Qmbia Juan, Grupo Oasis de Villarrica",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e029922b7263a5e86873b8352e3",
+        "url": "https://open.spotify.com/album/6AP8c6jfhm98xTBFsATSPG",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7ro0uXhKitzDoDa2i3TrVR",
+        "title": "الشارع بالدكاكين ( مانجايه بلدي 2 )",
+        "artist": "Essam Sasa",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d382ae7b9ea58cb7b5b014fd",
+        "url": "https://open.spotify.com/album/7ro0uXhKitzDoDa2i3TrVR",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2ZqE0kvmCM9DJ5gqjfKv9g",
+        "title": "888",
+        "artist": "Kira7",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bd36669993077f7c1f4cb477",
+        "url": "https://open.spotify.com/album/2ZqE0kvmCM9DJ5gqjfKv9g",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "70h6pOXcjl7T6NQq1QtJBw",
+        "title": "Like like",
+        "artist": "El Yeyo PP",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e020c05c87ec9c84f64cf15ed95",
+        "url": "https://open.spotify.com/album/70h6pOXcjl7T6NQq1QtJBw",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2N5sassVgxyZAFSJDYzI2B",
+        "title": "הכוכב הבא לאירוויזיון 2027 - פרק 17",
+        "artist": "הכוכב הבא",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e97aa7da9963f3b251c81c43",
+        "url": "https://open.spotify.com/album/2N5sassVgxyZAFSJDYzI2B",
+        "total_tracks": 8,
+        "genres": []
+      },
+      {
+        "id": "5hjK94pPme0gTXB5hq1dyb",
+        "title": "تمنيت نودر لاميموار",
+        "artist": "Abdou Gambetta",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e0249c5dbf0e22d94fef4ea3c2e",
+        "url": "https://open.spotify.com/album/5hjK94pPme0gTXB5hq1dyb",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3W05Ow4XVBoadDiTMlPkzf",
+        "title": "Normally",
+        "artist": "Adekunle Gold",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e025044073d75766d105ceaaa6e",
+        "url": "https://open.spotify.com/album/3W05Ow4XVBoadDiTMlPkzf",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6aDxlCQowZKVKYOytmNWc7",
+        "title": "Nois é Chefe",
+        "artist": "DJ Oreia, Mc DR, Mc Neguinho PRT",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e024ac3f2fd57ec9fa277c4d0cc",
+        "url": "https://open.spotify.com/album/6aDxlCQowZKVKYOytmNWc7",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "59ToXJXUJkPqZHvFmekqLS",
+        "title": "Ya Kolyom Talfatli Hata Dahka rahatli",
+        "artist": "Cheb Amine Tigre",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d8eed7d2253a68c03bdee565",
+        "url": "https://open.spotify.com/album/59ToXJXUJkPqZHvFmekqLS",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6ch5fYZnH28PipLtvRIRyk",
+        "title": "DADDY",
+        "artist": "Kotenceto",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e022439818b9250aab6b96e42fb",
+        "url": "https://open.spotify.com/album/6ch5fYZnH28PipLtvRIRyk",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0oxJ0uVX4aJB7l8TnHvdlS",
+        "title": "Yaad-E-Nabi",
+        "artist": "Nusrat Fateh Ali Khan",
+        "type": "album",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e021f53820cd2171349ec676710",
+        "url": "https://open.spotify.com/album/0oxJ0uVX4aJB7l8TnHvdlS",
+        "total_tracks": 3,
+        "genres": []
+      },
+      {
+        "id": "3by260M09wP7gTu1y42600",
+        "title": "Clasa a 9-a",
+        "artist": "Alex Botea",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e026e24467c5164833d65cb1276",
+        "url": "https://open.spotify.com/album/3by260M09wP7gTu1y42600",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3VYh3w4RCYIupGXsETCKr4",
+        "title": "ŽENK PIRMĄ ŽINGSNĮ",
+        "artist": "Aistè",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fa91d49205317e11340f0c62",
+        "url": "https://open.spotify.com/album/3VYh3w4RCYIupGXsETCKr4",
+        "total_tracks": 1,
+        "genres": []
+      }
+    ],
+    "2026-12-29": [
+      {
+        "id": "5apspe4HvXIaX094tAh2tM",
+        "title": "her (from her pov) (feat. salem ilese & Taylor Felt)",
+        "artist": "JVKE, salem ilese, Taylor Felt",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e026c2b61b9f089de0090b92071",
+        "url": "https://open.spotify.com/album/5apspe4HvXIaX094tAh2tM",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0p3Qyppbhq22uJAqXZw7eG",
+        "title": "Resenha 085, Vol. 2",
+        "artist": "DG e Batidão Stronda, Mc Livinho, Gaab, MC Jvila",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e0260cf769438751555888c2cdb",
+        "url": "https://open.spotify.com/album/0p3Qyppbhq22uJAqXZw7eG",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4uaBZkpVNohLOTw1r7xI5E",
+        "title": "TRENDING LOVE DUETS",
+        "artist": "Gopi Sundar, M. Jayachandran",
+        "type": "album",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fcc293d26927cc1fb022d929",
+        "url": "https://open.spotify.com/album/4uaBZkpVNohLOTw1r7xI5E",
+        "total_tracks": 7,
+        "genres": []
+      },
+      {
+        "id": "7H5FBJyyJTAZydTuTV7S8o",
+        "title": "Salooq (Trending Version)",
+        "artist": "B Praak, Jaani",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e4ac32f2146d8a8dc601ccd5",
+        "url": "https://open.spotify.com/album/7H5FBJyyJTAZydTuTV7S8o",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6YG3BHAFRNRUcBZegLWjU3",
+        "title": "Mi Playlist Favorita",
+        "artist": "The La Planta, Lucas Sugo",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d1646c6d1a883074ef523cb0",
+        "url": "https://open.spotify.com/album/6YG3BHAFRNRUcBZegLWjU3",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1Xbjfo8oC2LySoD1sFNA8a",
+        "title": "Vem Dar pra Mim",
+        "artist": "MC PH, Aaron Modesto, Mukab, DJ Hyago",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e0276c47d65e7dd20d8bd769dc7",
+        "url": "https://open.spotify.com/album/1Xbjfo8oC2LySoD1sFNA8a",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2NBrC08fF6UrVSubJofM2F",
+        "title": "Музика (Live at the National Opera of Ukraine, Kyiv, 2025)",
+        "artist": "MONATIK",
+        "type": "album",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e025b1d6aeb403d47f14f79aaee",
+        "url": "https://open.spotify.com/album/2NBrC08fF6UrVSubJofM2F",
+        "total_tracks": 35,
+        "genres": []
+      },
+      {
+        "id": "4RZY79s5b3kZmEusTRe9V4",
+        "title": "Achhe Lagte Ho (Feat. Kala Dighal, Ishita Malik)",
+        "artist": "Shiva Choudhary, Kala Dighal, Ishita Malik",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e022617aacedaf13387af40b76d",
+        "url": "https://open.spotify.com/album/4RZY79s5b3kZmEusTRe9V4",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5Ai9sSc1IaAaD59WIVtMxI",
+        "title": "Яблуні",
+        "artist": "100лиця",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e020ceaea684b421e4e77745079",
+        "url": "https://open.spotify.com/album/5Ai9sSc1IaAaD59WIVtMxI",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5hScsSMPl3S69TdtdJal69",
+        "title": "Tipo Sou Seketxe",
+        "artist": "Menor MC, Altifridi, Gree Cassua, DJ Di Marques",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e0206d3340432376f3d25c5a302",
+        "url": "https://open.spotify.com/album/5hScsSMPl3S69TdtdJal69",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5eZOV91SrjIo54wvTcdjPu",
+        "title": "Melhor Fase",
+        "artist": "Perera DJ, MC Joãozinho VT",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e022fa100815e43bb6df5fca34c",
+        "url": "https://open.spotify.com/album/5eZOV91SrjIo54wvTcdjPu",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7yVCizrBOloG0ujAYusBlI",
+        "title": "Egyke",
+        "artist": "Pogány Induló",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02cc72e1d966ed4b40ce60bcfe",
+        "url": "https://open.spotify.com/album/7yVCizrBOloG0ujAYusBlI",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4rHvmYsA1tcW9CV1iE70r2",
+        "title": "Vamo Imaginando",
+        "artist": "DJ BOY, MC Cebezinho",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e43e4f2c74650331400054af",
+        "url": "https://open.spotify.com/album/4rHvmYsA1tcW9CV1iE70r2",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7LLsQLSEZxD4TbUATbyylh",
+        "title": "Do rána bieleho",
+        "artist": "Kali",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a7e0a366a281afb6a77a55f1",
+        "url": "https://open.spotify.com/album/7LLsQLSEZxD4TbUATbyylh",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2VhbXKd21ts4iwoVUh8Bg2",
+        "title": "Zakham Pe Zakham",
+        "artist": "Nusrat Fateh Ali Khan",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ea975ef0498494cc21be2659",
+        "url": "https://open.spotify.com/album/2VhbXKd21ts4iwoVUh8Bg2",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1moCLaCfRPQ31y09j4KiE7",
+        "title": "Porch Light",
+        "artist": "Darell, Railhan Studios, Sachin Railhan",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e028444925c4510b11645920ecf",
+        "url": "https://open.spotify.com/album/1moCLaCfRPQ31y09j4KiE7",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7jVbbEkat5X4VvyizVezuP",
+        "title": "Andaaz E Karam (2 AM Version)",
+        "artist": "Nusrat Fateh Ali Khan, Moin",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e0222405c12568df447aa06222f",
+        "url": "https://open.spotify.com/album/7jVbbEkat5X4VvyizVezuP",
         "total_tracks": 1,
         "genres": []
       }
