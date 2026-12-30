@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-29T14:36:48.718Z",
-  "total": 7531,
+  "fetched_at": "2026-12-30T13:43:04.391Z",
+  "total": 7549,
   "by_date": {
     "2026-05-15": [
       {
@@ -76927,6 +76927,17 @@
         "url": "https://open.spotify.com/album/2qVMVPIqIf39mP2tVlPAUa",
         "total_tracks": 26,
         "genres": []
+      },
+      {
+        "id": "1MNSYQqnWm9GEQ9UFNu0mQ",
+        "title": "4EVA",
+        "artist": "JAYE",
+        "type": "single",
+        "release_date": "2026-12-11",
+        "image": "https://i.scdn.co/image/ab67616d00001e02b465e465a9447d1e42207e07",
+        "url": "https://open.spotify.com/album/1MNSYQqnWm9GEQ9UFNu0mQ",
+        "total_tracks": 1,
+        "genres": []
       }
     ],
     "2026-12-12": [
@@ -83099,6 +83110,17 @@
         "url": "https://open.spotify.com/album/3VYh3w4RCYIupGXsETCKr4",
         "total_tracks": 1,
         "genres": []
+      },
+      {
+        "id": "6frJIvAGjMNKXDiXGseGCj",
+        "title": "نبغيك ونموت عليك",
+        "artist": "Cheb Nassim",
+        "type": "single",
+        "release_date": "2026-12-28",
+        "image": "https://i.scdn.co/image/ab67616d00001e02382e37e4407cb41c8e5f44c1",
+        "url": "https://open.spotify.com/album/6frJIvAGjMNKXDiXGseGCj",
+        "total_tracks": 1,
+        "genres": []
       }
     ],
     "2026-12-29": [
@@ -83286,6 +83308,184 @@
         "release_date": "2026-12-29",
         "image": "https://i.scdn.co/image/ab67616d00001e0222405c12568df447aa06222f",
         "url": "https://open.spotify.com/album/7jVbbEkat5X4VvyizVezuP",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2XwR634h3xTpXbqDfTbbiW",
+        "title": "Anti Social Cool Kid 2",
+        "artist": "Beny Jr",
+        "type": "album",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fc9bbb48975ac220fc11ea05",
+        "url": "https://open.spotify.com/album/2XwR634h3xTpXbqDfTbbiW",
+        "total_tracks": 13,
+        "genres": []
+      },
+      {
+        "id": "7eCEROaTmt9g2AWXtWWNNQ",
+        "title": "I'd Rather Die (ft. Janine Berdin)",
+        "artist": "Zack Tabudlo, Janine Berdin",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e023c1f2066a5141eacd202a2ed",
+        "url": "https://open.spotify.com/album/7eCEROaTmt9g2AWXtWWNNQ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5HN1xyurlUYyL4Y4dGiiz9",
+        "title": "كله فركش كله يكن",
+        "artist": "Ahmed Moza, حاتم المصري",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bfc86f45c08ea1b4f52e38fa",
+        "url": "https://open.spotify.com/album/5HN1xyurlUYyL4Y4dGiiz9",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6QXk7ftN3enc8ULqdeYPbD",
+        "title": "كلو يابا عارف تمامو والخايب وقع كلامو",
+        "artist": "Karim Cristiano",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e024cfceda6d14a1fd35230bb11",
+        "url": "https://open.spotify.com/album/6QXk7ftN3enc8ULqdeYPbD",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "37K6RZXCw9NFF4R4Kwx7ce",
+        "title": "LA VIDA LOCA",
+        "artist": "BELANO, MAXI",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e022150fa5a16cf99f63c6f297f",
+        "url": "https://open.spotify.com/album/37K6RZXCw9NFF4R4Kwx7ce",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2FGm2FwTqQMnsb4fQLUufm",
+        "title": "Pelukan Nada",
+        "artist": "Dato' Sri Siti Nurhaliza",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02458253d87468868249eece3a",
+        "url": "https://open.spotify.com/album/2FGm2FwTqQMnsb4fQLUufm",
+        "total_tracks": 5,
+        "genres": []
+      }
+    ],
+    "2026-12-30": [
+      {
+        "id": "5EToK7CNxl5CayNsJeU0fe",
+        "title": "03",
+        "artist": "Gareth.T",
+        "type": "album",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c9c2f473d759f9ee86b5eb02",
+        "url": "https://open.spotify.com/album/5EToK7CNxl5CayNsJeU0fe",
+        "total_tracks": 13,
+        "genres": []
+      },
+      {
+        "id": "5x7vfGdegh2GAAEMPNauSP",
+        "title": "2026 Monthly Yoon December - Good Morning Sun",
+        "artist": "Yoon Jong Shin",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02721433e0fd1c14ceb898d3ff",
+        "url": "https://open.spotify.com/album/5x7vfGdegh2GAAEMPNauSP",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6ejLDVfpIoPgeajGiR5Dhz",
+        "title": "Biết Ơn Vẫn Tin Vào Mình",
+        "artist": "Hà An Huy, 30 Pictures",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e026db0db418b68d45b52527ea8",
+        "url": "https://open.spotify.com/album/6ejLDVfpIoPgeajGiR5Dhz",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "48ucR3fGh4C4qZvciQTD7F",
+        "title": "Plead the Fifth",
+        "artist": "HOMIES",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e0290eb2b0969177e8e81867533",
+        "url": "https://open.spotify.com/album/48ucR3fGh4C4qZvciQTD7F",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3PJZWhUFVLSP2EwTKxyJiu",
+        "title": "Vagabond (Remix)",
+        "artist": "Luis Gabriel, Electric Quartz",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02124281576c86c352d723028d",
+        "url": "https://open.spotify.com/album/3PJZWhUFVLSP2EwTKxyJiu",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5VT65btQeeSAeCmFGkuNTY",
+        "title": "Het is Winter Bibber Bibber",
+        "artist": "Juf Roos",
+        "type": "album",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e0211678e3e6aec118608588ecf",
+        "url": "https://open.spotify.com/album/5VT65btQeeSAeCmFGkuNTY",
+        "total_tracks": 16,
+        "genres": []
+      },
+      {
+        "id": "1m5s7uX3ryk095J4KXYIvw",
+        "title": "Gezellige Kinderliedjes voor thuis",
+        "artist": "Alles Kids, Kinderliedjes Om Mee Te Zingen, Liedjes voor kinderen",
+        "type": "album",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e0283d8821a18d661bc196175b3",
+        "url": "https://open.spotify.com/album/1m5s7uX3ryk095J4KXYIvw",
+        "total_tracks": 15,
+        "genres": []
+      },
+      {
+        "id": "0pO127GdrPkKt2o3a3dA5s",
+        "title": "Impreza u Anki",
+        "artist": "Białas, Lanek",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e0277035ef1af700603ae8f170b",
+        "url": "https://open.spotify.com/album/0pO127GdrPkKt2o3a3dA5s",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3zsGxztQYOtNnROzUclSft",
+        "title": "Kamariya Dukhawe La Piya",
+        "artist": "Shilpi Raj, Sultan Ansari",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02fb1180baed976724a862b868",
+        "url": "https://open.spotify.com/album/3zsGxztQYOtNnROzUclSft",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6Ut2x1T3WVRSvqLxe3ZH8v",
+        "title": "Kas Täna Öösel Võib",
+        "artist": "Virge",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02771c7fb68e737b72b1dd7e6f",
+        "url": "https://open.spotify.com/album/6Ut2x1T3WVRSvqLxe3ZH8v",
         "total_tracks": 1,
         "genres": []
       }
