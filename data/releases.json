@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-30T13:43:04.391Z",
-  "total": 7549,
+  "fetched_at": "2026-12-31T13:56:08.416Z",
+  "total": 7607,
   "by_date": {
     "2026-05-15": [
       {
@@ -80157,6 +80157,17 @@
         "url": "https://open.spotify.com/album/688nV3zgrjaVywJX8exktQ",
         "total_tracks": 1,
         "genres": []
+      },
+      {
+        "id": "3xZq0sG5X4qQqokVw7xeVT",
+        "title": "Go Your Own Way / Silver Springs",
+        "artist": "Fleetwood Mac",
+        "type": "single",
+        "release_date": "2026-12-20",
+        "image": "https://i.scdn.co/image/ab67616d00001e02416ba6b63ba37f2b0a705ec5",
+        "url": "https://open.spotify.com/album/3xZq0sG5X4qQqokVw7xeVT",
+        "total_tracks": 2,
+        "genres": []
       }
     ],
     "2026-12-21": [
@@ -82202,6 +82213,17 @@
         "url": "https://open.spotify.com/album/7BtgGqYZhRfuER1yUhOLE7",
         "total_tracks": 1,
         "genres": []
+      },
+      {
+        "id": "7EYYGvcizqFVtkIDX5A3mK",
+        "title": "nari",
+        "artist": "2ico",
+        "type": "single",
+        "release_date": "2026-12-25",
+        "image": "https://i.scdn.co/image/ab67616d00001e02caa6eafac5d0436a3625289b",
+        "url": "https://open.spotify.com/album/7EYYGvcizqFVtkIDX5A3mK",
+        "total_tracks": 1,
+        "genres": []
       }
     ],
     "2026-12-26": [
@@ -83376,6 +83398,105 @@
         "url": "https://open.spotify.com/album/2FGm2FwTqQMnsb4fQLUufm",
         "total_tracks": 5,
         "genres": []
+      },
+      {
+        "id": "1xJtEBPcKxCD9WY4an8V2s",
+        "title": "Aakasamlo Oka Tara OST SIDE A",
+        "artist": "G. V. Prakash",
+        "type": "album",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ab0b60e2d39c6245cb66306e",
+        "url": "https://open.spotify.com/album/1xJtEBPcKxCD9WY4an8V2s",
+        "total_tracks": 23,
+        "genres": []
+      },
+      {
+        "id": "7izTa7avMNSXEbU8vj4Kbp",
+        "title": "Tropa da Contada Bruta",
+        "artist": "DJ Oreia, Mc Bruninho da Praia, Mc Piedro",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e021a0cdf83c2ca93ab74a5c7c5",
+        "url": "https://open.spotify.com/album/7izTa7avMNSXEbU8vj4Kbp",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4UvIdxyzjZDblFeo35CnJk",
+        "title": "Angel",
+        "artist": "Didine Canon 16",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02cc3ba448a109a63dc57341b9",
+        "url": "https://open.spotify.com/album/4UvIdxyzjZDblFeo35CnJk",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7qTXhgqWWBBS7FLGDwyofF",
+        "title": "הכוכב הבא לאירוויזיון 2027 - פרק 18",
+        "artist": "הכוכב הבא",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02530915cc3afe2b4fa9e4335b",
+        "url": "https://open.spotify.com/album/7qTXhgqWWBBS7FLGDwyofF",
+        "total_tracks": 8,
+        "genres": []
+      },
+      {
+        "id": "47N4PmvHYik1xZBUYh1fDQ",
+        "title": "搖滾聖徒",
+        "artist": "Jay Chou, Hosea, 柯有倫, Gary Yang",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e0234ac0ea51f72a69a4b1013ed",
+        "url": "https://open.spotify.com/album/47N4PmvHYik1xZBUYh1fDQ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6SDqrZTqprx05cmceYRVNF",
+        "title": "ياطير",
+        "artist": "خالد ال بريك",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02022a1c8f6b13a63ee80d334b",
+        "url": "https://open.spotify.com/album/6SDqrZTqprx05cmceYRVNF",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6pT8ri3eekL6F5juxbTyx3",
+        "title": "A SonTea",
+        "artist": "Virusi Mbaya",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e1434be1df3d47d161d722d2",
+        "url": "https://open.spotify.com/album/6pT8ri3eekL6F5juxbTyx3",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1A932KoFskwx9wzBJn0xty",
+        "title": "Ce bine-mi pare",
+        "artist": "Cristi Mega",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e0217538e102bcd41cb63a99e62",
+        "url": "https://open.spotify.com/album/1A932KoFskwx9wzBJn0xty",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "18iAxrutRuTIHDlViTE2Oo",
+        "title": "Sahranin (Too Early) - سهرانين (Too Early)",
+        "artist": "Mahmoud El Leithy, Felukah, Mohab Sammy, MS Production",
+        "type": "single",
+        "release_date": "2026-12-29",
+        "image": "https://i.scdn.co/image/ab67616d00001e029eb6b86591b87efda3d512cf",
+        "url": "https://open.spotify.com/album/18iAxrutRuTIHDlViTE2Oo",
+        "total_tracks": 1,
+        "genres": []
       }
     ],
     "2026-12-30": [
@@ -83486,6 +83607,525 @@
         "release_date": "2026-12-30",
         "image": "https://i.scdn.co/image/ab67616d00001e02771c7fb68e737b72b1dd7e6f",
         "url": "https://open.spotify.com/album/6Ut2x1T3WVRSvqLxe3ZH8v",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7Mnjjnf2I5KvNKukePLT87",
+        "title": "Rehja Re 2.0 (From \"Golmaal 5\")",
+        "artist": "Vishal-Shekhar, Tanishk Bagchi, Javed Ali, Kumaar",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e026f3a413f51d9c013a74d127b",
+        "url": "https://open.spotify.com/album/7Mnjjnf2I5KvNKukePLT87",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2VAK8HSsB0kviMjNhZbgsU",
+        "title": "Prince Theme (From \"KING\")",
+        "artist": "Anirudh Ravichander, Heisenberg",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e0280a29c925d5d43307950bc35",
+        "url": "https://open.spotify.com/album/2VAK8HSsB0kviMjNhZbgsU",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0Y9Wg35wvkkV69RqBWmRqc",
+        "title": "SO WHAT Eclipsa Audio",
+        "artist": "Guru Randhawa, Kiran Bajwa, Rony Ajnali, Shevv",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e022b74a4c1b067bfd8ca1e9c28",
+        "url": "https://open.spotify.com/album/0Y9Wg35wvkkV69RqBWmRqc",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6w2q2i7npovG0r4tGgQlIS",
+        "title": "Housewife (Peggy Gou Remix)",
+        "artist": "Tate McRae",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e024ffd5234e39da75c40f36235",
+        "url": "https://open.spotify.com/album/6w2q2i7npovG0r4tGgQlIS",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6X5G0Ffck0W8zHaIt4dY1B",
+        "title": "201",
+        "artist": "RDB",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a179e19424a6db9efe824f3a",
+        "url": "https://open.spotify.com/album/6X5G0Ffck0W8zHaIt4dY1B",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1WU6Dqvmr07BzMPXZHZKZe",
+        "title": "Iluminará / Y Ahora Te Vas (Arena Buenos Aires 2026)",
+        "artist": "La K'onga, El Mago Y La Nueva",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02f34aded1f694593760de0703",
+        "url": "https://open.spotify.com/album/1WU6Dqvmr07BzMPXZHZKZe",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5cCj2WlXdlGs4zZ7QOw4zI",
+        "title": "Inquebrantable",
+        "artist": "Ulises Bueno",
+        "type": "album",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02af6118277699337ef27d9be2",
+        "url": "https://open.spotify.com/album/5cCj2WlXdlGs4zZ7QOw4zI",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "4y04c9fjnKIRhVjHLfWv2C",
+        "title": "Roses",
+        "artist": "Mc Artisan",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e029894999ee5214484fa647b55",
+        "url": "https://open.spotify.com/album/4y04c9fjnKIRhVjHLfWv2C",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2Ax5uWtv4b8YMli3m7F5Gf",
+        "title": "Fé e Oração",
+        "artist": "Acertei, Duda Estrela, Pedrinho Z, YUDI",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02c77305fe5867170eca96e6fa",
+        "url": "https://open.spotify.com/album/2Ax5uWtv4b8YMli3m7F5Gf",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2ESA1A7us88WYm2BxD6ffT",
+        "title": "Tiki Taka 2",
+        "artist": "MADATORRICELLI, Printu de la Cluj",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e025d5f79a10e3dc928535fbe1e",
+        "url": "https://open.spotify.com/album/2ESA1A7us88WYm2BxD6ffT",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1Si2jCit2BW5Eiv5JyS2NJ",
+        "title": "Enganchado Campero Suavecito / Me Emborrachare",
+        "artist": "Soy tu Sol",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e0200057459541a0d01a4890167",
+        "url": "https://open.spotify.com/album/1Si2jCit2BW5Eiv5JyS2NJ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2yad6YILIO2iV0qtHOLArH",
+        "title": "Ciumidesc",
+        "artist": "Florin Cercel",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e022878baf6264a964401730dfa",
+        "url": "https://open.spotify.com/album/2yad6YILIO2iV0qtHOLArH",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6dfHguzBJqfipTWs8FimuO",
+        "title": "Surguja Ke Sanki",
+        "artist": "Shilpi Raj, Deepu, Chhotu Rawat, Rajnish Choubey",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e029ce67d3a74960464c72d1581",
+        "url": "https://open.spotify.com/album/6dfHguzBJqfipTWs8FimuO",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "46YOLPfAPy72vH20pRspza",
+        "title": "HOOD BASS",
+        "artist": "Zayo, RICO",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e0229f1817ee9393be741f15bcf",
+        "url": "https://open.spotify.com/album/46YOLPfAPy72vH20pRspza",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4SPHnJ1KFc4xQM7HBji2xV",
+        "title": "РЕП ДЕНЬ 4",
+        "artist": "NORD DIVISION",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e026ad6f4feb7d11fe0648f0145",
+        "url": "https://open.spotify.com/album/4SPHnJ1KFc4xQM7HBji2xV",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1xjFdmZEIGa2mkhHlzDAIY",
+        "title": "結び (From THE FIRST TAKE)",
+        "artist": "Ayumu Imazu",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d78bc112c7846503c82eb861",
+        "url": "https://open.spotify.com/album/1xjFdmZEIGa2mkhHlzDAIY",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5lKUtK65A7KDt8k0JtGJcK",
+        "title": "Obsessed (From THE FIRST TAKE)",
+        "artist": "Ayumu Imazu",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e0227dea10cf81e0ac9eddd9252",
+        "url": "https://open.spotify.com/album/5lKUtK65A7KDt8k0JtGJcK",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "30At7DjHAmboPNhVNoBWDg",
+        "title": "S OSZTÁLY",
+        "artist": "Lacika",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e0201d642a78fdc45188eb01b53",
+        "url": "https://open.spotify.com/album/30At7DjHAmboPNhVNoBWDg",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2qBLqfC6oZtCkB6OIwD8ob",
+        "title": "South West North East (Spijt Komt Later)",
+        "artist": "Isabèl Usher, Armin van Buuren, EV",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e0289e94d5bbde71c78f1a17d65",
+        "url": "https://open.spotify.com/album/2qBLqfC6oZtCkB6OIwD8ob",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "4WtW7XKsKtqkckkSrII7po",
+        "title": "South West North East (Spijt Komt Later)",
+        "artist": "Isabèl Usher, Armin van Buuren, EV",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e020d014d6fa7fbccac73a86215",
+        "url": "https://open.spotify.com/album/4WtW7XKsKtqkckkSrII7po",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "0TTj5E99r1c9Xkzb9TkS3h",
+        "title": "DANSIÐI KIDZ",
+        "artist": "Krakkaskaup RÚV",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02600e1a545e710f42663341bf",
+        "url": "https://open.spotify.com/album/0TTj5E99r1c9Xkzb9TkS3h",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0QKfNJFPfvoaDknCGB3bkR",
+        "title": "ÞAÐ SEM ÉG SPÁI",
+        "artist": "Krakkaskaup RÚV, VÆB, YUNGAMLI, SVARTI",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02dd789e873cf630eb59e91b02",
+        "url": "https://open.spotify.com/album/0QKfNJFPfvoaDknCGB3bkR",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "18ZKN2ljyQ8IeKDhbHlzY8",
+        "title": "STJÖRNU SÆVAR",
+        "artist": "Krakkaskaup RÚV",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e02ebf28e3d04f0698f171048dc",
+        "url": "https://open.spotify.com/album/18ZKN2ljyQ8IeKDhbHlzY8",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4ega7tKBRLOqtIVjUqXLS1",
+        "title": "Tālu prom",
+        "artist": "Riga Reggae",
+        "type": "single",
+        "release_date": "2026-12-30",
+        "image": "https://i.scdn.co/image/ab67616d00001e0222cbafc899decc1279d04c14",
+        "url": "https://open.spotify.com/album/4ega7tKBRLOqtIVjUqXLS1",
+        "total_tracks": 1,
+        "genres": []
+      }
+    ],
+    "2026-12-31": [
+      {
+        "id": "7plHc3OTqzmNwOc5fICdNF",
+        "title": "VÄRDELÖS",
+        "artist": "Rasmus Gozzi, FRÖKEN SNUSK, Louise Andersson Bodin",
+        "type": "single",
+        "release_date": "2026-12-31",
+        "image": "https://i.scdn.co/image/ab67616d00001e0215ff6b0aa86cb143e6bf8506",
+        "url": "https://open.spotify.com/album/7plHc3OTqzmNwOc5fICdNF",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7uEUBJAM5q3hZ8sXHMx3cY",
+        "title": "La Tabla",
+        "artist": "Kiry Curu, Antony Singer",
+        "type": "single",
+        "release_date": "2026-12-31",
+        "image": "https://i.scdn.co/image/ab67616d00001e029a331b29489d0c389c024115",
+        "url": "https://open.spotify.com/album/7uEUBJAM5q3hZ8sXHMx3cY",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6PMbzAbaVF8uBhNAR9n0yd",
+        "title": "愿再见 (《见春天》电影主题曲)",
+        "artist": "A-Lin",
+        "type": "single",
+        "release_date": "2026-12-31",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a4abc7e0156c53ca81564640",
+        "url": "https://open.spotify.com/album/6PMbzAbaVF8uBhNAR9n0yd",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "3zyV27C9xXP4Nhmtdnbk52",
+        "title": "信 (《我们生活在南京》电视剧结尾曲)",
+        "artist": "Yisa Yu",
+        "type": "single",
+        "release_date": "2026-12-31",
+        "image": "https://i.scdn.co/image/ab67616d00001e026aedc36466dc53e695322962",
+        "url": "https://open.spotify.com/album/3zyV27C9xXP4Nhmtdnbk52",
+        "total_tracks": 3,
+        "genres": []
+      },
+      {
+        "id": "3yxpgXEo29PqXTJl53cKaz",
+        "title": "Тишина",
+        "artist": "MONA",
+        "type": "single",
+        "release_date": "2026-12-31",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d1a5d7c5e7ecab2de6aba1d2",
+        "url": "https://open.spotify.com/album/3yxpgXEo29PqXTJl53cKaz",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2utQ7d2UnJ0KbbMhmEECw6",
+        "title": "Ta3i",
+        "artist": "Wael Kfoury",
+        "type": "single",
+        "release_date": "2026-12-31",
+        "image": "https://i.scdn.co/image/ab67616d00001e024ccaefb4ff38f60661ff8eae",
+        "url": "https://open.spotify.com/album/2utQ7d2UnJ0KbbMhmEECw6",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2FPI8H8ARhl4gYqcDJuMcB",
+        "title": "Sanson Ki Mala (2 AM Version)",
+        "artist": "Nusrat Fateh Ali Khan, Moin",
+        "type": "single",
+        "release_date": "2026-12-31",
+        "image": "https://i.scdn.co/image/ab67616d00001e026276b7c986bb08052996b5a4",
+        "url": "https://open.spotify.com/album/2FPI8H8ARhl4gYqcDJuMcB",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3RplqaA7XRE0xi3fQxw9xm",
+        "title": "Kiss & Bite",
+        "artist": "Anson Lo 盧瀚霆",
+        "type": "album",
+        "release_date": "2026-12-31",
+        "image": "https://i.scdn.co/image/ab67616d00001e022ac878aa54e392370546e962",
+        "url": "https://open.spotify.com/album/3RplqaA7XRE0xi3fQxw9xm",
+        "total_tracks": 9,
+        "genres": []
+      },
+      {
+        "id": "7CYTCDt6iC123Se5XwJzPz",
+        "title": "Đám Cưới Cho Em",
+        "artist": "Minh Huy",
+        "type": "single",
+        "release_date": "2026-12-31",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d4c9ad123d4610d22e9cd1b6",
+        "url": "https://open.spotify.com/album/7CYTCDt6iC123Se5XwJzPz",
+        "total_tracks": 3,
+        "genres": []
+      },
+      {
+        "id": "3jG2De72huD1dCS1tkRVxj",
+        "title": "27",
+        "artist": "DIOR 大穎",
+        "type": "single",
+        "release_date": "2026-12-31",
+        "image": "https://i.scdn.co/image/ab67616d00001e02842c99830c70bbdd4a900eb0",
+        "url": "https://open.spotify.com/album/3jG2De72huD1dCS1tkRVxj",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3BYiRs1nas31vAFF0wZ9f8",
+        "title": "BACK TO THE FUTURE",
+        "artist": "RICTA",
+        "type": "single",
+        "release_date": "2026-12-31",
+        "image": "https://i.scdn.co/image/ab67616d00001e0298badcfb05623da9f0717e27",
+        "url": "https://open.spotify.com/album/3BYiRs1nas31vAFF0wZ9f8",
+        "total_tracks": 5,
+        "genres": []
+      },
+      {
+        "id": "5IpAF1GHS7CCYiXtj7fRuO",
+        "title": "残缺的完美 (《第一序列2》动画插曲)",
+        "artist": "刘宇宁",
+        "type": "single",
+        "release_date": "2026-12-31",
+        "image": "https://i.scdn.co/image/ab67616d00001e0202bb9176211ba3b7a93a98fc",
+        "url": "https://open.spotify.com/album/5IpAF1GHS7CCYiXtj7fRuO",
+        "total_tracks": 3,
+        "genres": []
+      },
+      {
+        "id": "0Cr72veipfYHN6Syf1Ohu8",
+        "title": "Tu Piele Alba, Eu Maro (Live)",
+        "artist": "Jador",
+        "type": "single",
+        "release_date": "2026-12-31",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bf656f7d38c11286ace61532",
+        "url": "https://open.spotify.com/album/0Cr72veipfYHN6Syf1Ohu8",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "01EeKrnEAZtVc7QCexq7lp",
+        "title": "MATANI",
+        "artist": "Gio Pika, Tata Simonyan",
+        "type": "single",
+        "release_date": "2026-12-31",
+        "image": "https://i.scdn.co/image/ab67616d00001e025429b4f7fc5ea32212686ddb",
+        "url": "https://open.spotify.com/album/01EeKrnEAZtVc7QCexq7lp",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "1OyzmV8rCJlV5tzpf8jC9u",
+        "title": "Die kleine Remixung",
+        "artist": "FEDX, KICKARTZ",
+        "type": "single",
+        "release_date": "2026-12-31",
+        "image": "https://i.scdn.co/image/ab67616d00001e022ce249eadd41fff6a357a952",
+        "url": "https://open.spotify.com/album/1OyzmV8rCJlV5tzpf8jC9u",
+        "total_tracks": 3,
+        "genres": []
+      },
+      {
+        "id": "2NDV30Uok790N5OSlATvGi",
+        "title": "Iese la joc șefa mea",
+        "artist": "Tzanca Uraganu",
+        "type": "single",
+        "release_date": "2026-12-31",
+        "image": "https://i.scdn.co/image/ab67616d00001e025f0358815b66147df1b11dec",
+        "url": "https://open.spotify.com/album/2NDV30Uok790N5OSlATvGi",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "7nfZQSjm9I9YpxrknJ0VX2",
+        "title": "El Patron",
+        "artist": "Tzanca Uraganu",
+        "type": "single",
+        "release_date": "2026-12-31",
+        "image": "https://i.scdn.co/image/ab67616d00001e029d1303124973b259d56060f4",
+        "url": "https://open.spotify.com/album/7nfZQSjm9I9YpxrknJ0VX2",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0trzAOJNgtCqAdVrVfLJQF",
+        "title": "Generale, Generale",
+        "artist": "Tzanca Uraganu",
+        "type": "single",
+        "release_date": "2026-12-31",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a7a8c4b1e025090b65491366",
+        "url": "https://open.spotify.com/album/0trzAOJNgtCqAdVrVfLJQF",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3LwMTyo9xnZd65FU5CNqiO",
+        "title": "Panika",
+        "artist": "Galena",
+        "type": "single",
+        "release_date": "2026-12-31",
+        "image": "https://i.scdn.co/image/ab67616d00001e023079877742ed168fb5c80ee5",
+        "url": "https://open.spotify.com/album/3LwMTyo9xnZd65FU5CNqiO",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6YzZ30Wv9QHSDvFx8n77Ja",
+        "title": "Parata ako hvana",
+        "artist": "Galin",
+        "type": "single",
+        "release_date": "2026-12-31",
+        "image": "https://i.scdn.co/image/ab67616d00001e02be788f9c2225659f0c3b5514",
+        "url": "https://open.spotify.com/album/6YzZ30Wv9QHSDvFx8n77Ja",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6g6hzbbAoMKaaHVgwz6qup",
+        "title": "Indio Come Xota x UFC Da Putaria",
+        "artist": "FreesTyle Sounds, Mc Magrinho, DJ TH ZS, Vitinhu__u",
+        "type": "single",
+        "release_date": "2026-12-31",
+        "image": "https://i.scdn.co/image/ab67616d00001e023ce951b9aa37ecc0a0672184",
+        "url": "https://open.spotify.com/album/6g6hzbbAoMKaaHVgwz6qup",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "4BYviYsTbnNacp7a6vy5JJ",
+        "title": "Traces",
+        "artist": "Darell, Dinesh Railhan",
+        "type": "single",
+        "release_date": "2026-12-31",
+        "image": "https://i.scdn.co/image/ab67616d00001e027fc6489503d47eb4a237f29e",
+        "url": "https://open.spotify.com/album/4BYviYsTbnNacp7a6vy5JJ",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0zX7yu4jUPaOP0qxEriN6h",
+        "title": "The Viking",
+        "artist": "GroNzly",
+        "type": "single",
+        "release_date": "2026-12-31",
+        "image": "https://i.scdn.co/image/ab67616d00001e02358830bd7b918a2c8b864cc6",
+        "url": "https://open.spotify.com/album/0zX7yu4jUPaOP0qxEriN6h",
         "total_tracks": 1,
         "genres": []
       }
