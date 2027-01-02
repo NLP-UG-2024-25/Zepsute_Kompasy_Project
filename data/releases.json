@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2027-01-01T14:33:17.335Z",
-  "total": 7691,
+  "fetched_at": "2027-01-02T13:04:16.432Z",
+  "total": 7707,
   "by_date": {
     "2026-05-15": [
       {
@@ -85053,6 +85053,184 @@
         "image": "https://i.scdn.co/image/ab67616d00001e0291c1215b846b9177c109f690",
         "url": "https://open.spotify.com/album/312Opyuu6TQVWmaukDrkdd",
         "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "2AlpSHPx23LH4SUqKqVbT9",
+        "title": "Burberry Coat",
+        "artist": "Ceechynaa",
+        "type": "single",
+        "release_date": "2027-01-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02deb692c1520f8e7f72c6b789",
+        "url": "https://open.spotify.com/album/2AlpSHPx23LH4SUqKqVbT9",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5WlW3omZ3pwLvDkPTF5pPq",
+        "title": "Grounded Stillness",
+        "artist": "Labyrinthines",
+        "type": "single",
+        "release_date": "2027-01-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02984880001a6b0e2f93612844",
+        "url": "https://open.spotify.com/album/5WlW3omZ3pwLvDkPTF5pPq",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "463UvLUoPvzdOEHW02S8CW",
+        "title": "Hard to Explain",
+        "artist": "The Blue Alley",
+        "type": "single",
+        "release_date": "2027-01-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e5f0886fae023856b0a3bf1a",
+        "url": "https://open.spotify.com/album/463UvLUoPvzdOEHW02S8CW",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5zeHh8ls4t0NdH9JfKEg5o",
+        "title": "AMOR!!!#34",
+        "artist": "KHEA",
+        "type": "album",
+        "release_date": "2027-01-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02d1f63d2edb8a2a022ee7e1b1",
+        "url": "https://open.spotify.com/album/5zeHh8ls4t0NdH9JfKEg5o",
+        "total_tracks": 7,
+        "genres": []
+      },
+      {
+        "id": "1Ay3VIxCha5Vu3xrt5kvk0",
+        "title": "Poupée",
+        "artist": "La Rvfleuze",
+        "type": "single",
+        "release_date": "2027-01-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e027c30ea0b7d90ea436cd7a5f3",
+        "url": "https://open.spotify.com/album/1Ay3VIxCha5Vu3xrt5kvk0",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3lUdqeNciPm37SUtqvg6JS",
+        "title": "Normally",
+        "artist": "Adekunle Gold",
+        "type": "single",
+        "release_date": "2027-01-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e025823a860dde32874036d1c87",
+        "url": "https://open.spotify.com/album/3lUdqeNciPm37SUtqvg6JS",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "7A4cKAa4pUMGrEWDTwwwJS",
+        "title": "My Neighbor Totoro",
+        "artist": "Nikolai Tal",
+        "type": "single",
+        "release_date": "2027-01-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e027a8d14e9ce9113a43120cfb2",
+        "url": "https://open.spotify.com/album/7A4cKAa4pUMGrEWDTwwwJS",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "6MkFC4I1nYl4X1lGp09mww",
+        "title": "生疏",
+        "artist": "Zhang Bichen",
+        "type": "single",
+        "release_date": "2027-01-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e0272e6e49a96893ee94827e10d",
+        "url": "https://open.spotify.com/album/6MkFC4I1nYl4X1lGp09mww",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "3A1Vl37bBpH0tLuy6D8T94",
+        "title": "À Essência",
+        "artist": "fhop music",
+        "type": "album",
+        "release_date": "2027-01-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e027ccc0e51e7c4aaab54ab5882",
+        "url": "https://open.spotify.com/album/3A1Vl37bBpH0tLuy6D8T94",
+        "total_tracks": 10,
+        "genres": []
+      },
+      {
+        "id": "6iL3u0W9tIzkQd1ARKuJ5u",
+        "title": "Lantern Town",
+        "artist": "JESSE, Posple",
+        "type": "album",
+        "release_date": "2027-01-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02bf90959c9962074616728c8d",
+        "url": "https://open.spotify.com/album/6iL3u0W9tIzkQd1ARKuJ5u",
+        "total_tracks": 15,
+        "genres": []
+      },
+      {
+        "id": "5j9Gni2jRTTd7JJwmdHhKN",
+        "title": "Me da Por Favor Na Onda",
+        "artist": "Mc Magrinho, Mc Merly, DJ Isaac Vieira, Club Marconex Records",
+        "type": "single",
+        "release_date": "2027-01-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02423cdc790e65e41fc0b2df9c",
+        "url": "https://open.spotify.com/album/5j9Gni2jRTTd7JJwmdHhKN",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "5ek0hunkpKlGLmOQ34OPB7",
+        "title": "Still Be True",
+        "artist": "Klaas",
+        "type": "single",
+        "release_date": "2027-01-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02a4bfab0a0225b5585c21b9fe",
+        "url": "https://open.spotify.com/album/5ek0hunkpKlGLmOQ34OPB7",
+        "total_tracks": 2,
+        "genres": []
+      },
+      {
+        "id": "0Jiy6NS2dPnoEkQD9G6fQX",
+        "title": "Cô Ấy",
+        "artist": "Lyly",
+        "type": "single",
+        "release_date": "2027-01-01",
+        "image": "https://i.scdn.co/image/ab67616d00001e02863413cb6d8e245575ade49e",
+        "url": "https://open.spotify.com/album/0Jiy6NS2dPnoEkQD9G6fQX",
+        "total_tracks": 1,
+        "genres": []
+      }
+    ],
+    "2027-01-02": [
+      {
+        "id": "5tS4jLpSaGNlmFJpOcgfK5",
+        "title": "Dreaming Forever",
+        "artist": "Dreamlands",
+        "type": "album",
+        "release_date": "2027-01-02",
+        "image": "https://i.scdn.co/image/ab67616d00001e02e7b81433955bbc1256970363",
+        "url": "https://open.spotify.com/album/5tS4jLpSaGNlmFJpOcgfK5",
+        "total_tracks": 8,
+        "genres": []
+      },
+      {
+        "id": "0afwSur3IMZmat0dJ9lnuo",
+        "title": "Chaaha Hai Tujhko (Trending Version)",
+        "artist": "Udit Narayan, Anuradha Paudwal, Sanjeev Darshan, Sameer Anjaan",
+        "type": "single",
+        "release_date": "2027-01-02",
+        "image": "https://i.scdn.co/image/ab67616d00001e025d77e335d78287db4aad448f",
+        "url": "https://open.spotify.com/album/0afwSur3IMZmat0dJ9lnuo",
+        "total_tracks": 1,
+        "genres": []
+      },
+      {
+        "id": "0ZDO8xMvYjEsT3QyFOFaJf",
+        "title": "A Night in Vienna - Strauss, Mozart, Beethoven and Tchaikovsky with the Wiener Philharmoniker",
+        "artist": "Wiener Philharmoniker, Antonio Vivaldi, Charles Gounod, Franz Schmidt, Franz Schubert, Giuseppe Verdi, Johann Strauss I, Johann Strauss II, Johannes Brahms, Ludwig van Beethoven",
+        "type": "album",
+        "release_date": "2027-01-02",
+        "image": "https://i.scdn.co/image/ab67616d00001e029c20bfd36bfd78474afdf4b6",
+        "url": "https://open.spotify.com/album/0ZDO8xMvYjEsT3QyFOFaJf",
+        "total_tracks": 80,
         "genres": []
       }
     ]
